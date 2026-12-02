@@ -17,7 +17,7 @@
 
 ## محتوای نسخه آغازین
 
-- [`vector_catalog.csv`](vector_catalog.csv): فیلدهای استاندارد و چند رکورد آغازین از کاتالوگ Addgene.
+- [`vector_catalog.csv`](vector_catalog.csv): فیلدهای استاندارد و ۱۸ رکورد مرجع گزینش‌شده از Addgene و GenBank؛ بانک جامع همه وکتورهای موجود نیست.
 - [`family_coverage.csv`](family_coverage.csv): فهرست خانواده‌هایی که باید در بانک پوشش داده شوند و وضعیت رکورد مرجع.
 - [`VECTOR_SCHEMA.md`](VECTOR_SCHEMA.md): تعریف فیلدها، قواعد تکمیل، ارزیابی کیفیت و طبقه‌بندی خانواده‌ها.
 - [`OUTLINE_CROSSWALK.md`](../OUTLINE_CROSSWALK.md): نگاشت همه عنوان‌های فهرست اصلی به فازهای دوره.

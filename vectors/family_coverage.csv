@@ -1,16 +1,16 @@
 family,representative_scope,planned_features,record_status,notes
 Plasmid cloning,pUC plasmid and common cloning backbones,ori copy number bacterial marker MCS size map sequence,seeded,pUC19 is a verified starter record
 Bacterial expression,T7 lac arabinose and constitutive expression vectors,promoter regulator RBS tags secretion marker host,seeded,pSAM is a verified LIC/T7 example; broaden across expression systems
-Shuttle vectors,representatives crossing two or more hosts,replication/selection elements for each host compatibility,planned,Record each host separately
-Broad-host-range bacterial,representative broad-host-range and species-specific vectors,replicon host range marker stability cargo size,planned,Include E. coli Bacillus Pseudomonas and Streptomyces examples
+Shuttle vectors,representatives crossing two or more hosts,replication/selection elements for each host compatibility,seeded,pBBR1MCS-2 and pMycoFos are initial records; verify host-specific features
+Broad-host-range bacterial,representative broad-host-range and species-specific vectors,replicon host range marker stability cargo size,seeded,pBBR1MCS-2 and pstb-LAFR5 are initial records; broaden host range and validate per species
 Yeast expression,representative Saccharomyces and non-Saccharomyces vectors,ARS/CEN/2-micron or integration features promoter marker tags,seeded,pHRW32 is an initial record; validate all missing fields
-Yeast artificial chromosome,YAC reference vectors and use cases,centromere telomeres ARS selectable markers insert capacity,planned,Map and exact sequence depend on cited construct
+Yeast artificial chromosome,YAC reference vectors and use cases,centromere telomeres ARS selectable markers insert capacity,seeded,pYAC4 sequence reference added; confirm each annotation against the reference sequence and primary paper
 Insect expression,baculovirus transfer and bacmid-related vectors,promoter host/transfer roles tags selection map,seeded,pFastBac-Dual-M2 is metadata-only starter
 Mammalian expression,transient and stable expression backbones,promoter enhancer poly(A) selection origin tags host map,seeded,FLAG-HA-pcDNA3.1- is an initial record with missing fields flagged
-Reporter vectors,GFP luciferase fluorescent and enzymatic reporters,promoter/reporting cassette selection host assay context,planned,Choose records by assay and host
+Reporter vectors,GFP luciferase fluorescent and enzymatic reporters,promoter/reporting cassette selection host assay context,seeded,pcDNA-RLuc8 and pAAV-CAG-GFP are initial records; promoter/backbone fields remain unverified where noted
 Lentiviral and retroviral transfer vectors,reference transfer vector records only,transfer role promoter reporter marker map source and biosafety note,seeded,No packaging or production instructions in this database
-AAV/adenoviral vectors,reference architecture only,serotype/genome organization capacity source and biosafety category,planned,Keep non-operational and source-linked
-CRISPR and genome engineering,non-pathogenic educational reference constructs,editor or nuclease class guide/donor roles selection and validation source,planned,No guide design for harmful targets
-Library and display vectors,phage bacterial yeast ribosome and mRNA display,display format selection diversity insert capacity source,planned,Specify library context and applicable permissions
-Large-insert vectors,BAC fosmid cosmid and phage-derived carriers,insert range host stability marker map and source,planned,Do not infer insert capacity from family name alone
+AAV/adenoviral vectors,reference architecture only,serotype/genome organization capacity source and biosafety category,seeded,pAAV-CAG-GFP reference metadata only; no production or delivery workflow
+CRISPR and genome engineering,non-pathogenic educational reference constructs,editor or nuclease class guide/donor roles selection and validation source,seeded,PX458 is an educational reference record; no guide-design workflow included
+Library and display vectors,phage bacterial yeast ribosome and mRNA display,display format selection diversity insert capacity source,seeded,pDXinit is an initial phage-display record; broaden across display formats
+Large-insert vectors,BAC fosmid cosmid and phage-derived carriers,insert range host stability marker map and source,seeded,pBeloBAC11 and pYAC4 sequence references plus pstb-LAFR5 cosmid; verify capacities rather than infer them
 Gateway donor/destination,entry and destination backbone examples,att-site role promoter marker host and map source,seeded,Current seed is a specific Sgd1 donor clone rather than an empty backbone

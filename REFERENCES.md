@@ -20,7 +20,7 @@
 
 - Gibson DG et al. Enzymatic assembly of DNA molecules up to several hundred kilobases. *Nature Methods* (2009). [DOI: 10.1038/nmeth.1318](https://doi.org/10.1038/nmeth.1318)
 - Engler C, Kandzia R, Marillonnet S. A one pot, one step, precision cloning method with high throughput capability. *PLoS ONE* (2008). [DOI: 10.1371/journal.pone.0003647](https://doi.org/10.1371/journal.pone.0003647)
-- Green MR, Sambrook J. *Molecular Cloning: A Laboratory Manual*, 4th ed. Cold Spring Harbor Laboratory Press (2012). [Publisher](https://www.cshlpress.com/default.tpl?action=full&-- eqskudata=1035) — منبع مرجع روش‌شناختی؛ دستورها باید با محصول و مقررات جاری تطبیق یابند.
+- Green MR, Sambrook J. *Molecular Cloning: A Laboratory Manual*, 4th ed. Cold Spring Harbor Laboratory Press (2012). [Publisher](https://www.cshlpress.com/default.tpl?action=full&--eqskudata=1035) — منبع مرجع روش‌شناختی؛ دستورها باید با محصول و مقررات جاری تطبیق یابند.
 
 ## فیلم‌ها و محتوای تصویری به تفکیک فاز
 
