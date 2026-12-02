@@ -24,32 +24,41 @@
 
 ## فیلم‌ها و محتوای تصویری به تفکیک فاز
 
+پیوندهای زیر در نمایه رسمی ویدیوهای Addgene بررسی شدند؛ تاریخ بازبینی: 2026-12-03. ویدیوهای مهارتی، پروتکل اختصاصی محصول را جایگزین نمی‌کنند.
+
 ### فاز ۰: مهارت آزمایشگاهی و ایمنی
-- [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/)
-- [WHO Laboratory Biosafety Manual](https://www.who.int/publications/i/item/9789240011311) — راهنمای مرجع؛ نه ویدیو.
+- [تکنیک آسپتیک](https://youtu.be/wttvhJU9PZM) — آماده‌سازی محیط تمیز و کار سترون.
+- [پیپت‌کردن چندکاناله](https://youtu.be/uFzlUT8b_XQ) — مهارت پایه؛ برای همه کاربران قابل تعمیم نیست.
+- [ساخت پلیت LB آگار](https://youtu.be/ey19jM6y7-c) و [جداسازی کلونی با streaking](https://youtu.be/P6HlqmYEcZM).
+- [WHO Laboratory Biosafety Manual](https://www.who.int/publications/i/item/9789240011311) — راهنمای مرجع نوشتاری، نه ویدیو.
 
-### فازهای ۱–۳: طراحی و وکتور
-- [Addgene: Cloning](https://www.addgene.org/mol-bio-reference/cloning/)
-- [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/)
+### فازهای ۱–۳: طراحی و انتخاب وکتور/پرایمر
+- [Addgene: Molecular Cloning Techniques](https://www.addgene.org/mol-bio-reference/cloning/) — منبع آموزشی نوشتاری.
+- [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/) — نمایه رسمی ویدیوها.
+- در این بازبینی، فیلم مستقیم و مستقل برای طراحی پرایمر و خواندن نقشه وکتور تأیید نشد؛ این دو پیوند را فیلم همان مهارت تلقی نکنید.
 
-### فازهای ۴–۶: کلونینگ و مونتاژ
-- [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/)
-- [فیلم تشخیصی هضم محدودکننده](https://youtu.be/3esTzddSgX8)
-- [Addgene: Gibson Assembly Cloning](https://www.addgene.org/protocols/gibson-assembly/) — راهنمای تصویری، نه فیلم.
-- فیلم مستقیم معتبر و اختصاصی برای Golden Gate در نسخه جاری فهرست نشده است؛ تا زمان راستی‌آزمایی، پیوند ویدیویی عمومی جای فیلم اختصاصی را نمی‌گیرد.
+### فازهای ۴–۶: روش‌های کلونینگ و مونتاژ
+- [Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) — ویدیوی مستقیم برای هضم تشخیصی.
+- [Addgene: Gibson Assembly Cloning](https://www.addgene.org/protocols/gibson-assembly/) — راهنمای تصویری نوشتاری، نه فیلم.
+- فیلم مستقل معتبر برای Gibson و Golden Gate در نمایه رسمی بررسی‌شده پیدا نشد. برای Golden Gate، محتوای یک روش عمومی را جای آموزش اختصاصی معرفی نکنید.
+- [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/) — نمایه رسمی؛ پیش از تدریس دوباره بررسی شود.
 
-### فازهای ۷–۹: تبدیل، غربالگری و تأیید
-- [Addgene Protocols](https://www.addgene.org/protocols/)
-- [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/)
-- [فیلم تبدیل باکتریایی](https://youtu.be/1PqWnu2uBrY)
-- [فیلم الکتروفورز ژل آگارز](https://youtu.be/TIZRGt3YAug)
+### فازهای ۷–۹: انتقال، غربالگری و تأیید
+- [Bacterial Transformations](https://youtu.be/1PqWnu2uBrY) — ویدیوی رسمی Addgene برای تبدیل باکتریایی؛ شرایط را از راهنمای همان سلول بگیرید.
+- [Inoculating a Liquid Bacterial Culture](https://youtu.be/5XbLrXtWNOk) و [Streaking Bacteria on Plates](https://youtu.be/P6HlqmYEcZM).
+- [Agarose Gel Electrophoresis](https://youtu.be/TIZRGt3YAug) و [Purifying DNA from an Agarose Gel](https://youtu.be/YC-75aUSf2M).
+- [Storing and Handling Addgene Plasmids](https://youtu.be/S6cvTIVsgOw) — راهنمای نگهداری و جابه‌جایی نمونه.
 
-### فازهای ۱۰–۱۴: میزبان‌های یوکاریوتی، بیان و روش‌های وابسته
-- [ATCC Animal Cell Culture Guide](https://www.atcc.org/resources/culture-guides/animal-cell-culture-guide)
-- [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/)
-- [فیلم آغاز کار با کشت سلول](https://youtu.be/x7HVw1Va4qs)
-- [WHO Laboratory Biosafety Manual](https://www.who.int/publications/i/item/9789240011311)
+### فازهای ۱۰–۱۱: میزبان‌های یوکاریوتی و بیان
+- [Getting Started with Tissue Culture](https://youtu.be/x7HVw1Va4qs) — مهارت آغازین کشت سلول.
+- [ATCC Animal Cell Culture Guide](https://www.atcc.org/resources/culture-guides/animal-cell-culture-guide) — راهنمای نوشتاری؛ این ویدیو جای آموزش سامانه اختصاصی HEK293، CHO یا حشره را نمی‌گیرد.
 
-## شیوه افزودن منبع برای هر درس
+### فازهای ۱۲–۱۴: کتابخانه‌ها، ویرایش ژنوم و موضوعات ویروسی
+- [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/) — نمایه کلی؛ در این بازبینی، فیلم مستقیم معتبر برای کتابخانه‌سازی یا نمایش مولکولی تأیید نشد.
+- منابع ناقل ویروسی در این دوره مفهومی و ایمنی‌محورند؛ فیلم‌های تولید، تغلیظ یا تحویل ناقل به‌عنوان آموزش اجرایی افزوده نمی‌شوند.
 
-برای هر درس دست‌کم یک منبع اولیه/داوری‌شده، یک مرجع آموزشی معتبر و یک دستورالعمل رسمی مرتبط ثبت شود. برای ویدیو، عنوان، ناشر، URL و تاریخ بازبینی نوشته شود؛ از پیوند جست‌وجوی کلی یا ویدیوی بدون ناشر شناخته‌شده به‌عنوان مرجع پروتکل پرهیز شود. نسخه نهایی دوره باید پیوندهای مستقیم به ویدیوی هر روش را پس از بازبینی انسانی اضافه کند.
+## موارد باز در منابع تصویری
+
+- فیلم‌های مستقیم برای هر یک از ۱۵ فاز کامل نیستند؛ پیوندهای بخش‌های بالا فقط برای موضوعی به‌کار روند که شرح آن با محتوای ویدیو تطبیق دارد.
+- فیلم مستقیم تأییدشده برای Golden Gate، Gibson، طراحی پرایمر، وکتورخوانی و بیشتر روش‌های کتابخانه‌ای در نمایه رسمی حاضر یافت نشد.
+- در انتشار آموزشی بعدی، عنوان، ناشر، پیوند مستقیم، تاریخ بازبینی و مرز کاربرد هر ویدیو ثبت شود. لینک‌های جست‌وجوی کلی یا ویدیوهای بدون ناشر روشن، منبع آموزش روش به‌شمار نمی‌آیند.
