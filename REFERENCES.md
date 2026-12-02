@@ -7,7 +7,9 @@
 - [Addgene Molecular Biology Reference](https://www.addgene.org/mol-bio-reference/) — مرجع مفهومی کلونینگ، وکتور و زیست‌شناسی مولکولی.
 - [Addgene Protocols](https://www.addgene.org/protocols/) — پروتکل‌ها و راهنمایی‌های روش‌شناختی.
 - [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/) — فهرست ویدیوهای آموزشی پروتکل.
-- [Addgene: Cloning](https://www.addgene.org/mol-bio-reference/cloning/) — مبانی کلونینگ و طراحی وکتور.
+- [Addgene: Molecular Cloning Techniques](https://www.addgene.org/mol-bio-reference/cloning/) — مقایسه Restriction, Gateway, TOPO, Gibson, Golden Gate/MoClo و LIC.
+- [Addgene: Gibson Assembly Cloning](https://www.addgene.org/protocols/gibson-assembly/) — راهنمای تصویری و مرحله‌بندی مونتاژ Gibson؛ دستور اجرایی نهایی را با سازنده کیت تطبیق دهید.
+- [Addgene: Empty Backbone Guide](https://www.addgene.org/collections/empty-backbones/) — جست‌وجوی وکتورهای backbone در مجموعه Addgene.
 - [NEB DNA Assembly and Cloning](https://www.neb.com/en-us/tools-and-resources/feature-articles/dna-assembly-and-cloning) — راهنمای سازنده برای روش‌های مونتاژ؛ شرایط اجرایی هر محصول را از صفحه جاری همان محصول بگیرید.
 - [Thermo Fisher Protocols](https://www.thermofisher.com/us/en/home/references/protocols.html) — کتابخانه پروتکل‌های سازنده؛ راهنماها محصول‌محورند.
 - [WHO Laboratory Biosafety Manual, 4th ed.](https://www.who.int/publications/i/item/9789240011311) — چارچوب ارزیابی خطر زیستی.
@@ -32,15 +34,20 @@
 
 ### فازهای ۴–۶: کلونینگ و مونتاژ
 - [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/)
-- [NEB DNA Assembly and Cloning](https://www.neb.com/en-us/tools-and-resources/feature-articles/dna-assembly-and-cloning)
+- [فیلم تشخیصی هضم محدودکننده](https://youtu.be/3esTzddSgX8)
+- [Addgene: Gibson Assembly Cloning](https://www.addgene.org/protocols/gibson-assembly/) — راهنمای تصویری، نه فیلم.
+- فیلم مستقیم معتبر و اختصاصی برای Golden Gate در نسخه جاری فهرست نشده است؛ تا زمان راستی‌آزمایی، پیوند ویدیویی عمومی جای فیلم اختصاصی را نمی‌گیرد.
 
 ### فازهای ۷–۹: تبدیل، غربالگری و تأیید
 - [Addgene Protocols](https://www.addgene.org/protocols/)
 - [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/)
+- [فیلم تبدیل باکتریایی](https://youtu.be/1PqWnu2uBrY)
+- [فیلم الکتروفورز ژل آگارز](https://youtu.be/TIZRGt3YAug)
 
 ### فازهای ۱۰–۱۴: میزبان‌های یوکاریوتی، بیان و روش‌های وابسته
 - [ATCC Animal Cell Culture Guide](https://www.atcc.org/resources/culture-guides/animal-cell-culture-guide)
 - [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/)
+- [فیلم آغاز کار با کشت سلول](https://youtu.be/x7HVw1Va4qs)
 - [WHO Laboratory Biosafety Manual](https://www.who.int/publications/i/item/9789240011311)
 
 ## شیوه افزودن منبع برای هر درس
