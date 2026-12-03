@@ -1,0 +1,13 @@
+[package]
+name = "molecular-cloning-course-desktop"
+version = "0.1.0"
+description = "Offline desktop companion for the Molecular Cloning course"
+authors = ["Ramin Abiri"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"

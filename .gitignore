@@ -1,0 +1,4 @@
+desktop/node_modules/
+desktop/dist/
+desktop/src/course.generated.json
+desktop/src-tauri/target/
