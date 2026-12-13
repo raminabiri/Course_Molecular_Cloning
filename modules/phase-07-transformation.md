@@ -6,6 +6,10 @@
 
 ## درس ۷٫۱ — واژه‌ها و سازوکارها
 
+**پیش‌نیاز** — نقشه و انتخاب میزبان از فاز ۲.
+
+**هدف قابل سنجش** — تمایز تبدیل و کونژوگاسیون و ترانسداکشن در توصیف مفهومی.
+
 - **Transformation:** ورود DNA آزاد به سلول؛ می‌تواند طبیعی یا القاشده با روش شیمیایی/فیزیکی باشد.
 - **Natural competence:** برخی گونه‌ها در شرایط زیستی معین توان برداشت DNA محیطی دارند.
 - **Chemical transformation/heat shock:** سلول‌های آماده‌شده شیمیایی DNA را می‌گیرند و تغییر دمای تعریف‌شده در روش به مرحله ورود/بازیابی کمک می‌کند.
@@ -15,7 +19,25 @@
 
 این واژه‌ها روش‌های هم‌معنی نیستند. انتخاب روش به نوع DNA، میزبان، نیاز به انتقال میان گونه‌ها و مجوز ایمنی وابسته است.
 
+**خودسنجی درس.** در گزارش از «تبدیل» و «کونژوگاسیون» به‌جای هم استفاده شده است. تفاوت مفهومی چیست؟
+
+**پاسخ تشریحی.** تبدیل به دریافت DNA آزاد و کونژوگاسیون به انتقال وابسته به تماس اشاره دارد. تشخیص اصطلاح به شواهد مسیر انتقال بستگی دارد.
+
+**منابع همین درس**
+
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای وکتور پلاسمیدی و کلونینگ.
+- [WHO، Laboratory Biosafety Manual، ویرایش ۴](https://www.who.int/publications/i/item/9789240011311) برای ارزیابی خطر و قواعد پایه.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۵](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تمایز ورود DNA از غربالگری.
+- [Hanahan، Studies on Transformation of Escherichia coli with Plasmids](https://pubmed.ncbi.nlm.nih.gov/6345791/) برای تمایز دادهٔ ورود DNA و هویت سازه.
+- [Dower، Miller و Ragsdale، High Efficiency Transformation of E. coli by High Voltage Electroporation](https://doi.org/10.1093/nar/16.13.6127) برای مقایسهٔ مفهومی راه‌های ورود DNA.
+- [NEB، The Mechanism of Transformation with Competent Cells](https://www.neb.com/en-us/tools-and-resources/video-library/the-mechanism-of-transformation-with-competent-cells?autoplay=1) برای نمایش مفهومی ورود DNA.
+- [Addgene، Bacterial Transformations](https://www.youtube.com/watch?v=1PqWnu2uBrY) برای تشخیص جایگاه تبدیل و کنترل‌ها در زنجیرهٔ کلونینگ.
+
 ## درس ۷٫۲ — انتخاب میزبان
+
+**پیش‌نیاز** — نقشه و انتخاب میزبان از فاز ۲ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — توجیه انتخاب میزبان برای دو نقش نگهداری و بیان.
 
 ### E. coli
 
@@ -33,7 +55,28 @@
 
 رشد، چرخه زیستی، دیواره و محتوای GC با E. coli فرق دارد. طراحی وکتور، انتقال، انتخاب و پایداری سازه باید بر پایه دستورالعمل سویه و منبع علمی همان گونه باشد.
 
+**تمرین کاربردی.** در پروندهٔ شبیه‌سازی، میزبان A پس از بررسی دیرهنگام هویت و نگهداری سازه را حفظ کرده اما کنترل مثبت بیان در آن معتبر نیست. میزبان B کنترل مثبت بیان معتبر دارد، اما نگهداری دیرهنگام هنوز اندازه‌گیری نشده است. چه کاربردی را برای هرکدام می‌توان توجیه کرد؟
+
+**پاسخ تمرین.** A برای نگهداری در دامنهٔ بررسی پشتیبانی دارد. دربارهٔ بیان، آزمون A قابل تفسیر نیست. B برای ادامهٔ بازبینی سنجهٔ بیان گزینه است و دادهٔ موجود پایداری دیرهنگام را تعیین نمی‌کند.
+
+**خودسنجی درس.** میزبان اول پلاسمید را پایدار نگه می‌دارد اما برای سنجهٔ بیان مطلوب نیست. کدام معیارها را تفکیک می‌کنید؟
+
+**پاسخ تشریحی.** میزبان نگهداری و میزبان سنجش بیان را به‌عنوان نقش‌های مستقل تعریف کنید و سازگاری وکتور و کنترل هر مرحله را جدا ثبت کنید.
+
+**منابع همین درس**
+
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای وکتور پلاسمیدی و کلونینگ.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۵](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای نقش میزبان در بازیابی سازه.
+- [Hanahan، Studies on Transformation of Escherichia coli with Plasmids](https://pubmed.ncbi.nlm.nih.gov/6345791/) برای تمایز دادهٔ ورود DNA و هویت سازه.
+- [Dower، Miller و Ragsdale، High Efficiency Transformation of E. coli by High Voltage Electroporation](https://doi.org/10.1093/nar/16.13.6127) برای مقایسهٔ مفهومی راه‌های ورود DNA.
+- [NEB، The Mechanism of Transformation with Competent Cells](https://www.neb.com/en-us/tools-and-resources/video-library/the-mechanism-of-transformation-with-competent-cells?autoplay=1) برای نمایش مفهومی ورود DNA.
+- [Addgene، Bacterial Transformations](https://www.youtube.com/watch?v=1PqWnu2uBrY) برای تشخیص جایگاه تبدیل و کنترل‌ها در زنجیرهٔ کلونینگ.
+
 ## درس ۷٫۳ — شیمیایی یا الکتروپوریشن؟
+
+**پیش‌نیاز** — نقشه و انتخاب میزبان از فاز ۲ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تفسیر شکست کنترل مثبت و محل نامعلوم خطا.
 
 شیمیایی/heat shock و الکتروپوریشن از نظر آماده‌سازی سلول، نوع بافر، حساسیت به نمک، تجهیزات و کارایی فرق دارند. الکتروپوریشن به سلول و DNA کم‌نمک و cuvette/دستگاه سازگار نیاز دارد؛ نمک باقیمانده می‌تواند تخلیه قوس ایجاد کند. برای هر کدام، پروتکل سازنده سلول یا SOP محل را دنبال کنید. حجم، ولتاژ، زمان پالس، دما و recovery را از یک پروتکل عمومی حدس نزنید.
 
@@ -49,13 +92,57 @@
 
 این فهرست نقشه اجرایی است، نه جایگزین پروتکل دستگاه/سلول.
 
+**تمرین کاربردی.** در یک مجموعهٔ دادهٔ آموزشی، کنترل مثبت سری اول صفر، شاهد بدون DNA صفر و نمونه صفر است. در سری دوم کنترل مثبت معتبر، شاهد بدون DNA صفر و نمونه صفر است. کدام سری دربارهٔ بازیابی نمونه اطلاعات بیشتری دارد و چرا؟
+
+**پاسخ تمرین.** در سری اول فرایند برای کنترل شناخته‌شده هم نتیجه نداده است و تفسیر نمونه محدود می‌ماند. سری دوم نشان می‌دهد فرایند در همان سری برای کنترل کار کرده و در نمونه بازیابی مشاهده نشده است. علت صفر بودن نمونه هنوز تعیین نشده است.
+
+**خودسنجی درس.** در دادهٔ فرضی هر دو نمونه و کنترل مثبت صفر کلونی دارند. آیا روش تولید سازه رد شده است؟
+
+**پاسخ تشریحی.** خیر. ابتدا اعتبار ورود DNA و بازیابی در کنترل مثبت نامعلوم است. نبود کلونی در نمونه به‌تنهایی محل شکست را تعیین نمی‌کند.
+
+**منابع همین درس**
+
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای وکتور پلاسمیدی و کلونینگ.
+- [WHO، Laboratory Biosafety Manual، ویرایش ۴](https://www.who.int/publications/i/item/9789240011311) برای ارزیابی خطر و قواعد پایه.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۵](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای مقایسهٔ مفهومی راه‌های ورود DNA.
+- [Hanahan، Studies on Transformation of Escherichia coli with Plasmids](https://pubmed.ncbi.nlm.nih.gov/6345791/) برای تمایز دادهٔ ورود DNA و هویت سازه.
+- [Dower، Miller و Ragsdale، High Efficiency Transformation of E. coli by High Voltage Electroporation](https://doi.org/10.1093/nar/16.13.6127) برای مقایسهٔ مفهومی راه‌های ورود DNA.
+- [NEB، The Mechanism of Transformation with Competent Cells](https://www.neb.com/en-us/tools-and-resources/video-library/the-mechanism-of-transformation-with-competent-cells?autoplay=1) برای نمایش مفهومی ورود DNA.
+- [Addgene، Bacterial Transformations](https://www.youtube.com/watch?v=1PqWnu2uBrY) برای تشخیص جایگاه تبدیل و کنترل‌ها در زنجیرهٔ کلونینگ.
+
 ## درس ۷٫۴ — انتقال میان گونه‌ها و وکتورهای چندمیزبانه
+
+**پیش‌نیاز** — نقشه و انتخاب میزبان از فاز ۲ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تعیین دامنهٔ ادعای کار در چند میزبان.
 
 Conjugation و transduction می‌توانند انتقال میان میزبان‌ها را ممکن کنند، اما نیازمند سامانه انتقالی، سویه، انتخاب و ارزیابی خطر مناسب‌اند. این درس سازوکار و تفسیر داده را آموزش می‌دهد؛ مراحل اجرایی انتقال برای میزبان‌های ویژه باید از SOP نهادی و مرجع منتشرشده با مجوز گرفته شود.
 
 **Shuttle vector** در دو یا چند میزبان عناصر قابل کار دارد. برای هر میزبان جدا بنویسید: ori یا سازوکار حفظ، نشانگر، promoter در صورت بیان، روش انتقال، پایداری و آزمون تایید. **Broad-host-range vector** دامنه وسیع‌تری ادعا می‌کند؛ «پهن‌میزبان» را از نام وکتور نتیجه نگیرید.
 
+**تمرین کاربردی.** در دادهٔ نظری، وجود یک پلاسمید در میزبان A پس از چند مشاهدهٔ متوالی تأیید شده است. در B فقط ورود اولیه ثبت شده و در C داده‌ای وجود ندارد. سه ادعای جداگانه دربارهٔ A، B و C بنویسید.
+
+**پاسخ تمرین.** در A شواهد نگهداری در دامنهٔ مشاهده وجود دارد. در B داده فقط ورود اولیه را پشتیبانی می‌کند. در C وضعیت نامعلوم است. هیچ‌یک به‌تنهایی دربارهٔ بیان یا انتقال خودمختار نتیجه نمی‌دهد.
+
+**خودسنجی درس.** یک وکتور در دو میزبان آزموده شده است. آیا عبارت پهن‌میزبان برای همه گونه‌ها درست است؟
+
+**پاسخ تشریحی.** دامنهٔ گزارش به میزبان‌های بررسی‌شده و شرایط همان ارزیابی محدود است.
+
+**منابع همین درس**
+
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای وکتور پلاسمیدی و کلونینگ.
+- [WHO، Laboratory Biosafety Manual، ویرایش ۴](https://www.who.int/publications/i/item/9789240011311) برای ارزیابی خطر و قواعد پایه.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۲](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای دامنهٔ میزبانی و نگهداری پلاسمید.
+- [Sikorski و Hieter، A system of shuttle vectors and yeast host strains](https://pubmed.ncbi.nlm.nih.gov/2659436/) برای نمونهٔ وکتور شاتل مخمر نانوایی.
+- [Lloyd و Thomas، The logic of bacterial plasmids](https://pubmed.ncbi.nlm.nih.gov/37395112/) برای تفکیک همانندسازی و قابلیت انتقال در سطح مفهومی.
+- [Yeast cloning vectors](https://www.youtube.com/watch?v=F65FmnGtBZo) برای مقایسهٔ وکتورهای مخمر و شناخت وکتور شاتل.
+- [Addgene، Origin of Replication](https://www.youtube.com/watch?v=pN4Hx11QVS4) برای نقش سازگاری مبدأ با میزبان.
+
 ## درس ۷٫۵ — سازگاری و پایداری پلاسمید
+
+**پیش‌نیاز** — نقشه و انتخاب میزبان از فاز ۲ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — طرح فرضیهٔ سازگاری و پایداری از روی داده‌های نگهداری.
 
 - دو وکتور با ori ناسازگار ممکن است یکی دیگری را در جمعیت کنار بزند.
 - نشانگرهای یکسان، انتخاب مستقل دو سازه را دشوار می‌کنند.
@@ -64,6 +151,23 @@ Conjugation و transduction می‌توانند انتقال میان میزبا
 - حذف/بازآرایی را با مقایسه نقشه، اندازه و توالی بعد از چند مرحله نگهداری ارزیابی کنید.
 
 برای بررسی پایداری، سویه، شرایط انتخاب، تعداد پاساژ و معیار مقایسه را از پیش تعریف کنید. رشد روی انتخاب تنها ثابت نمی‌کند درج سالم مانده است.
+
+**تمرین کاربردی.** در ثبت ساختگی، از ۱۰۰ مشاهده پس از یک بازهٔ یکسان، نگهداری هر پلاسمید به‌تنهایی ۹۶ و ۹۴ مورد بوده است. در حالت حضور هم‌زمان، پلاسمید اول ۹۳ و دومی ۴۰ مورد ثبت شده است. داده‌ها چه فرضیه‌ای را تقویت می‌کنند و چه علت‌هایی باید جداگانه بررسی شوند؟
+
+**پاسخ تمرین.** افت پلاسمید دوم از ۹۴ به ۴۰ مورد با کاهش پایداری در حالت هم‌زمان سازگار است. اختلاف به‌تنهایی میان ناسازگاری، بار رشد یا خطای سنجه تمایز نمی‌گذارد. برای داوری، تکرار مستقل، کنترل صحت سنجه و دادهٔ رشد و نگهداری را در کنار هم بررسی کنید.
+
+**خودسنجی درس.** دو پلاسمید نشانگرهای جداگانه دارند، ولی یکی پس از چند نسل کم می‌شود. توضیح چیست؟
+
+**پاسخ تشریحی.** ناسازگاری همانندسازی یا بار نگهداری فرضیهٔ قابل بررسی است. نشانگر متفاوت پایداری مستقل را تضمین نمی‌کند.
+
+**منابع همین درس**
+
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای وکتور پلاسمیدی و کلونینگ.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۲](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای سازگاری و تعداد نسخه.
+- [Novick، Plasmid Incompatibility](https://doi.org/10.1128/mr.51.4.381-395.1987) برای تمایز تعداد نسخه، کنترل همانندسازی و سازگاری.
+- [Novick، On Plasmid Incompatibility](https://doi.org/10.1016/0147-619x(78)90001-x) برای رابطهٔ توزیع تعداد نسخه و پایداری دو پلاسمید.
+- [Addgene، Origin of Replication](https://www.youtube.com/watch?v=pN4Hx11QVS4) برای ارتباط مبدأ همانندسازی با تعداد نسخه.
+- [Copy number control in plasmids](https://www.youtube.com/watch?v=C8Z9L6h_U2E) برای زمینهٔ مفهومی تنظیم تعداد نسخه.
 
 ## تمرین و پاسخ
 
