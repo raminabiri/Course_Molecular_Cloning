@@ -10,9 +10,31 @@
 
 ## درس ۸٫۱ — انتخاب کلونی، غربالگری و تأیید
 
+**پیش‌نیاز** — کنترل فرایند از فاز ۱ و مفهوم بازیابی از فاز ۷.
+
+**هدف قابل سنجش** — تعیین وضعیت نمونه در مرز بازیابی و غربالگری و تأیید.
+
 انتخاب نشانگرمحور جمعیت دارای صفت انتخابی را جدا می‌کند. غربالگری کلونی‌ها را بر پایه نشانه‌ای دیگر رتبه‌بندی می‌کند. تأیید توالی هویت سازه را می‌سنجد. این مراحل جای یکدیگر را نمی‌گیرند.
 
+**خودسنجی درس.** یک کلونی ظاهر مورد انتظار دارد. نتیجه را با چه عنوانی ثبت می‌کنید؟
+
+**پاسخ تشریحی.** «نامزد برای غربالگری». هویت درج و نتیجهٔ عملکرد هنوز مستقل بررسی می‌شوند.
+
+**منابع همین درس**
+
+- [Addgene، Diagnostic Restriction Digest](https://www.addgene.org/protocols/diagnostic-digest/) برای پیش‌بینی و تفسیر الگوی هضم.
+- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای سنجش کلون‌های نوترکیب.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۵](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای سنجش کلون‌های نوترکیب.
+- [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای ارتباط تکثیر، کلونینگ و تأیید توالی.
+- [Birnboim و Doly، A Rapid Alkaline Extraction Procedure](https://doi.org/10.1093/nar/7.6.1513) برای پایهٔ غربالگری پلاسمید نوترکیب.
+- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی.
+
 ## درس ۸٫۲ — PCR کلونی
+
+**پیش‌نیاز** — کنترل فرایند از فاز ۱ و مفهوم بازیابی از فاز ۷ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تفسیر باند PCR از نظر حضور و محدودیت تعیین جهت.
 
 ### طراحی
 
@@ -29,7 +51,28 @@
 
 اندازه محصول فقط طول تقریبی ناحیه بین دو پرایمر را می‌سنجد. PCR کلونی جهش دور از محل پرایمر، ترتیب داخلی اشتباه یا تغییرات کوچک را رد نمی‌کند.
 
+**تمرین داده‌محور.** در ژل ساختگی، آزمون اندازه برای نمونه‌های الف و ب باند ۷۰۰ بازی دارد. آزمون جهت فقط در الف باند ۳۵۰ بازی مورد انتظار را نشان می‌دهد. کنترل مثبت در هر دو آزمون باند مورد انتظار و کنترل بدون قالب هیچ باندی دارد. دربارهٔ حضور و جهت هر نمونه چه می‌نویسید؟
+
+**پاسخ تمرین.** اندازهٔ هر دو نامزد با حضور درج سازگار است. الف شواهد غربالگری سازگار با جهت مطلوب دارد. جهت ب نامشخص است. نبود باند جهت می‌تواند از جهت معکوس یا مشکل ویژهٔ همان نمونه باشد. دادهٔ مستقل مرز، جهت را روشن می‌کند.
+
+**خودسنجی درس.** دو نمونه باند یک‌اندازه دارند. یک نمونه ممکن است وارونه باشد. علت چیست؟
+
+**پاسخ تشریحی.** زوج پرایمر بیرونی می‌تواند در هر دو جهت محصولی هم‌اندازه بدهد. خوانش مرز یا آزمون جهت‌دار لازم است.
+
+**منابع همین درس**
+
+- [Untergasser و همکاران، Primer3—new capabilities and interfaces](https://doi.org/10.1093/nar/gks596) برای Tm، دایمر و قراردادهای خروجی.
+- [Addgene، Agarose Gel Electrophoresis](https://youtu.be/TIZRGt3YAug) برای مشاهده و تفسیر جداسازی باندها.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۷](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای اصول غربالگری PCR.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای اصول غربالگری PCR.
+- [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای ارتباط تکثیر، کلونینگ و تأیید توالی.
+- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
+
 ## درس ۸٫۳ — غربالگری آبی-سفید
+
+**پیش‌نیاز** — کنترل فرایند از فاز ۱ و مفهوم بازیابی از فاز ۷ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تشخیص وضعیت نامعتبر آزمون رنگ از روی کنترل.
 
 این آزمون بر مکمل‌سازی ژنی و رنگ‌زایی substrate تکیه دارد. درج در محل مناسب می‌تواند چارچوب گزارشگر را مختل کند و کلونی با رنگ متفاوت بسازد. اما رنگ به‌تنهایی معیار قطعی نیست:
 
@@ -40,11 +83,55 @@
 
 آزمون را با کنترل مثبت/منفی همان سامانه به‌کار ببرید و کلونی‌های کاندید را با PCR، هضم یا توالی‌یابی بررسی کنید.
 
+**تمرین داده‌محور.** در نسخهٔ اول یک آزمون رنگ، وکتور خالی آبی و کنترل نمونهٔ دارای درج سفید است. نمونهٔ الف سفید است. در نسخهٔ دوم کنترل وکتور خالی نیز سفید شده است. وضعیت الف را در هر نسخه چگونه ثبت می‌کنید؟
+
+**پاسخ تمرین.** نسخهٔ اول نامزد مناسب برای غربالگری مستقل است. در نسخهٔ دوم شاهدِ وکتور خالی توان تمایز رنگ را نشان نداده است و نتیجهٔ رنگ قابل تفسیر نیست. نتیجهٔ دو نسخه را جدا ثبت کنید.
+
+**خودسنجی درس.** کنترل وکتور خالی هم سفید است. رنگ سفید نمونه چه ارزشی دارد؟
+
+**پاسخ تشریحی.** کنترل نشان می‌دهد آزمون رنگ در شرایط مشاهده‌شده تفکیک مطمئن ندارد. از شواهد مستقل برای غربالگری استفاده کنید.
+
+**منابع همین درس**
+
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای وکتور پلاسمیدی و کلونینگ.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۵](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تفسیر غیرفعال‌سازی نشانگر.
+- [Yanisch-Perron، Vieira و Messing، توالی وکتور pUC19 و سامانهٔ M13mp18](https://pubmed.ncbi.nlm.nih.gov/2985470/) برای تطبیق رکورد یک وکتور آموزشی با مقالهٔ مرجع.
+- [Rüther و همکاران، pUR222: A Vector for Cloning and Rapid Chemical Sequencing of DNA](https://pmc.ncbi.nlm.nih.gov/articles/PMC327416/) برای تفسیر ارتباط غیرفعال‌سازی گزارشگر با رنگ کلون.
+- [Ullmann، Jacob و Monod، In Vitro Complementation of a β-Galactosidase Peptide](https://pubmed.ncbi.nlm.nih.gov/5339877/) برای پشتوانهٔ تجربی مفهوم مکمل‌سازی آلفا.
+- [Khan Academy، Insertional Inactivation Using LacZ](https://www.khanacademy.org/science/ka-biology-grade-12/x406cf103e0507862%3Ain-in-biotechnology-principles-and-processes/x406cf103e0507862%3Arestriction-digests-cloning-and-transformation/v/insertional-inactivation-using-lac-z-gene-blue-white-screening) برای تفسیر تفاوت رنگ کلونی در یک طرح آموزشی.
+- [NEB، Polymerase Fidelity Testing Workflow](https://www.neb.com/en/tools-and-resources/video-library/fidelity-testing-workflow) برای مقایسهٔ استفاده از رنگ lacZ به‌عنوان غربالگری با تأیید توالی.
+
 ## درس ۸٫۴ — هضم تشخیصی
+
+**پیش‌نیاز** — کنترل فرایند از فاز ۱ و مفهوم بازیابی از فاز ۷ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — مقایسهٔ نقشهٔ مورد انتظار هضم و باندهای مشاهده‌شده.
 
 از توالی کامل مورد انتظار، الگوی برش را محاسبه کنید. آنزیم یا جفت آنزیم باید قطعه‌های با اندازه قابل تفکیک تولید کند و بین سازه درست، وکتور خالی و درج وارونه تفاوت بسازد. کنترل DNA بدون هضم، ladder مناسب و نقشه پیش‌بینی لازم‌اند. هضم تشخیصی می‌تواند اندازه/ساختار تقریبی را تایید کند؛ قطعه‌های هم‌اندازه یا mutationهای کوچک ممکن است پنهان بمانند.
 
+**تمرین داده‌محور.** در یک نقشهٔ حلقوی ساختگی ۴۰۰۰ بازی، نقاط برش در مختصات ۲۰۰ و ۱۲۰۰ هستند. اندازه‌های پیش‌بینی‌شده را حساب کنید و به ژل فرضی با باندهای ۱٫۰، ۳٫۰ و ۴٫۰ کیلوباز نگاه کنید. اگر شاهدِ برش کامل، فقط الگوی مورد انتظار را نشان دهد، دادهٔ نمونه را چگونه ثبت می‌کنید؟
+
+**پاسخ تمرین.** فاصلهٔ روی یکی از کمان‌ها ۱۰۰۰ باز و روی دیگری ۳۰۰۰ باز است. باندهای ۱ و ۳ کیلوباز با نقشه سازگارند. باند ۴ کیلوباز می‌تواند حاصل برش در تنها یکی از دو نقطه و خطی‌شدن مولکول باشد. داده را به‌عنوان الگوی سازگار همراه با باند اضافی ثبت کنید و پیش از پذیرش علت را با شاهد مناسب و دادهٔ مستقل بررسی کنید.
+
+**خودسنجی درس.** نقشه باندهای ۳ و ۱ کیلوباز را پیش‌بینی می‌کند، ولی باند ۴ نیز دیده می‌شود. یک فرضیه چیست؟
+
+**پاسخ تشریحی.** نمونه ممکن است مخلوطی از مولکول‌های کامل و ناقص برش‌خورده داشته باشد. کنترل برش و الگوی کامل باندها برای تفسیر لازم است.
+
+**منابع همین درس**
+
+- [Addgene، Diagnostic Restriction Digest](https://www.addgene.org/protocols/diagnostic-digest/) برای پیش‌بینی و تفسیر الگوی هضم.
+- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری.
+- [Addgene، Agarose Gel Electrophoresis](https://youtu.be/TIZRGt3YAug) برای مشاهده و تفسیر جداسازی باندها.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۲](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای اندازه‌خوانی باند و نقشهٔ هضم.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای اندازه‌خوانی باند و نقشهٔ هضم.
+- [Engler و همکاران، A One Pot, One Step, Precision Cloning Method](https://doi.org/10.1371/journal.pone.0003647) برای نقش انتخاب مرز در مونتاژ Type IIS.
+- [Birnboim و Doly، A Rapid Alkaline Extraction Procedure](https://doi.org/10.1093/nar/7.6.1513) برای رابطهٔ استخراج و غربالگری سازه.
+
 ## درس ۸٫۵ — استخراج پلاسمید: mini, midi, maxi
+
+**پیش‌نیاز** — کنترل فرایند از فاز ۱ و مفهوم بازیابی از فاز ۷ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — مقایسهٔ مقیاس استخراج از نظر بازده و خلوص.
 
 این نام‌ها مقیاس فرایند را نشان می‌دهند، نه تضمین کیفیت یا کاربرد:
 
@@ -71,9 +158,47 @@
 
 حجم، نیروی سانتریفیوژ، زمان، ظرفیت ستون و دمای نگهداری بین کیت‌ها فرق دارند؛ مقدارها باید از نسخه جاری همان کیت وارد SOP محل شوند.
 
+**تمرین داده‌محور.** سه استخراج فرضی غلظت و حجم زیر دارند. mini با ۸۰ نانوگرم بر میکرولیتر و ۵۰ میکرولیتر، midi با ۱۲۰ و ۱۰۰، و maxi با ۹۰ و ۴۰۰. کنترل خلوص برای mini و maxi پذیرفته شده و برای midi نامعتبر است. آزمون بعدی دست‌کم ۱۰ میکروگرم مادهٔ پذیرفته‌شده می‌خواهد. کدام نمونه معیارها را دارد؟
+
+**پاسخ تمرین.** جرم کل به‌ترتیب ۴، ۱۲ و ۳۶ میکروگرم است. حاصل‌ضرب غلظت در حجم، جرم را ابتدا به نانوگرم می‌دهد و تقسیم بر ۱۰۰۰ آن را به میکروگرم تبدیل می‌کند. در دادهٔ مسئله، تنها maxi هم مقدار کافی و هم نتیجهٔ معتبر خلوص دارد.
+
+**خودسنجی درس.** استخراج بزرگ‌مقیاس بازده بیشتری از mini دارد. آیا کیفیت هم بهتر است؟
+
+**پاسخ تشریحی.** بازده کل، غلظت، خلوص و صحت سازه معیارهای جداگانه‌اند.
+
+**منابع همین درس**
+
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای جداسازی و سنجش مقدار DNA.
+- [Birnboim و Doly، A Rapid Alkaline Extraction Procedure](https://doi.org/10.1093/nar/7.6.1513) برای مبنای تاریخی لیز قلیایی و غربالگری.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۳](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای استخراج و خلوص DNA پلاسمیدی.
+- [Preparation of Bacterial Plasmid DNA](https://pubmed.ncbi.nlm.nih.gov/18432694/) برای مقایسهٔ دامنهٔ روش استخراج با بازده و کاربرد بعدی.
+- [JoVE، Plasmid Purification](https://www.jove.com/v/5062/plasmid-purification-isolation-and-purification-of-plasmid-dna) برای تفاوت مفهومی مقیاس‌های استخراج پلاسمید.
+- [JoVE، Purifying Plasmid DNA Using the Qiagen Miniprep Kit](https://www.jove.com/v/247/purifying-plasmid-dna-from-bacterial-colonies-using-qiagen-miniprep) برای دیدن نمونهٔ مشخص مینی‌پرپ؛ متن یا نمایش کامل ممکن است به اشتراک نیاز داشته باشد.
+
 ## درس ۸٫۶ — خلوص، کمیت و نگهداری
 
+**پیش‌نیاز** — کنترل فرایند از فاز ۱ و مفهوم بازیابی از فاز ۷ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — انتخاب نمونه برای مصرف بعدی بر اساس معیار خلوص.
+
 A260/280 و A260/230 شاخص‌های کمکی‌اند، نه حکم قطعی. جذب نوری در DNA کم‌غلظت ناپایدار است و RNA/نمک/مواد آلی بر سنجش اثر دارند. برای جرم کم یا نیاز حساس، روش فلورومتری و کنترل کیفیت متناسب را بسنجید. پس از استخراج، غلظت، حجم، روش، purity metric، تاریخ و شناسه کلونی را ثبت کنید. چرخه انجماد/ذوب را کم کنید و شرایط را از نوع DNA و کاربرد بعدی بگیرید.
+
+**تمرین داده‌محور.** در گزارش ساختگی، معیار مصرف حداقل ۳۰ نانوگرم بر میکرولیتر طبق فلورومتری و قبولی کنترل مهار است. الف با جذب نوری ۸۰ و فلورومتری ۲۵ و کنترل قبول گزارش شده است. ب با جذب نوری ۴۵ و فلورومتری ۳۹ و کنترل قبول. ج با فلورومتری ۵۱ و کنترل رد. کدام را می‌پذیرید و علت رد دو نمونهٔ دیگر چیست؟
+
+**پاسخ تمرین.** فقط ب هر دو شرط تعریف‌شده را دارد. مقدار الف در روش تعیین‌شده کمتر از حد است. ج از حد مقدار بالاتر است، ولی کنترل مهار رد شده است. اختلاف دو روش اندازه‌گیری در الف نیازمند بررسی است و منشأ اختلاف از همین اعداد تعیین نمی‌شود.
+
+**خودسنجی درس.** غلظت دو نمونه یکسان است، اما یکی سیگنال آلودگی دارد. کدام را آمادهٔ مصرف اعلام می‌کنید؟
+
+**پاسخ تشریحی.** پذیرش به معیار خلوص و کاربرد بعدی وابسته است. غلظت به‌تنهایی کافی نیست.
+
+**منابع همین درس**
+
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای جداسازی و سنجش مقدار DNA.
+- [Birnboim و Doly، A Rapid Alkaline Extraction Procedure](https://doi.org/10.1093/nar/7.6.1513) برای مبنای تاریخی لیز قلیایی و غربالگری.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۳](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای اندازه‌گیری و خلوص DNA.
+- [Gallagher و Desjardins، Quantitation of DNA and RNA with Absorption and Fluorescence Spectroscopy](https://pubmed.ncbi.nlm.nih.gov/18428401/) برای تفکیک اندازه‌گیری جذبی، فلورسانس و محدودیت هر کدام.
+- [Thermo Fisher Scientific، NanoDrop: Nucleic Acid Measurement](https://vimeo.com/501312767) برای مشاهدهٔ خواندن غلظت و نوع نمونه در دستگاه.
+- [Thermo Fisher Scientific در SelectScience، NanoDrop One Finds and Fixes DNA/RNA Contamination](https://www.selectscience.net/video/nanodrop-one-spectrophotometer-finds-and-fixes-dna-rna-contamination-5139) برای خواندن اثر آلودگی بر نتیجهٔ کمی و گزارش عدم‌قطعیت.
 
 ## تمرین و پاسخ
 
