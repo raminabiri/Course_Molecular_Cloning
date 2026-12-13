@@ -14,9 +14,42 @@
 
 ## درس ۳٫۱ — قفل‌کردن توالی هدف
 
+**پیش‌نیاز** — نقشه‌خوانی و تعیین جهت درج در فاز ۲.
+
+**هدف قابل سنجش** — ثبت نسخه و جهت و مختصات یک درج آموزشی.
+
 پیش از طراحی، فایل FASTA مرجع، نسخه ژنوم/ترنسکریپت، جهت ژن، ابتدا و انتهای قطعه، ایزوفرم، intron/exon و هرگونه جهش هدف را ثبت کنید. میان DNA ژنومی، cDNA و توالی مصنوعی تفاوت بگذارید. برای سازه بیانی، تعیین کنید توالی کدکننده شامل کدون آغاز و پایان باشد یا با تگ/سکانس پایین‌دست پیوسته شود. انتخاب اشتباه isoform از خطاهای پرهزینه طراحی است.
 
+### مثال حل‌شده — مشخصات یک درج طراحی‌شده
+
+برای مدل آموزشی بدون کارکرد زیستی، سفارش فرضی شامل شناسهٔ `insert`، جهت نمایش، طول ۲۰۰ باز و نگارش دقیق دو مرز در فایل GenBank است. در [دادهٔ تمرین](../SOFTWARE.md)، فایل `parts.fasta` قطعه را جدا نگه می‌دارد و حاشیهٔ `teaching_insert` در فایل Gibson موقعیت ۴۶ تا ۲۴۵ را نشان می‌دهد. طول از مختصات یک‌مبنایی شامل ابتدا و انتها، ۲۴۵ منهای ۴۶ به‌علاوهٔ ۱، برابر ۲۰۰ است. مقایسهٔ رشتهٔ جداشده از حاشیه با رکورد FASTA بررسی می‌کند که درج درست و در جهت پیش‌بینی‌شده وارد طرح شده است.
+
+در یک مثال جداگانهٔ کدون‌سازی، ترجمهٔ دو سه‌تایی فرضی GAA و GAG هر دو گلوتامات است، اما توالی DNA آن‌ها یکسان نیست. اگر باز آخر بخشی از یک مرز لازم باشد، تغییر هم‌معنی هم باید از نظر مرز و سایر محدودیت‌های طرح بررسی شود. در این پروندهٔ غیرکدکننده، کدون‌سازی جزء مشخصات سفارش فرضی نیست.
+
+**تمرین کاربردی.** از [GenBank آموزشی](../exercises/training-circle.gb) برچسب، شناسهٔ فیلد VERSION، جهت و مختصات درج را استخراج کنید. طول درج را حساب کنید و این نتیجه را با `SEQUENCE_TEMPLATE` در [ورودی Primer3](../exercises/primer3.txt) بسنجید.
+
+**پاسخ تمرین.** برچسب `teaching_insert`، شناسهٔ `TRAINING_CIRCLE` و بازهٔ ۴۶–۲۴۵ در جهت رو به جلو است. با احتساب هر دو سر، طول ۲۰۰ باز است و با قالب Primer3 هم‌خوانی دارد. فایل شمارهٔ بازبینی جداگانه ندارد. برای بازتولید، نام فایل و هش آن را همراه شناسه ثبت کنید.
+
+**خودسنجی درس.** در طرح آموزشی، دو نسخهٔ مرجع یک باز متفاوت در مرز دارند. پیش از سفارش چه چیزی را تثبیت می‌کنید؟
+
+**پاسخ تشریحی.** شناسه و نسخه، جهت، مختصات و توالی مقصد را مشخص کنید. تغییر مرز و پیامدش بر محصول را ثبت و بازبینی کنید.
+
+**منابع همین درس**
+
+- [Primer3، راهنمای رسمی](https://primer3.org/manual.html) برای پارامتر، مختصات و ورودی Boulder-IO.
+- [Addgene Help Center، How does Addgene create plasmid maps?](https://help.addgene.org/hc/en-us/articles/115005662726-How-does-Addgene-create-plasmid-maps) برای تفسیر نقشه و قالب توالی.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۸](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای تعریف رکورد و قالب مرجع.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تعریف رکورد و قالب مرجع.
+- [Okonechnikov و همکاران، Unipro UGENE: A Unified Bioinformatics Toolkit](https://pubmed.ncbi.nlm.nih.gov/22368248/) برای پردازش و بازبینی رکورد حاشیه‌نویسی‌شده.
+- [Koressaar و Remm، Enhancements and Modifications of Primer3](https://doi.org/10.1093/bioinformatics/btm091) برای تفکیک دمای ذوب از انتخاب حدود طول محصول.
+- [SnapGene، How to Create, Open, and Import DNA Files](https://www.youtube.com/watch?v=4JebBqHdYno) برای بازکردن رکورد توالی و مدیریت فایل.
+- [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای تطبیق مختصات و حاشیه‌نویسی ویژگی با نقشه.
+
 ## درس ۳٫۲ — ساختار پرایمر
+
+**پیش‌نیاز** — نقشه‌خوانی و تعیین جهت درج در فاز ۲ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تفکیک دنبالهٔ ۵′ از بخش جفت‌شوندهٔ ۳′.
 
 - **ناحیه اتصال:** بخش ۳′ مکمل قالب است و آغازگر سنتز DNA می‌شود.
 - **دنباله ۵′ افزوده:** جایگاه آنزیم، هم‌پوشانی یا مرز اسمبلی را وارد محصول می‌کند.
@@ -25,7 +58,29 @@
 
 طول و ترکیب پرایمر را از شرایط پلیمراز و هدف انتخاب کنید؛ عدد واحدی برای همه واکنش‌ها وجود ندارد. Tm را برای ناحیه‌ای حساب کنید که در چرخه نخست به قالب می‌چسبد، مگر سامانه طراحی مشخصی چیز دیگری بگوید. دنباله بلند ۵′ در Tm اتصال نخست وارد نمی‌شود.
 
+**تمرین و دادهٔ فرضی.** دو نمایش نمادین پرایمر از ۵′ به ۳′ خوانده می‌شوند. در الف بلوک افزوده در چپ و بلوک مکمل قالب در راست است. در ب جای دو بلوک عوض شده است. در چرخهٔ نخست کدام مدل با هدف آغاز سنتز سازگار است؟ اگر گزارش Tm هر دو بلوک الف را یکجا حساب کند، چه خطایی رخ داده است؟
+
+**پاسخ تمرین.** الف بلوک مکمل را در انتهای ۳′ قرار می‌دهد و با هدف مسئله سازگار است. در ب مکمل‌بودن بلوک سمت ۵′ مشکل انتهای ۳′ را رفع نمی‌کند. برای مدل‌سازی اتصال اولیهٔ الف فقط بخش مکمل قالب را در نظر بگیرید.
+
+**خودسنجی درس.** برای برآورد اتصال اولیه کدام بخش یک پرایمر دنباله‌دار ملاک است؟
+
+**پاسخ تشریحی.** بخش ۳′ مکمل قالب برای اتصال اولیه ملاک است. دنبالهٔ ۵′ برای ساخت توالی محصول در چرخه‌های بعدی جداگانه وارسی می‌شود.
+
+**منابع همین درس**
+
+- [Untergasser و همکاران، Primer3—new capabilities and interfaces](https://doi.org/10.1093/nar/gks596) برای Tm، دایمر و قراردادهای خروجی.
+- [Primer3، راهنمای رسمی](https://primer3.org/manual.html) برای پارامتر، مختصات و ورودی Boulder-IO.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۷](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای مبانی PCR و نقش پرایمر.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای ساختار پرایمر و PCR.
+- [Koressaar و Remm، Enhancements and Modifications of Primer3](https://doi.org/10.1093/bioinformatics/btm091) برای نقش پارامترهای محاسبهٔ دمای ذوب.
+- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای مقایسهٔ طرح مرز در مونتاژ هم‌پوشان.
+- [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی مرزها و جایگاه‌های داخلی در طراحی مدل.
+
 ## درس ۳٫۳ — سنجش ویژگی پرایمر
+
+**پیش‌نیاز** — نقشه‌خوانی و تعیین جهت درج در فاز ۲ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — مقایسهٔ دو زوج پرایمر بر اساس Tm و ساختار ثانویه و اختصاصیت.
 
 برای هر پرایمر و هر زوج این موارد را بررسی کنید:
 
@@ -39,7 +94,31 @@
 
 ابزار محاسبه Tm روش‌های گوناگون دارد؛ مقدار نرم‌افزار را با بافر/نمک واقعی و دستور سازنده تفسیر کنید. Tm یک پیش‌بینی است، نه تضمین تکثیر.
 
+**تمرین و دادهٔ فرضی.** در [کارگاه نرم‌افزار](../SOFTWARE.md)، جفت ۱ از نظر مکمل‌بودن انتها در دادهٔ Primer3 رتبهٔ اول را دارد. اکنون در یک گزارش تطبیق ساختگی، جفت ۱ دو محصول هم‌اندازه در مجموعهٔ قالب‌های مجاز دارد و جفت ۰ فقط محصول هدف را نشان می‌دهد. اگر اختصاصیت شرط لازم باشد، کدام جفت وارد بازبینی بعدی می‌شود؟
+
+**پاسخ تمرین.** جفت ۱ شرط اختصاصیت مسئله را پاس نمی‌کند. جفت ۰ وارد بازبینی بعدی می‌شود، به شرط آن‌که سایر معیارهای تعریف‌شده را نیز برآورده کند. نتیجهٔ اختصاصیت به دامنه و نسخهٔ مجموعهٔ قالب‌های بررسی‌شده وابسته است.
+
+**خودسنجی درس.** دو پرایمر Tm مشابه دارند ولی انتهای ۳′ آن‌ها مکمل هم است. تصمیم چیست؟
+
+**پاسخ تشریحی.** خطر دایمر را با بررسی اتصال متقابل و اختصاصیت بسنجید. برابری Tm به‌تنهایی معیار پذیرش زوج نیست.
+
+**منابع همین درس**
+
+- [Untergasser و همکاران، Primer3—new capabilities and interfaces](https://doi.org/10.1093/nar/gks596) برای Tm، دایمر و قراردادهای خروجی.
+- [Primer3، راهنمای رسمی](https://primer3.org/manual.html) برای پارامتر، مختصات و ورودی Boulder-IO.
+- [NCBI، Primer-BLAST](https://www.ncbi.nlm.nih.gov/tools/primer-blast/) برای ارزیابی اختصاصیت.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۷](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای مبانی اتصال پرایمر به قالب.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تفسیر ویژگی پرایمر و محصول.
+- [Koressaar و Remm، Enhancements and Modifications of Primer3](https://doi.org/10.1093/bioinformatics/btm091) برای برآورد Tm.
+- [Ye و همکاران، Primer-BLAST](https://doi.org/10.1186/1471-2105-13-134) برای تمایز انتخاب زوج پرایمر و جست‌وجوی محصولات ناخواسته.
+- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای مقایسهٔ طرح مرز در مونتاژ هم‌پوشان.
+- [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی مرزها و جایگاه‌های داخلی در طراحی مدل.
+
 ## درس ۳٫۴ — دنباله بر پایه روش کلونینگ
+
+**پیش‌نیاز** — نقشه‌خوانی و تعیین جهت درج در فاز ۲ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — انتخاب نوع دنباله بر اساس منطق مرز روش.
 
 ### برش-لیگیشن
 
@@ -57,7 +136,24 @@
 
 برای Gateway، پرایمر دنباله att مناسبِ گام BP/LR را می‌گیرد. باید نوع وکتور donor/destination، جهت درج، frame و attهای باقی‌مانده را از پروتکل سامانه و نقشه توالی تطبیق دهید. توالی att را از حافظه یا یک سازه مشابه کپی نکنید؛ میان نسخه‌ها و سامانه‌ها تفاوت وجود دارد.
 
+**خودسنجی درس.** برای تعویض روش Gibson به Golden Gate کدام قسمت طرح را باید بازبینی کرد؟
+
+**پاسخ تشریحی.** هدف و محل اتصال قالب را حفظ و منطق دنباله، ساختار مرز و جایگاه‌های داخلی را بر پایهٔ نقشهٔ جدید ارزیابی کنید.
+
+**منابع همین درس**
+
+- [Gibson و همکاران، Enzymatic assembly of DNA molecules](https://doi.org/10.1038/nmeth.1318) برای سازوکار هم‌پوشانی.
+- [Engler و همکاران، A one pot, one step, precision cloning method](https://doi.org/10.1371/journal.pone.0003647) برای مبنای Golden Gate.
+- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای طراحی مرز هم‌پوشان.
+- [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی نقشه و جایگاه داخلی.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای تفکیک دنباله بر پایهٔ راهبرد اتصال.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تفکیک دنباله بر پایهٔ راهبرد اتصال.
+
 ## درس ۳٫۵ — طراحی پرایمر تأیید
+
+**پیش‌نیاز** — نقشه‌خوانی و تعیین جهت درج در فاز ۲ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — پیشنهاد خوانش مستقل برای یکی از مرزهای پوشش‌داده‌نشده.
 
 پرایمرهای مونتاژ و پرایمرهای تأیید هدف یکسان ندارند. برای غربالگری:
 
@@ -68,7 +164,29 @@
 
 PCR کلونی با پرایمرهای درون درج شاید کلونی دارای insert وارونه را هم مثبت کند؛ طراحی جهت‌دار برای پرسش جهت لازم است. PCR هم نمی‌تواند همه جهش‌های دور از محل اتصال پرایمر را رد کند.
 
+**تمرین و دادهٔ فرضی.** در [نقشهٔ Gateway آموزشی](../exercises/gateway.gb) آخرین باز درج ۲۵۴ است. دو خوانش معتبر فرضی به‌ترتیب بازه‌های ۲۲۰–۲۵۴ و ۲۴۶–۲۷۱ را می‌پوشانند. کدام خوانش می‌تواند دربارهٔ هر دو سوی مرز راست شاهد بدهد؟ روی طرح، جهت یک خوانش مستقل از طرف دیگر را مشخص کنید.
+
+**پاسخ تمرین.** خوانش نخست فقط تا آخرین باز درج می‌رسد. خوانش دوم از باز ۲۵۴ به ۲۵۵ می‌گذرد و دو طرف مرز را می‌پوشاند. یک خوانش مستقل از سمت راست می‌تواند از مختصات بالاتر به‌طرف مختصات پایین‌تر جهت داشته باشد. در گزارش، محدودهٔ باکیفیت باید شامل بازهای هر دو طرف باشد.
+
+**خودسنجی درس.** خوانش مرز چپ معتبر و خوانش راست از قبل از اتصال قطع شده است. چه نمونه‌ای از طرح تأیید لازم است؟
+
+**پاسخ تشریحی.** یک خوانش مستقل با پوشش مرز راست طراحی کنید. فاصله از مرز و جهت خوانش را روی نقشه نشان دهید.
+
+**منابع همین درس**
+
+- [Addgene، common sequencing primers](https://www.addgene.org/tools/reference/sequencing-primers/) برای موقعیت و جهت پرایمر مرجع.
+- [Sanger، Nicklen و Coulson، DNA sequencing with chain-terminating inhibitors](https://doi.org/10.1073/pnas.74.12.5463) برای مبنای توالی‌یابی.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای پوشش خوانش برای تأیید مرز.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۰](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای پوشش خوانش برای تأیید مرز.
+- [Ye و همکاران، Primer-BLAST](https://doi.org/10.1186/1471-2105-13-134) برای ارزیابی زوج پرایمر و هدف‌های جانبی.
+- [Thermo Fisher Scientific، How to Perform Sanger Sequencing](https://www.youtube.com/watch?v=ksMuuz6qNtI) برای پیوند مرحلهٔ توالی‌یابی با منشأ دادهٔ خوانش.
+- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی.
+
 ## درس ۳٫۶ — بازبینی in silico
+
+**پیش‌نیاز** — نقشه‌خوانی و تعیین جهت درج در فاز ۲ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تحویل نقشه و توالی هم‌نسخه و سازگار.
 
 1. دنباله‌ها را با نام، جهت، کارکرد، تاریخ و نسخه ثبت کنید.
 2. آمپلیکون نظری را روی توالی قالب شبیه‌سازی کنید.
@@ -77,6 +195,25 @@ PCR کلونی با پرایمرهای درون درج شاید کلونی دا�
 5. ساختارهای ثانویه پرایمر و دایمر را با ابزار معتبر وارسی کنید.
 6. specificity را در مرجع مناسب بسنجید.
 7. نفر دوم sequence-level review انجام دهد؛ ورودی‌ها و نسخه ابزار را ثبت کنید.
+
+**تمرین و دادهٔ فرضی.** یک نفر [GenBank آموزشی](../exercises/training-circle.gb) را با [FASTA قطعه‌ها](../exercises/parts.fasta) تحویل داده است. در تصویر خودش تگ را رو به عقب رسم کرده است. مشخص کنید چه چیزی را می‌توان مستقیم با فایل FASTA بررسی کرد، چه چیزی از روی GenBank معلوم می‌شود و در بستهٔ اصلاح‌شده چه چیزهایی ثبت می‌کنید.
+
+**پاسخ تمرین.** توالی رکورد درج را با استخراج بازهٔ ۴۶–۲۴۵ GenBank مقایسه کنید. جهت تگ از ویژگی `tag_placeholder` در GenBank خوانده می‌شود و در قرارداد فایل رو به جلو است. تصویر را از نقشهٔ بازبینی‌شده دوباره تهیه کنید و شناسه یا هش ورودی، جهت و قرارداد مختصات را همراه فایل ثبت کنید.
+
+**خودسنجی درس.** فایل توالی و تصویر نقشه جهت‌های متفاوتی برای تگ نشان می‌دهند. کدام را به‌عنوان تحویل علامت می‌زنید؟
+
+**پاسخ تشریحی.** نسخه و جهت هر دو را روشن کنید، توالی پیش‌بینی‌شده را با حاشیه‌نویسی سازگار کنید و خروجی همسان و قابل بازیابی تحویل دهید.
+
+**منابع همین درس**
+
+- [UGENE، Sequence View](https://ugene.net/docs/sequence-view/) برای بازبینی توالی و حاشیه‌نویسی.
+- [Primer3، راهنمای رسمی](https://primer3.org/manual.html) برای پارامتر، مختصات و ورودی Boulder-IO.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۸](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای ثبت داده و بازبینی محصول.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای ثبت داده و بازبینی محصول.
+- [Untergasser و همکاران، Primer3—new capabilities and interfaces](https://doi.org/10.1093/nar/gks596) برای بازتولید تنظیم‌ها و قرارداد خروجی.
+- [Ye و همکاران، Primer-BLAST](https://doi.org/10.1186/1471-2105-13-134) برای بازبینی مستقل اختصاصیت.
+- [SnapGene، How to Create, Open, and Import DNA Files](https://www.youtube.com/watch?v=4JebBqHdYno) برای بازکردن رکورد توالی و مدیریت فایل.
+- [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای تطبیق مختصات و حاشیه‌نویسی ویژگی با نقشه.
 
 ## تمرین و پاسخ
 
@@ -116,3 +253,7 @@ PCR کلونی با پرایمرهای درون درج شاید کلونی دا�
 - [Engler et al., 2008](https://doi.org/10.1371/journal.pone.0003647)
 - [فیلم الکتروفورز ژل Addgene](https://youtu.be/TIZRGt3YAug)
 - [فهرست ویدیوهای پروتکل Addgene](https://www.addgene.org/protocols/videos/)
+
+## تمرین ابزار و بازبینی مستقل
+
+در [کارگاه نرم‌افزاری](../SOFTWARE.md) پروندهٔ Primer3 را باز کنید و برای هر پرایمر جهت، محدودهٔ اتصال، اندازهٔ محصول و خروجی نسخهٔ ابزار را ثبت کنید. اگر پرایمر راست را عین توالی خوانده‌شده روی رشتهٔ مرجع گزارش کنید، پاسخ معتبر نیست. دامنهٔ اتصال روی رشتهٔ مرجع را با مکمل معکوس پرایمر راست تطبیق دهید.
