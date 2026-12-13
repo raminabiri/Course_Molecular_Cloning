@@ -6,6 +6,10 @@
 
 ## درس ۱۳٫۱ — CRISPR/Cas9 و ترمیم DNA
 
+**پیش‌نیاز** — مفهوم ژنوتیپ و فنوتیپ و حدود تأیید در فاز ۹.
+
+**هدف قابل سنجش** — تفکیک تغییر ژنوتیپ و فنوتیپ در تفسیر دادهٔ فرضی.
+
 Cas9 به راهنمای RNA و PAM سازگار نیاز دارد تا محل هدف را بشناسد و برش ایجاد کند. پاسخ سلول می‌تواند از NHEJ یا HDR بگذرد:
 
 - **NHEJ:** ترمیم انتهای شکسته بدون الگوی donor؛ گاهی indel ایجاد می‌کند، اما حاصل دقیق و یکسان تضمین نمی‌شود.
@@ -15,28 +19,118 @@ Cas9 به راهنمای RNA و PAM سازگار نیاز دارد تا محل �
 
 ویرایش DNA را با نمایش guide plasmid یا حضور marker یکی نگیرید. کنترل non-targeting، کنترل مثبت بی‌خطر، ارزیابی بقا، توالی‌یابی جایگاه و آزمون کارکرد لازم‌اند.
 
+**خودسنجی درس.** در دادهٔ ساختگی فنوتیپ تغییر کرده ولی ژنوتیپ ثبت نشده است. کدام ادعا مجاز است؟
+
+**پاسخ تشریحی.** تغییر فنوتیپ مشاهده شده است. نوع تغییر ژنتیکی برای نسبت‌دادن علت به دادهٔ مستقل نیاز دارد.
+
+**منابع همین درس**
+
+- [Addgene، CRISPR Guide](https://www.addgene.org/guides/crispr/) برای مقایسهٔ مفهومی سامانه‌ها.
+- [iBiology، Jennifer Doudna: Genome Engineering with CRISPR-Cas9](https://www.ibiology.org/genetics-and-gene-regulation/crispr-cas9/) برای درک مفهومی منشأ و سازوکار.
+- [iBiology و Science Communication Lab، Good Chemistry](https://www.ibiology.org/genetics-and-gene-regulation/doudna-charpentier-nobel-prize-crispr/) برای زمینهٔ کشف و خواندن روایت یک مطالعهٔ بنیادی.
+- [Desmond Nicholl، An Introduction to Genetic Engineering، ویرایش ۴، فصل ۱۲](https://www.cambridge.org/highereducation/books/an-introduction-to-genetic-engineering/2A7AAFE7AFAFD680E7CE19F1697CB29D/genome-editing/7F955056F14B9D8534BEB2A6E87CCB57) برای مقایسهٔ مفهومی نوکلئازهای هدفمند و نسل‌های ویرایش.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای معرفی ویرایش با نوکلئاز برنامه‌پذیر.
+- [Jinek و همکاران، A Programmable Dual-RNA-Guided DNA Endonuclease](https://doi.org/10.1126/science.1225829) برای پیشینهٔ سازوکار Cas9.
+- [Hsu، Lander و Zhang، Development and Applications of CRISPR-Cas9](https://doi.org/10.1016/j.cell.2014.05.010) برای رده‌بندی مفهومی مسیرهای نتیجه و محدودیت ادعا.
+
 ## درس ۱۳٫۲ — CRISPRi و CRISPRa
+
+**پیش‌نیاز** — مفهوم ژنوتیپ و فنوتیپ و حدود تأیید در فاز ۹ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — مقایسهٔ تنظیم افزایشی و کاهشی با تغییر توالی.
 
 CRISPRi از سامانه غیربرشی یا مهارشده برای کاهش رونویسی هدف بهره می‌برد؛ CRISPRa فعال‌سازی رونویسی را با domainهای فعال‌کننده دنبال می‌کند. این سامانه‌ها بیان را تنظیم می‌کنند و هدف آن‌ها تغییر توالی DNA نیست. جایگاه guide نسبت به promoter/TSS، نوع سلول، سامانه fusion، کنترل بیان و سنجه RNA/protein باید ارزیابی شوند.
 
+**خودسنجی درس.** سیگنال بیان کاهش یافته، اما توالی هدف تغییر نکرده است. این داده با چه توضیح مفهومی سازگار است؟
+
+**پاسخ تشریحی.** با تنظیم کاهشی بیان سازگار است. نوع سازوکار به کنترل‌ها و دادهٔ مستقل بستگی دارد.
+
+**منابع همین درس**
+
+- [Addgene، CRISPR Guide](https://www.addgene.org/guides/crispr/) برای مقایسهٔ مفهومی سامانه‌ها.
+- [Desmond Nicholl، An Introduction to Genetic Engineering، ویرایش ۴، فصل ۱۲](https://www.cambridge.org/highereducation/books/an-introduction-to-genetic-engineering/2A7AAFE7AFAFD680E7CE19F1697CB29D/genome-editing/7F955056F14B9D8534BEB2A6E87CCB57) برای مقایسهٔ مفهومی نوکلئازهای هدفمند و نسل‌های ویرایش.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۱](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای جداسازی سنجهٔ بیان از تغییر ژنوتیپ.
+- [Qi و همکاران، Repurposing CRISPR for Sequence-Specific Control of Gene Expression](https://doi.org/10.1016/j.cell.2013.02.022) برای منطق سرکوب رونویسی با Cas9 غیربرشی.
+- [Using CRISPR to Understand and Manipulate Gene Regulation](https://pubmed.ncbi.nlm.nih.gov/33913466/) برای مقایسهٔ مفهومی مهار و فعال‌سازی.
+- [Jonathan Weissman، Turning Genes On and Off with CRISPRa and CRISPRi](https://vimeo.com/157663934) برای مقایسهٔ مفهومی افزایش و کاهش بیان.
+- [CRISPRi and CRISPRa](https://www.youtube.com/watch?v=bRlQcIAtThk) برای مرور تفاوت مهار و فعال‌سازی رونویسی.
+
 ## درس ۱۳٫۳ — Base editing و Prime editing
+
+**پیش‌نیاز** — مفهوم ژنوتیپ و فنوتیپ و حدود تأیید در فاز ۹ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تفکیک خروجی‌های پیش‌بینی‌شدهٔ Base و Prime در سطح مفهومی.
 
 - **Base editing:** تغییر شیمیایی نوع مشخصی از بازها در پنجره ویرایش؛ محدودیت دامنه تغییر، bystander edits و وابستگی به زمینه توالی دارد.
 - **Prime editing:** سامانه راهنمایی‌شده با RNA و reverse transcriptase برای جایگزینی/درج/حذف‌های تعریف‌شده؛ طراحی pegRNA و کارایی به جایگاه و سلول وابسته است.
 
 هر دو باید با توالی‌یابی هدف، بررسی تغییرهای جانبی و آزمون فنوتیپی ارزیابی شوند. ادعای «ویرایش دقیق» تنها بر پایه نوع سامانه کافی نیست.
 
+**خودسنجی درس.** در یک سؤال نظری، یک باز تغییر کرده اما هیچ اطلاعاتی از روش ندارید. آیا Base یا Prime قابل تشخیص است؟
+
+**پاسخ تشریحی.** خیر. نتیجهٔ نهایی بدون مشخصات روش و شواهد زمینه اجازهٔ استنباط سازوکار نمی‌دهد.
+
+**منابع همین درس**
+
+- [Addgene، CRISPR Guide](https://www.addgene.org/guides/crispr/) برای مقایسهٔ مفهومی سامانه‌ها.
+- [Desmond Nicholl، An Introduction to Genetic Engineering، ویرایش ۴، فصل ۱۲](https://www.cambridge.org/highereducation/books/an-introduction-to-genetic-engineering/2A7AAFE7AFAFD680E7CE19F1697CB29D/genome-editing/7F955056F14B9D8534BEB2A6E87CCB57) برای مقایسهٔ مفهومی نوکلئازهای هدفمند و نسل‌های ویرایش.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ تفاوت تغییر باز و برش.
+- [Komor و همکاران، Programmable Editing of a Target Base](https://pubmed.ncbi.nlm.nih.gov/27096365/) برای تفاوت مفهومی تغییر باز و شکست دورشته‌ای.
+- [Anzalone و همکاران، Search-and-Replace Genome Editing](https://pubmed.ncbi.nlm.nih.gov/31634902/) برای تمایز رونوشت الگو در Prime از تبدیل مستقیم باز.
+- [Broad Institute، Base Editing and Prime Editing: Precise Chemistry](https://www.broadinstitute.org/videos/base-editing-and-prime-editing-precise-chemistry-genome-without-double-strand-dna-breaks) برای مقایسهٔ مفهومی دو روش.
+- [David Liu در TED، Can We Cure Genetic Diseases by Rewriting DNA?](https://www.youtube.com/watch?v=ONs9FCY74p0) برای زمینهٔ علمی و ترجمهٔ درمانی ویرایش باز.
+
 ## درس ۱۳٫۴ — TALEN و ZFN
+
+**پیش‌نیاز** — مفهوم ژنوتیپ و فنوتیپ و حدود تأیید در فاز ۹ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — برچسب‌گذاری دامنهٔ شناسایی و اثرگذار در نمودار.
 
 TALEN و zinc finger nuclease پروتئین‌های اتصال‌دهنده DNA را با nuclease ترکیب می‌کنند. طراحی هر هدف به شناخت قواعد اتصال، dimerization و اختصاصیت نیاز دارد. آن‌ها در مقایسه با CRISPR پیچیدگی ساخت متفاوت دارند، اما اختصاصیت و off-target همچنان نیازمند بررسی است.
 
+**خودسنجی درس.** نام TALEN روی نمودار دیده می‌شود. کدام بخش مفهوم را توضیح می‌دهد؟
+
+**پاسخ تشریحی.** تمایز دامنهٔ تشخیص هدف و دامنهٔ اثرگذار را روی نمودار مفهومی مشخص کنید.
+
+**منابع همین درس**
+
+- [Addgene، CRISPR Guide](https://www.addgene.org/guides/crispr/) برای مقایسهٔ مفهومی سامانه‌ها.
+- [Desmond Nicholl، An Introduction to Genetic Engineering، ویرایش ۴، فصل ۱۲](https://www.cambridge.org/highereducation/books/an-introduction-to-genetic-engineering/2A7AAFE7AFAFD680E7CE19F1697CB29D/genome-editing/7F955056F14B9D8534BEB2A6E87CCB57) برای مقایسهٔ مفهومی نوکلئازهای هدفمند و نسل‌های ویرایش.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ نوکلئاز برنامه‌پذیر.
+- [Wood و همکاران، Targeted Genome Editing across Species Using ZFNs and TALENs](https://pubmed.ncbi.nlm.nih.gov/21700836/) برای مقایسهٔ دو خانواده در مطالعهٔ بنیادی.
+- [Hsu، Lander و Zhang، Development and Applications of CRISPR-Cas9](https://doi.org/10.1016/j.cell.2014.05.010) برای رده‌بندی مفهومی مسیرهای نتیجه و محدودیت ادعا.
+- [Harrison Ngue، But What Is CRISPR-Cas9?](https://www.youtube.com/watch?v=ANehpGhbuF4) برای نمایش مفهومی تاریخچهٔ ZFN، TALEN و Cas9.
+- [iBiology، Jennifer Doudna: Genome Engineering with CRISPR-Cas9](https://www.ibiology.org/genetics-and-gene-regulation/crispr-cas9/) برای مقایسهٔ تاریخی سامانه‌های هدف‌گیری.
+
 ## درس ۱۳٫۵ — RNA interference: siRNA و shRNA
+
+**پیش‌نیاز** — مفهوم ژنوتیپ و فنوتیپ و حدود تأیید در فاز ۹ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تفسیر کاهش RNA همراه با محدودیت ادعا.
 
 RNAi بیان RNA هدف را پس از رونویسی کاهش می‌دهد؛ توالی هدف به RNAهای کوتاه راهنما می‌رسد و با ماشین سلولی به mRNA مکمل هدایت می‌شود. **siRNA** اغلب به‌صورت RNA کوتاه وارد می‌شود؛ **shRNA** از سازه DNA رونویسی می‌شود و hairpin RNA می‌سازد. knockdown با knockout یکی نیست: ژن ممکن است باقی باشد و کاهش ناقص/موقت رخ دهد.
 
 برای تفسیر، چند راهنمای مستقل، کنترل non-targeting، کنترل rescue و اندازه‌گیری RNA و پروتئین لازم‌اند. اثر خارج از هدف می‌تواند phenotype مشابه بسازد.
 
+**خودسنجی درس.** مقدار RNA کم شده است. آیا حذف ژن اثبات می‌شود؟
+
+**پاسخ تشریحی.** خیر. کاهش RNA می‌تواند با تنظیم بیان سازگار باشد؛ ادعای حذف نیاز به دادهٔ ژنوتیپ دارد.
+
+**منابع همین درس**
+
+- [Addgene، CRISPR Guide](https://www.addgene.org/guides/crispr/) برای مقایسهٔ مفهومی سامانه‌ها.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۸](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای مبنای RNAi و تمایز دادهٔ RNA از ژنوتیپ.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ مهار بیان با RNA.
+- [Fire و همکاران، Potent and Specific Genetic Interference by Double-Stranded RNA](https://doi.org/10.1038/35888) برای پایهٔ تجربی تمایز خاموشی بیان از تغییر DNA.
+- [Fire، Gene Silencing by Double-Stranded RNA](https://pubmed.ncbi.nlm.nih.gov/17722137/) برای تفسیر مفهومی داده‌های RNAi.
+- [Silencing Genes: The Fascinating Mechanism of RNA Interference](https://www.youtube.com/watch?v=cL-IZnpY6Qg) برای نمایش مفهومی خاموشی ژن.
+- [UMass Chan Medical School، What Is RNAi?](https://www.umassmed.edu/rti/biology/rna/how-rnai-works/) برای فیلم آموزشی نقش RNA در تنظیم بیان.
+
 ## درس ۱۳٫۶ — جهش‌زایی و تکامل هدایت‌شده
+
+**پیش‌نیاز** — مفهوم ژنوتیپ و فنوتیپ و حدود تأیید در فاز ۹ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تشخیص فرق نامزد غربالگری و صفت تأییدشده.
 
 - **Site-directed mutagenesis:** تغییر مشخص، با پرایمر/روش طراحی‌شده؛ توالی ناحیه باید تأیید شود.
 - **Saturation mutagenesis:** بررسی دامنه‌ای از جایگزینی‌ها در یک یا چند جایگاه؛ اندازه نظری و پوشش تعیین‌کننده است.
@@ -46,9 +140,42 @@ RNAi بیان RNA هدف را پس از رونویسی کاهش می‌دهد؛ 
 
 پس از هر دور انتخاب، توالی و فنوتیپ برگزیده را مستقل بررسی کنید؛ افزایش خروجی در یک آزمون ممکن است از رشد سریع‌تر یا سوگیری کتابخانه بیاید.
 
+**خودسنجی درس.** صفت مطلوب پس از غربالگری مشاهده شد ولی در تکرار مستقل برگشت. گزارش چگونه اصلاح می‌شود؟
+
+**پاسخ تشریحی.** آن را نامزد اولیه‌ای بنامید که تأیید مستقل نشده است و تفاوت شرایط و زمینه را ثبت کنید.
+
+**منابع همین درس**
+
+- [WHO، Laboratory Biosafety Manual، ویرایش ۴](https://www.who.int/publications/i/item/9789240011311) برای ارزیابی خطر و قواعد پایه.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۴](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای تمایز مفهومی تنوع و جهش‌زایی.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۱](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تفکیک سنجهٔ عملکرد از تأیید تغییر.
+- [Nobel Prize، Frances Arnold: Innovation by Evolution](https://www.youtube.com/watch?v=6hOZ5e0g9Uo) برای مقایسهٔ انتخاب و غربالگری با مثال آنزیم صنعتی.
+- [Chen و Arnold، Random Mutagenesis to Enhance the Activity of Subtilisin](https://pubmed.ncbi.nlm.nih.gov/18600995/) برای نمونهٔ تفسیر کارکرد آنزیم صنعتی پس از غربالگری.
+- [Chen و همکاران، Enzyme Engineering for Nonaqueous Solvents](https://doi.org/10.1038/nbt1191-1073) برای مقایسهٔ انتخاب بر اساس معیار عملکرد تعریف‌شده.
+- [Nobel Prize، Gregory Winter: Harnessing Evolution to Make Medicines](https://www.youtube.com/watch?v=kV8BXi3aRsI) برای تمایز تنوع اولیه، گزینش و تأیید کارکرد در یک مثال تاریخی.
+
 ## درس ۱۳٫۷ — Off-target و اعتبارسنجی
 
+**پیش‌نیاز** — مفهوم ژنوتیپ و فنوتیپ و حدود تأیید در فاز ۹ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تعیین دامنهٔ ادعا برای دادهٔ خارج از هدف.
+
 ارزیابی off-target چند لایه دارد: پیش‌بینی توالی‌محور، آزمون جایگاه‌های نامزد، توالی‌یابی هدفمند، کنترل‌های ژنتیکی و مقایسه فنوتیپی. هر روش محدودیت حساسیت دارد. راهنمای غیرهدف، کنترل بدون nuclease، کنترل rescue و تکرار زیستی به جداسازی اثر کمک می‌کنند. داده خام، reference genome و نسخه ابزار را ثبت کنید.
+
+**خودسنجی درس.** گزارش می‌گوید «در سه جایگاه بررسی‌شده تغییری دیده نشد». ادعای مجاز چیست؟
+
+**پاسخ تشریحی.** عدم مشاهده در همان سه جایگاه، با حد تشخیص همان سنجه. نتیجه به همهٔ ژنوم تعمیم ندارد.
+
+**منابع همین درس**
+
+- [Addgene، CRISPR Guide](https://www.addgene.org/guides/crispr/) برای مقایسهٔ مفهومی سامانه‌ها.
+- [WHO، Laboratory Biosafety Manual، ویرایش ۴](https://www.who.int/publications/i/item/9789240011311) برای ارزیابی خطر و قواعد پایه.
+- [Desmond Nicholl، An Introduction to Genetic Engineering، ویرایش ۴، فصل ۱۲](https://www.cambridge.org/highereducation/books/an-introduction-to-genetic-engineering/2A7AAFE7AFAFD680E7CE19F1697CB29D/genome-editing/7F955056F14B9D8534BEB2A6E87CCB57) برای مقایسهٔ مفهومی نوکلئازهای هدفمند و نسل‌های ویرایش.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای حدود مشاهده توسط سنجه‌های توالی‌یابی.
+- [Hsu و همکاران، DNA Targeting Specificity of RNA-Guided Cas9 Nucleases](https://doi.org/10.1038/nbt.2647) برای خواندن شواهد تشخیص رخدادهای خارج از هدف.
+- [Pattanayak و همکاران، High-Throughput Profiling of Off-Target DNA Cleavage](https://doi.org/10.1038/nbt.2673) برای مقایسهٔ پیش‌بینی با شاهد سنجش.
+- [FDA، Safety Assessment of Genome Editing in Gene Therapy](https://www.youtube.com/watch?v=T4wLbpisyUA) برای درک محدودهٔ شواهد ایمنی و محدودیت فراخوان.
+- [Harrison Ngue، But What Is CRISPR-Cas9?](https://www.youtube.com/watch?v=ANehpGhbuF4) برای نمایش مفهومی تاریخچهٔ ZFN، TALEN و Cas9.
 
 ## تمرین و پاسخ
 
