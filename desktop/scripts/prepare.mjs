@@ -7,7 +7,7 @@ const scriptDir = dirname(fileURLToPath(import.meta.url));
 const desktopDir = resolve(scriptDir, '..');
 const courseDir = resolve(desktopDir, '..');
 const generatedPath = resolve(desktopDir, 'src/course.generated.json');
-const contentDirs = ['modules', 'protocols', 'vectors'];
+const contentDirs = ['modules', 'protocols', 'vectors', 'exercises'];
 
 async function collectFiles(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
@@ -58,7 +58,9 @@ function parseExam(markdown) {
     throw new Error('بخش‌های پرسش‌ها و پاسخ‌نامه در ASSESSMENT.md پیدا نشد.');
   }
   const questions = numberedItems(markdown.slice(questionsStart, answersStart));
-  const answers = numberedItems(markdown.slice(answersStart), true);
+  const answerBody = markdown.slice(answersStart + '## پاسخ‌نامه تشریحی'.length);
+  const nextSection = answerBody.search(/^## /m);
+  const answers = numberedItems(nextSection < 0 ? answerBody : answerBody.slice(0, nextSection), true);
   if (!questions.length || questions.length !== answers.length) {
     throw new Error('تعداد پرسش‌ها و پاسخ‌های ASSESSMENT.md برابر نیست.');
   }
@@ -87,7 +89,11 @@ const assets = {};
 for (const path of allContentFiles) {
   const relativePath = repoPath(path);
   if (relativePath.endsWith('.md')) pages[relativePath] = await readFile(path, 'utf8');
-  else if (relativePath.endsWith('.csv')) assets[relativePath] = await readFile(path, 'utf8');
+  else if (/\.(csv|fasta|gb|tsv|txt|py)$/.test(relativePath)) {
+    assets[relativePath] = await readFile(path, 'utf8');
+  } else if (/\.(ab1|png)$/.test(relativePath)) {
+    assets[relativePath] = await readFile(path, 'base64');
+  }
 }
 
 const modulePaths = [

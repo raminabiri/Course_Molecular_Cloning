@@ -83,3 +83,7 @@
 - [NEB DNA Assembly and Cloning Resources](https://www.neb.com/en-us/tools-and-resources/feature-articles/dna-assembly-and-cloning)
 - [Thermo Fisher Scientific Protocols](https://www.thermofisher.com/us/en/home/references/protocols.html)
 - [WHO Laboratory Biosafety Manual](https://www.who.int/publications/i/item/9789240011311)
+
+### تمرین حل‌شدهٔ کنترل واحد و تعداد قطعات
+
+برای DNA دورشته‌ای، جرم مولی تقریبی هر جفت‌باز ۶۶۰ گرم بر مول است. اگر طول را به bp و جرم را به ng بنویسید، مقدار در fmol تقریباً برابر `جرم × ۱٬۰۰۰٬۰۰۰ ÷ (۶۶۰ × طول)` است. نمونهٔ فرضی ۶۶ ng از قطعهٔ ۱٬۰۰۰ bp برابر ۱۰۰ fmol و همین جرم از قطعهٔ ۴٬۰۰۰ bp برابر ۲۵ fmol است. برای ۲۵ fmol از هر قطعهٔ ۱٬۰۰۰ bp فقط ۱۶٫۵ ng لازم است. اگر طرح دو قطعهٔ کوتاه متمایز دارد، مقدار هر قطعه را جدا بنویسید. در جمع جرم، هر دو سهم می‌آیند؛ در بررسی نسبت، هر هویت قطعه باید مستقل دیده شود. تبدیل جرم به حجم به غلظت همان لوله نیاز دارد.

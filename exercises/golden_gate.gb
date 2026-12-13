@@ -1,0 +1,18 @@
+LOCUS       GOLDEN_GATE              298 bp    DNA     linear   SYN 01-JAN-2000
+DEFINITION  Synthetic nonfunctional teaching map, not a vector.
+ACCESSION   GOLDEN_GATE
+VERSION     GOLDEN_GATE
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     misc_feature    50..249
+                     /label="teaching_insert"
+ORIGIN
+        1 agttctaagc actttcacgc aacgcaggac ccactaccgg atgctgctag ggcctggagc
+       61 cataggcatg catcctactt cggccgaccg tattactcgg ctaaagtcct ttcaagtcca
+      121 ggggagaagg ggtcttgcag acatgccatc aaggcatact aatggattag ttaggaccga
+      181 aagtttcttc gtacgtatca cgataattct ggaacggtag gcgccaccga tcaggtaggg
+      241 cgatgctggt acgtggtctc ctgattaaga ctaactatta tatcaaatcc agtgaagg
+//

@@ -1,0 +1,18 @@
+LOCUS       GIBSON                   290 bp    DNA     linear   SYN 01-JAN-2000
+DEFINITION  Synthetic nonfunctional teaching map, not a vector.
+ACCESSION   GIBSON
+VERSION     GIBSON
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     misc_feature    46..245
+                     /label="teaching_insert"
+ORIGIN
+        1 agttctaagc actttcacgc aacgcaggac ccactaccgg atgctgggcc tggagccata
+       61 ggcatgcatc ctacttcggc cgaccgtatt actcggctaa agtcctttca agtccagggg
+      121 agaaggggtc ttgcagacat gccatcaagg catactaatg gattagttag gaccgaaagt
+      181 ttcttcgtac gtatcacgat aattctggaa cggtaggcgc caccgatcag gtagggcgat
+      241 gctggtggtc tcctgattaa gactaactat tatatcaaat ccagtgaagg
+//

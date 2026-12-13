@@ -1,0 +1,7 @@
+method	side	status	observed
+gibson	left	clear	ACCGGATGCTGGGCCTGGAG
+gibson	right	clear	GCGATGCTGGTGGTCTCCTG
+golden_gate	left	clear	GATGCTGCTAGGGCCTGGAG
+golden_gate	right	clear	GCGATGCTGGATACGTGGTCT
+gateway	left	clear	TCGCACTAAGGGGCCTGGAG
+gateway	right	peak_overlap	GCGATGCTGGNNNNNNNNNN

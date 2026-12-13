@@ -1,0 +1,9 @@
+method	product_end	vector_label	sample	control	colony_count	insert_screen	left_boundary	right_boundary	function_readout
+TA	A	TA	TA-N	vector_only	1	absent	not_read	not_read	not_measured
+TA	A	TA	TA-1	candidate	NA	present	forward	forward	not_measured
+TA	A	TA	TA-2	candidate	NA	present	reverse	reverse	not_measured
+Blunt	blunt	symmetric_blunt	BL-N	vector_only	9	absent	not_read	not_read	not_measured
+Blunt	blunt	symmetric_blunt	BL-1	candidate	NA	absent	empty	empty	not_measured
+TOPO	blunt	Zero_Blunt	TO-N	vector_only	0	not_applicable	not_read	not_read	not_measured
+TOPO	blunt	Zero_Blunt	TO-1	candidate	NA	present	forward	ambiguous	not_measured
+TOPO	blunt	Zero_Blunt	TO-2	candidate	NA	present	forward	forward	not_measured

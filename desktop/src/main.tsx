@@ -80,8 +80,8 @@ function resolveLocalPath(currentPath: string, href: string): string {
   return pieces.join('/');
 }
 
-function downloadText(name: string, text: string, type: string): void {
-  const url = URL.createObjectURL(new Blob([text], { type }));
+function downloadFile(name: string, content: BlobPart, type: string): void {
+  const url = URL.createObjectURL(new Blob([content], { type }));
   const anchor = document.createElement('a');
   anchor.href = url;
   anchor.download = name;
@@ -178,7 +178,14 @@ function App() {
       setAppError(`فایل «${path}» در بستهٔ برنامه پیدا نشد.`);
       return;
     }
-    downloadText(path.split('/').pop() ?? 'course-data.csv', content, 'text/csv;charset=utf-8');
+    const name = path.split('/').pop() ?? 'course-data';
+    if (/\.(ab1|png)$/.test(path)) {
+      const bytes = Uint8Array.from(atob(content), character => character.charCodeAt(0));
+      downloadFile(name, bytes, path.endsWith('.png') ? 'image/png' : 'application/octet-stream');
+      return;
+    }
+    const mimeType = path.endsWith('.csv') ? 'text/csv;charset=utf-8' : 'text/plain;charset=utf-8';
+    downloadFile(name, content, mimeType);
   }
 
   function handleMarkdownLink(event: MouseEvent<HTMLAnchorElement>, href: string | undefined) {
@@ -364,6 +371,7 @@ function App() {
             ['CURRICULUM.md', 'نقشهٔ درس‌ها'],
             ['GLOSSARY.md', 'واژه‌نامه'],
             ['REFERENCES.md', 'منابع و فیلم‌ها'],
+            ['SOFTWARE.md', 'کارگاه نرم‌افزار'],
             ['protocols/README.md', 'دفترچهٔ پروتکل‌ها'],
           ].map(([path, title]) => (
             <button type="button" key={path} className={view === 'page' && page === path ? 'nav-item selected' : 'nav-item'} onClick={() => openPage(path)}>
@@ -458,6 +466,9 @@ function App() {
                 <div className="score-pill">نمرهٔ ثبت‌شده: {fa(examScore)} از {fa(examMaximum)}</div>
               </div>
               <p className="muted">پاسخ خود را بنویسید، سپس پاسخ راهنما را ببینید و نمره را خودتان ثبت کنید. نرم‌افزار پاسخ‌ها را خودکار ارزیابی نمی‌کند.</p>
+              <button type="button" className="secondary" onClick={() => openPage('ASSESSMENT.md')}>
+                مسئله‌های پروژهٔ پایانی و معیار نمره‌دهی
+              </button>
               <div className="exam-list">
                 {course.exam.map((question: ExamQuestion) => {
                   const key = `exam-${question.number}`;
@@ -792,7 +803,7 @@ function Notes({
   const paths = [...new Set([...saved.bookmarks, ...notePaths])];
 
   function exportBackup() {
-    downloadText(
+    downloadFile(
       'molecular-cloning-course-progress.json',
       JSON.stringify(saved, null, 2),
       'application/json;charset=utf-8',

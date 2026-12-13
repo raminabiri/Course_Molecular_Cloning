@@ -1,0 +1,19 @@
+LOCUS       GATEWAY                  308 bp    DNA     linear   SYN 01-JAN-2000
+DEFINITION  Synthetic nonfunctional teaching map, not a vector.
+ACCESSION   GATEWAY
+VERSION     GATEWAY
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     misc_feature    55..254
+                     /label="teaching_insert"
+ORIGIN
+        1 agttctaagc actttcacgc aacgcaggac ccactaccgg atgctcgcac taaggggcct
+       61 ggagccatag gcatgcatcc tacttcggcc gaccgtatta ctcggctaaa gtcctttcaa
+      121 gtccagggga gaaggggtct tgcagacatg ccatcaaggc atactaatgg attagttagg
+      181 accgaaagtt tcttcgtacg tatcacgata attctggaac ggtaggcgcc accgatcagg
+      241 tagggcgatg ctggtctgtg gagtggtctc ctgattaaga ctaactatta tatcaaatcc
+      301 agtgaagg
+//

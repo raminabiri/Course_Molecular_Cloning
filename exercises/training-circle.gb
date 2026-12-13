@@ -1,0 +1,29 @@
+LOCUS       TRAINING_CIRCLE          290 bp    DNA     circular SYN 01-JAN-2000
+DEFINITION  Synthetic circular teaching drawing; labels are placeholders, not
+            functional elements.
+ACCESSION   TRAINING_CIRCLE
+VERSION     TRAINING_CIRCLE
+KEYWORDS    .
+SOURCE
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     misc_feature    1..14
+                     /label="origin_placeholder"
+     misc_feature    complement(16..28)
+                     /label="marker_placeholder"
+     misc_feature    31..43
+                     /label="promoter_placeholder"
+     misc_feature    46..245
+                     /label="teaching_insert"
+     misc_feature    246..257
+                     /label="tag_placeholder"
+     misc_feature    265..284
+                     /label="terminator_placeholder"
+ORIGIN
+        1 agttctaagc actttcacgc aacgcaggac ccactaccgg atgctgggcc tggagccata
+       61 ggcatgcatc ctacttcggc cgaccgtatt actcggctaa agtcctttca agtccagggg
+      121 agaaggggtc ttgcagacat gccatcaagg catactaatg gattagttag gaccgaaagt
+      181 ttcttcgtac gtatcacgat aattctggaa cggtaggcgc caccgatcag gtagggcgat
+      241 gctggtggtc tcctgattaa gactaactat tatatcaaat ccagtgaagg
+//
