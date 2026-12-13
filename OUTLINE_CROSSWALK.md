@@ -105,17 +105,17 @@
 
 | ردیف | سرفصل اولیه | درس مسئول | وضعیت |
 |---:|---|---|---|
-| 1 | Yeast Cloning | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | درون درس مشترک |
-| 2 | Saccharomyces cerevisiae Cloning | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | درون درس مشترک |
-| 3 | Pichia pastoris Cloning | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | درون درس مشترک |
+| 1 | Yeast Cloning | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
+| 2 | Saccharomyces cerevisiae Cloning | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
+| 3 | Pichia pastoris Cloning | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
 | 4 | Yeast Transformation | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | درون درس مشترک |
-| 5 | Yeast Homologous Recombination | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | درون درس مشترک |
+| 5 | Yeast Homologous Recombination | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
 | 6 | Yeast Artificial Chromosome (YAC) | [12.5](modules/phase-12-libraries-display.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B2%DB%B5--%D8%AF%D8%B1%D8%AC-%D8%A8%D8%B2%D8%B1%DA%AF-bac-yac-fosmid-%D9%88-cosmid) | تمرین‌دار |
-| 7 | Yeast Two-Hybrid System | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | درون درس مشترک |
-| 8 | Yeast One-Hybrid System | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | درون درس مشترک |
-| 9 | Yeast Three-Hybrid System | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | درون درس مشترک |
+| 7 | Yeast Two-Hybrid System | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
+| 8 | Yeast One-Hybrid System | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
+| 9 | Yeast Three-Hybrid System | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
 | 10 | Yeast Display | [12.4](modules/phase-12-libraries-display.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B2%DB%B4--%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D9%81%D8%A7%DA%98%DB%8C-%D8%A8%D8%A7%DA%A9%D8%AA%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D9%85%D8%AE%D9%85%D8%B1%DB%8C-%D8%B1%DB%8C%D8%A8%D9%88%D8%B2%D9%88%D9%85%DB%8C-%D9%88-mrna) | تمرین تفسیری |
-| 11 | Yeast Expression Systems | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | درون درس مشترک |
+| 11 | Yeast Expression Systems | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
 
 ## ۷. کلونینگ در سلول‌های حشرات
 
@@ -143,11 +143,11 @@
 | 7 | Electroporation | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
 | 8 | Nucleofection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
 | 9 | Polyethylenimine (PEI) Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 10 | Transient Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 11 | Stable Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 12 | Stable Cell Line Generation | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 13 | Clonal Cell Line Selection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 14 | Reporter Cell Line Construction | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
+| 10 | Transient Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 11 | Stable Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 12 | Stable Cell Line Generation | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 13 | Clonal Cell Line Selection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 14 | Reporter Cell Line Construction | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
 | 15 | Recombinant Protein Expression in Mammalian Cells | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
 
 ## ۹. وکتورهای ویروسی و انتقال ژن
