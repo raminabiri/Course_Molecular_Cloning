@@ -6,6 +6,10 @@
 
 ## درس ۹٫۱ — لایه‌های اعتبارسنجی
 
+**پیش‌نیاز** — تمایز غربالگری و تأیید از فاز ۸.
+
+**هدف قابل سنجش** — تعیین سطح شواهد هر نمونه و محاسبهٔ نسبت نسخه.
+
 هر سازه چند پرسش مستقل دارد:
 
 1. **هویت فیزیکی:** پلاسمید یا قطعه وجود دارد؟
@@ -17,7 +21,32 @@
 
 PCR کلونی یا مقاومت آنتی‌بیوتیکی تنها بخشی از این پرسش‌ها را پاسخ می‌دهد.
 
+### تمرین حل‌شده — خواندن برآورد تعداد نسخه
+
+در دادهٔ فرضی حاصل از سنجش کالیبره‌شده، نمونه ۲۴۰ نسخه از نشانگر پلاسمیدی و ۸۰ نسخه از نشانگر مرجع کروموزومی دارد. به شرط یک نسخه از هر نشانگر در مولکول هدف و نبود سوگیری سنجش، نسبت ۳ نسخهٔ پلاسمیدی به هر معادل کروموزوم است. برای گزارش «در هر سلول» به رابطهٔ معادل کروموزوم با تعداد سلول نیاز دارید. گزارش میانگین جمعیت نیز توزیع تعداد نسخه میان سلول‌ها یا حفظ پلاسمید در نسل‌های بعد را نشان نمی‌دهد.
+
+**تمرین و پاسخ.** اگر در نمونهٔ دوم ۲۴۰ نسخهٔ پلاسمیدی و ۱۲۰ نسخهٔ مرجع اندازه‌گیری شود، پاسخ ۲ نسخه به ازای معادل کروموزوم است. جرم کل DNA یا تعداد باندهای ژل به‌تنهایی این نسبت را جایگزین نمی‌کند.
+
+**خودسنجی درس.** کلونی دیده شده، توالی مطابق و سنجهٔ عملکرد انجام نشده است. چه چیزی تأیید شده؟
+
+**پاسخ تشریحی.** سازه در حد پوشش توالی تأیید شده است. مشاهدهٔ کلونی به بازیابی و نبود سنجه به وضعیت نامعلوم عملکرد مربوط است.
+
+**منابع همین درس**
+
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای جداسازی و سنجش مقدار DNA.
+- [Addgene، Diagnostic Restriction Digest](https://www.addgene.org/protocols/diagnostic-digest/) برای پیش‌بینی و تفسیر الگوی هضم.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۹](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای سنجش تعداد نسخه با مرجع و تفسیر دادهٔ کمی.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای کمی‌سازی و تفکیک شواهد.
+- [Sanger، Nicklen و Coulson، DNA Sequencing with Chain-Terminating Inhibitors](https://doi.org/10.1073/pnas.74.12.5463) برای زمینهٔ تأیید سازه از راه خوانش توالی.
+- [Gallagher و Desjardins، Quantitation of DNA and RNA](https://pubmed.ncbi.nlm.nih.gov/18428401/) برای تفکیک کمیت DNA از هویت توالی.
+- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای دیدن یک شاهد نقشه‌ای مستقل.
+- [Thermo Fisher، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای دیدن شاهد خوانش توالی و معنای فراخوان پایه.
+
 ## درس ۹٫۲ — توالی‌یابی سنگر
+
+**پیش‌نیاز** — تمایز غربالگری و تأیید از فاز ۸ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تشخیص فراخوان نامطمئن در یک کروماتوگرام.
 
 Sanger برای بررسی ناحیه‌های محدود و شناخته‌شده مناسب است. پرایمر باید یک جایگاه اتصال یکتا و جهت خوانش به سوی ناحیه هدف داشته باشد. کروماتوگرام را با توالی مرجع هم‌تراز کنید:
 
@@ -29,7 +58,29 @@ Sanger برای بررسی ناحیه‌های محدود و شناخته‌شد
 
 توالی باکیفیت را با نسخه دقیق مرجع مقایسه و تغییرها را به‌عنوان هدف‌دار، silent، missense، insertion/deletion یا unresolved دسته‌بندی کنید. نتیجه را از فایل خام و نام نمونه قابل ردیابی نگه دارید.
 
+**تمرین و دادهٔ فرضی.** از [نمودار سه کروماتوگرام](../exercises/sanger-traces.png) مرز راست Gateway و Golden Gate را مقایسه کنید. برای هرکدام بگویید آیا شاهد اختلاف روشن است، یا کیفیت فراخوان برای تصمیم کافی نیست. کدام داده را همراه نتیجه تحویل می‌دهید؟
+
+**پاسخ تمرین.** در Golden Gate یک قلهٔ A روشن در خوانش مرز وجود دارد و با مدل مرجع اختلاف نشان می‌دهد. در Gateway هم‌افتادگی قله‌ها با فراخوان نامطمئن همراه است و تشخیص قطعی توالی مرز به خوانش مستقل نیاز دارد. فایل ABIF، نسخهٔ نقشهٔ مرجع و محدودهٔ مورد تفسیر را همراه نتیجه تحویل دهید.
+
+**خودسنجی درس.** یک قلهٔ دوگانهٔ واضح روی مرز دیده می‌شود. چه می‌نویسید؟
+
+**پاسخ تشریحی.** باز مرز نامطمئن است. کیفیت اطراف و خوانش مستقل را بررسی کنید و تا رفع ابهام باز قطعی گزارش نکنید.
+
+**منابع همین درس**
+
+- [Sanger، Nicklen و Coulson، DNA sequencing with chain-terminating inhibitors](https://doi.org/10.1073/pnas.74.12.5463) برای مبنای توالی‌یابی.
+- [UGENE، Chromatogram Viewer](https://ugene.net/docs/sequence-view-extensions/chromatogram-viewer/) برای فراخوان پایه و مشاهدهٔ قله‌ها.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای اصول توالی‌یابی دایدئوکسی و تفسیر خوانش.
+- [Ewing و همکاران، Phred I: Accuracy Assessment](https://doi.org/10.1101/gr.8.3.175) برای تفاوت فراخوان پایه و ارزیابی صحت خوانش.
+- [Thermo Fisher Scientific، How to Perform Sanger Sequencing](https://www.youtube.com/watch?v=ksMuuz6qNtI) برای فهم ارتباط مراحل توالی‌یابی با منشأ دادهٔ خوانش.
+- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای نمونهٔ تصویری بازبینی و تفسیر داده؛ مسیر اجرایی کارگاه بر UGENE است.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۰](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای سازوکار و تفسیر توالی‌یابی.
+
 ## درس ۹٫۳ — توالی‌یابی کل پلاسمید
+
+**پیش‌نیاز** — تمایز غربالگری و تأیید از فاز ۸ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تعیین نواحی بی‌پوشش در دادهٔ کل پلاسمید.
 
 Whole-plasmid sequencing می‌تواند ناحیه‌هایی را پیدا کند که با چند خوانش سنگر پوشش داده نشده‌اند و تغییرهای ناخواسته در backbone را آشکار کند. پیش از سفارش بررسی کنید:
 
@@ -42,7 +93,30 @@ Whole-plasmid sequencing می‌تواند ناحیه‌هایی را پیدا �
 
 «توالی کامل» بدون پوشش، کیفیت و نسخه مرجع کافی نیست. اختلاف میان sequence provider، نقشه ناشر و توالی مورد انتظار باید ثبت و رفع شود.
 
+**تمرین کاربردی.** برای [نقشهٔ ۲۹۰ بازی](../exercises/training-circle.gb)، سه بازهٔ پوشش معتبر فرضی به‌ترتیب ۱–۱۱۲، ۱۰۵–۲۳۸ و ۲۵۰–۲۹۰ هستند. هر مختصات را یک‌مبنایی و دوسرشامل بخوانید. بازهٔ بدون پوشش، تعداد و درصد بازهای پوشش‌داده‌شده و ویژگی‌های درگیر را گزارش کنید.
+
+**پاسخ تمرین.** هم‌پوشانی ۱۰۵–۱۱۲ فقط یک بار شمرده می‌شود. بازهٔ بدون پوشش ۲۳۹–۲۴۹ و طول آن ۱۱ باز است. در مجموع ۲۷۹ از ۲۹۰ باز، حدود ۹۶٫۲ درصد، پوشش معتبر دارند. شکاف شامل انتهای درج، چهار باز ابتدایی تگ و مرز میان آن‌هاست. این مرز برای تأیید کامل به دادهٔ تکمیلی نیاز دارد.
+
+**خودسنجی درس.** پوشش توالی در ناحیهٔ تکراری افت کرده است. گزارش «سازه کامل تأیید شد» پذیرفتنی است؟
+
+**پاسخ تشریحی.** گزارش باید بازهٔ بی‌پوشش را مشخص کند؛ خوانش مستقل یا روش مکمل برای پذیرش آن بخش لازم است.
+
+**منابع همین درس**
+
+- [UGENE، Sequence View](https://ugene.net/docs/sequence-view/) برای بازبینی توالی و حاشیه‌نویسی.
+- [Addgene، common sequencing primers](https://www.addgene.org/tools/reference/sequencing-primers/) برای موقعیت و جهت پرایمر مرجع.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای اصول توالی‌یابی دایدئوکسی و تفسیر خوانش.
+- [Ewing و همکاران، Phred I: Accuracy Assessment](https://doi.org/10.1101/gr.8.3.175) برای تفاوت فراخوان پایه و ارزیابی صحت خوانش.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۰](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای پوشش خوانش و محدودیت ادعا.
+- [Sanger، Nicklen و Coulson، DNA Sequencing with Chain-Terminating Inhibitors](https://doi.org/10.1073/pnas.74.12.5463) برای مقایسهٔ روش مرجع و دامنهٔ خوانش.
+- [Thermo Fisher Scientific، How to Perform Sanger Sequencing](https://www.youtube.com/watch?v=ksMuuz6qNtI) برای پیوند مرحلهٔ توالی‌یابی با منشأ دادهٔ خوانش.
+- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی.
+
 ## درس ۹٫۴ — جهت و یکپارچگی درج
+
+**پیش‌نیاز** — تمایز غربالگری و تأیید از فاز ۸ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — گزارش جداگانهٔ جهت و یکپارچگی درج.
 
 - **Orientation:** PCR اتصال، هضم جهت‌دار یا توالی‌یابی مرز می‌تواند جهت را بررسی کند.
 - **Integrity:** پوشش کل درج، حذف/تکرار، جهش PCR و مرزهای مونتاژ را بررسی می‌کند.
@@ -50,7 +124,29 @@ Whole-plasmid sequencing می‌تواند ناحیه‌هایی را پیدا �
 - **Copy number:** روش‌های qPCR یا ddPCR با استاندارد و نرمال‌سازی مناسب می‌توانند تعداد نسبی را بسنجند؛ استخراج متفاوت/ناهمسانی نمونه نتیجه را منحرف می‌کند.
 - **Construct stability:** توالی/اندازه را پس از نگهداری یا پاساژ تعریف‌شده با مرجع اولیه مقایسه کنید؛ فشار انتخابی و شرایط را ثبت کنید.
 
+**تمرین و دادهٔ فرضی.** در دو نامزد ساختگی، جهت از توالی دو مرز تعیین شده است. الف رو به جلو است ولی در میانهٔ درج یک حذف دارد. ب وارونه است و تمام طول درج پس از تبدیل به مکمل معکوس با مرجع منطبق است. جهت و یکپارچگی را جداگانه گزارش کنید و برای طرح با شرط «درج سالم و رو به جلو» تصمیم بگیرید.
+
+**پاسخ تمرین.** الف جهت مطلوب دارد و یکپارچگی توالی درج را پاس نمی‌کند. ب درج کاملِ وارونه دارد و شرط جهت را پاس نمی‌کند. هر دو نامزد از پذیرش این طرح بازمی‌مانند، با دو علت متفاوت.
+
+**خودسنجی درس.** چپ مطابق و راست دارای حذف کوتاه است. آیا جهت و یکپارچگی هر دو تأیید شده‌اند؟
+
+**پاسخ تشریحی.** شواهد می‌تواند از جهت پشتیبانی کند ولی حذف با معیار یکپارچگی ناسازگار است.
+
+**منابع همین درس**
+
+- [UGENE، Sequence View](https://ugene.net/docs/sequence-view/) برای بازبینی توالی و حاشیه‌نویسی.
+- [Sanger، Nicklen و Coulson، DNA sequencing with chain-terminating inhibitors](https://doi.org/10.1073/pnas.74.12.5463) برای مبنای توالی‌یابی.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای اصول توالی‌یابی دایدئوکسی و تفسیر خوانش.
+- [Ewing و همکاران، Phred I: Accuracy Assessment](https://doi.org/10.1101/gr.8.3.175) برای تفاوت فراخوان پایه و ارزیابی صحت خوانش.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۰](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای بازبینی جهت و پوشش.
+- [Thermo Fisher Scientific، How to Perform Sanger Sequencing](https://www.youtube.com/watch?v=ksMuuz6qNtI) برای پیوند مرحلهٔ توالی‌یابی با منشأ دادهٔ خوانش.
+- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی.
+
 ## درس ۹٫۵ — اعتبارسنجی بیان و عملکرد
+
+**پیش‌نیاز** — تمایز غربالگری و تأیید از فاز ۸ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — مقایسهٔ سنجهٔ عملکرد با کنترل منفی.
 
 ### بیان ژن
 
@@ -64,9 +160,46 @@ Whole-plasmid sequencing می‌تواند ناحیه‌هایی را پیدا �
 
 فرضیه را به خروجی کمی/کیفی روشن تبدیل کنید. کنترل سازه مرجع، کنترل منفی، تکرار زیستی، معیار حذف داده و روش تحلیل را پیشاپیش بنویسید. اثر مشاهده‌شده را به insert نسبت ندهید مگر کنترل‌های backbone و بیان آن را پشتیبانی کنند.
 
+**تمرین کاربردی.** در یک سنجهٔ فرضی، زمینهٔ سه تکرار کنترل منفی ۸، ۱۰ و ۱۲ واحد است. نمونهٔ الف ۱۰، ۱۱ و ۱۲ واحد و نمونهٔ ب ۳۹، ۴۲ و ۴۵ واحد دارد. کنترل مثبت در محدودهٔ مورد انتظار است. میانگین‌ها و اختلاف با زمینه را حساب کنید و ادعای قابل دفاع هر نمونه را بنویسید.
+
+**پاسخ تمرین.** میانگین زمینه ۱۰، الف ۱۱ و ب ۴۲ است. اختلاف الف ۱ واحد و در محدودهٔ پراکندگی کنترل است. اختلاف ب ۳۲ واحد است و هر سه اندازه‌گیری ب از بیشینهٔ کنترل بالاترند. در همین داده، ب سیگنال قابل تمایز از زمینه دارد. شواهد آزمون اختصاصیت برای نسبت دادن سیگنال به کارکرد هدف لازم است.
+
+**خودسنجی درس.** نمونه و کنترل منفی سیگنال مشابهی دارند. چه نتیجه می‌گیرید؟
+
+**پاسخ تشریحی.** سنجه در این داده فعالیت نمونه را از زمینه تفکیک نکرده است. نتیجه را همراه کنترل و پراکندگی گزارش کنید.
+
+**منابع همین درس**
+
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای وکتور پلاسمیدی و کلونینگ.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۷](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای جداسازی شواهد بیان از سنجهٔ کارکرد.
+- [Chalfie و همکاران، Green Fluorescent Protein as a Marker for Gene Expression](https://doi.org/10.1126/science.8303295) برای مبنای استفاده از GFP به‌عنوان گزارشگر.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۱](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای گزارشگر و تحلیل کارکرد.
+- [Rosano و Ceccarelli، Recombinant Protein Expression in Escherichia coli](https://doi.org/10.3389/fmicb.2014.00172) برای شناسایی محدودیت‌های بیان و محلول‌پذیری.
+- [Roger Tsien، Microscopy: Fluorescent Proteins، iBiology](https://www.youtube.com/watch?v=qK9aYnkIr3w) برای اثر تاخوردگی و ویژگی پروتئین بر سیگنال.
+- [Nico Stuurman، Introduction to Fluorescence Microscopy، iBiology](https://www.youtube.com/watch?v=AhzhOzgYoqw) برای تفکیک زمینهٔ تصویربرداری از سیگنال گزارشگر.
+
 ## درس ۹٫۶ — Off-target در ویرایش ژنوم
 
+**پیش‌نیاز** — تمایز غربالگری و تأیید از فاز ۸ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تعیین دامنهٔ ادعا در تحلیل مفهومی خارج از هدف.
+
 Off-target به تغییر یا اثر خارج از هدف طراحی‌شده اشاره دارد. تحلیل می‌تواند پیش‌بینی محاسباتی، آزمون جایگاه‌های نامزد، توالی‌یابی هدفمند یا روش‌های گسترده‌تر را شامل شود. هیچ پیش‌بینی in silico به‌تنهایی نبود off-target را ثابت نمی‌کند. این فاز اصول طراحی ارزیابی و تفسیر را آموزش می‌دهد؛ هدف‌های بیماری‌زا یا کاربردهای آسیب‌زا در تمرین انتخاب نمی‌شوند.
+
+**خودسنجی درس.** در دادهٔ فرضی تنها جایگاه هدف خوانده شده است. دربارهٔ خارج از هدف چه می‌دانیم؟
+
+**پاسخ تشریحی.** دامنهٔ بررسی به همان جایگاه محدود است. نبود داده در سایر جایگاه‌ها شاهد نبود تغییر نیست.
+
+**منابع همین درس**
+
+- [Addgene، CRISPR Guide](https://www.addgene.org/guides/crispr/) برای مقایسهٔ مفهومی سامانه‌ها.
+- [WHO، Laboratory Biosafety Manual، ویرایش ۴](https://www.who.int/publications/i/item/9789240011311) برای ارزیابی خطر و قواعد پایه.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای محدودهٔ پوشش داده و محدودیت خوانش.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۰](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای محدودهٔ پوشش داده و محدودیت خوانش.
+- [Hsu و همکاران، DNA Targeting Specificity of RNA-Guided Cas9 Nucleases](https://doi.org/10.1038/nbt.2647) برای خواندن شواهد تشخیص رخدادهای خارج از هدف.
+- [Pattanayak و همکاران، High-Throughput Profiling of Off-Target DNA Cleavage](https://doi.org/10.1038/nbt.2673) برای مقایسهٔ پیش‌بینی با شاهد سنجش.
+- [FDA، Safety Assessment of Genome Editing in Gene Therapy](https://www.youtube.com/watch?v=T4wLbpisyUA) برای درک محدودهٔ شواهد ایمنی و محدودیت فراخوان.
+- [Harrison Ngue، But What Is CRISPR-Cas9?](https://www.youtube.com/watch?v=ANehpGhbuF4) برای نمایش مفهومی تاریخچهٔ ZFN، TALEN و Cas9.
 
 ## تمرین و پاسخ
 
