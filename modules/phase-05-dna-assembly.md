@@ -6,9 +6,35 @@
 
 ## درس ۵٫۱ — انتخاب روش مونتاژ
 
+**پیش‌نیاز** — انتخاب راهبرد در فاز ۱ و بازبینی مرز در فاز ۳.
+
+**هدف قابل سنجش** — انتخاب روش برای مسئلهٔ سفارشی یا مجموعهٔ مدولار.
+
 روش را با این پرسش‌ها انتخاب کنید: چند قطعه دارید؟ مرزها باید بی‌درز باشند؟ جایگاه Type IIS در درج هست؟ آیا قطعه‌ها از قبل استاندارد شده‌اند؟ آیا یک درج باید بارها میان وکتورها جابه‌جا شود؟ چه تعداد کلون باید غربال شود؟ آیا پس‌زمینه قابل اندازه‌گیری است؟ آیا توالی حساس، تکراری یا با GC بالا دارید؟
 
+**تمرین مدل کاغذی.** دو نقشهٔ محصول به‌ترتیب مرز نمادین «چپ | راست» و «چپ | قطعهٔ اضافه | راست» دارند. مشخصات طراحی، مجاورت مستقیم دو قطعه را می‌خواهد. کدام نقشه شرط را برآورده می‌کند؟ اگر در نقشهٔ دوم قطعهٔ اضافه بخشی از طراحیِ بازبینی‌شده باشد، تعریف پذیرش چه تغییری می‌کند؟
+
+**پاسخ تمرین.** نقشهٔ نخست شرط اولیه را پاس می‌کند. در نسخهٔ بازبینی‌شدهٔ مسئله، قطعهٔ اضافه خود بخشی از هدف می‌شود. در نتیجه معیار صحت، انطباق توالی با نسخهٔ صحیح طرح است. نام روش یا اندازهٔ کلی محصول به‌تنهایی کافی نیست.
+
+**خودسنجی درس.** برای یک سازهٔ سفارشی و یک مجموعهٔ ۹ سازه‌ای یک پیشنهاد یکسان داده‌اند. چه عاملی را دوباره می‌سنجید؟
+
+**پاسخ تشریحی.** هزینهٔ آغاز و تکرار و امکان استانداردسازی را جدا کنید. وجود مرزهای سفارشی و جایگاه‌های داخلی رتبه‌بندی را عوض می‌کند.
+
+**منابع همین درس**
+
+- [Addgene، Molecular Cloning Techniques](https://www.addgene.org/mol-bio-reference/cloning/) برای مقایسهٔ روش‌ها از نظر سازوکار و کاربرد.
+- [Gibson و همکاران، Enzymatic assembly of DNA molecules](https://doi.org/10.1038/nmeth.1318) برای سازوکار هم‌پوشانی.
+- [Engler و همکاران، A one pot, one step, precision cloning method](https://doi.org/10.1371/journal.pone.0003647) برای مبنای Golden Gate.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای زمینهٔ مونتاژ و منطق آنزیم‌ها.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ مونتاژ و منطق آنزیم‌ها.
+- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای مقایسهٔ طرح مرز در مونتاژ هم‌پوشان.
+- [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی مرزها و جایگاه‌های داخلی در طراحی مدل.
+
 ## درس ۵٫۲ — Gibson Assembly
+
+**پیش‌نیاز** — انتخاب راهبرد در فاز ۱ و بازبینی مرز در فاز ۳ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — بازسازی دو مرز Gibson و تعیین دامنهٔ پذیرش دادهٔ خوانش.
 
 ### سازوکار
 
@@ -37,11 +63,56 @@
 - افزایش تعداد قطعه بدون طراحی غربالگری
 - نتیجه‌گیری از یک باند PCR به‌جای تأیید کل اتصال‌ها
 
+**تمرین تغییر قید.** در مدل سه قطعهٔ بی‌کارکرد، مسیر مطلوب چپ→درج→راست است. در مدل اول هر مرز فقط یک شریک دارد. در مدل دوم نشانهٔ مرز چپ با مرز راست یکسان شده و دو مسیر روی کاغذ با تطبیق نشانه‌ها ممکن است. اگر مرزها باید دست‌نخورده بمانند، از کدام شواهد برای حفظ یا تغییر Gibson استفاده می‌کنید؟
+
+**پاسخ تمرین.** مدل اول ترتیب را با شریک یکتای هر مرز مشخص می‌کند. مدل دوم از روی نشانه‌ها به‌تنهایی ترتیب یکتا ندارد. اگر بتوان مرز هم‌پوشانی را در نقشه با حفظ توالی محصول به ناحیه‌ای یکتا منتقل کرد، Gibson همچنان گزینه است. اگر چنین ناحیه‌ای وجود نداشته باشد، امکان ترتیب یکتا در Golden Gate و سازگاری معماری مقصد با Gateway را مقایسه کنید. دادهٔ غربالگری باید مسیرهای رقیب را از هم تفکیک کند.
+
+**خودسنجی درس.** هر دو پنجرهٔ خوانش Gibson منطبق‌اند، اما وسط درج خوانده نشده است. ادعا تا کجاست؟
+
+**پاسخ تشریحی.** هویت هر دو مرز در دامنهٔ خوانش تأیید شده است. ادعای صحت تمام درج به پوشش باقی توالی وابسته است.
+
+**منابع همین درس**
+
+- [Desmond Nicholl، An Introduction to Genetic Engineering، ویرایش ۴، فصل ۸، بخش ۸٫۴٫۶](https://assets.cambridge.org/97810091/80597/toc/9781009180597_toc.pdf#page=4) برای روش Gibson و منطق هم‌پوشانی، صفحهٔ ۱۸۳ در نسخهٔ چاپی.
+
+- [Gibson و همکاران، Enzymatic assembly of DNA molecules](https://doi.org/10.1038/nmeth.1318) برای سازوکار هم‌پوشانی.
+- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای طراحی مرز هم‌پوشان.
+- [NEB، Introduction to NEBuilder HiFi](https://www.neb.com/en-us/tools-and-resources/video-library/introduction-to-nebuilder-hifi-dna-assembly?autoplay=1) برای مقایسهٔ سامانه‌های هم‌خانواده.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای زمینهٔ مونتاژ در طرح کلونینگ پلاسمیدی.
+- [Gibson، Enzymatic Assembly of Overlapping DNA Fragments](https://pubmed.ncbi.nlm.nih.gov/21601685/) برای تفکیک طرح پیوند قطعات هم‌پوشان از نمونهٔ مطالعهٔ اولیه.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ کلونینگ بی‌درز و آنزیم‌های DNA.
+
 ## درس ۵٫۳ — In-Fusion
+
+**پیش‌نیاز** — انتخاب راهبرد در فاز ۱ و بازبینی مرز در فاز ۳ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — وارسی طرح In-Fusion با قواعد نسخهٔ همان محصول.
 
 In-Fusion از انتهای هم‌پوشان اختصاصی و آنزیم‌های سامانه تجاری برای اتصال جهت‌دار قطعه‌ها بهره می‌برد. طراحی مرز و قواعد پرایمر باید از راهنمای نسخه همان محصول پیروی کند؛ طول overlap یا شرایط آن را از Gibson به‌طور خودکار کپی نکنید. مزیت آن سادگی و اتصال بی‌درز در قالب محصول است؛ محدودیت‌ها شامل وابستگی به کیت و لزوم بهینه‌سازی برای تعداد/کیفیت قطعات است. کنترل backbone-only و تأیید اتصال‌ها همچنان لازم‌اند.
 
+**تمرین مدل کاغذی.** سه پروندهٔ فرضی In-Fusion را پیش از پذیرش بررسی کنید. در A شناسه و نسخهٔ راهنما ثبت شده و هر دو مرز نقشه با مدل هدف سازگارند. در B یک انتهای هدف در نقشه وارونه رسم شده است. در C مرزها بررسی شده‌اند اما نسخهٔ راهنما معلوم نیست. کدام پرونده برای بازبینی بعدی آماده است؟
+
+**پاسخ تمرین.** A شواهد لازم برای بازبینی طرح دارد. در B ابتدا جهت و ترتیب قطعه‌ها را روی نقشه بازبینی کنید. در C قواعد همان نسخه را مشخص و طرح را دوباره بررسی کنید. تأیید طراحی در A از روی نقشه است و پذیرش محصول به دادهٔ مستقل اتصال‌ها وابسته می‌ماند.
+
+**خودسنجی درس.** یک طرح In-Fusion از روی طول هم‌پوشانی Gibson کپی شده است. چگونه آن را می‌سنجید؟
+
+**پاسخ تشریحی.** مرز و محصول نهایی را بازبینی کنید و قواعد طراحی را از مستندات همان نسخهٔ In-Fusion بخوانید.
+
+**منابع همین درس**
+
+- [Addgene، Molecular Cloning Techniques](https://www.addgene.org/mol-bio-reference/cloning/) برای مقایسهٔ روش‌ها از نظر سازوکار و کاربرد.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای زمینهٔ روش‌های بی‌درز و سازگاری انتها.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ روش‌های بی‌درز و سازگاری انتها.
+- [Zhu و همکاران، In-Fusion Assembly](https://doi.org/10.2144/000112536) برای طرح اتصال و مرز در In-Fusion.
+- [Berrow و همکاران، A Versatile Ligation-Independent Cloning Method](https://doi.org/10.1093/nar/gkm047) برای نمونهٔ طراحی وکتور و غربالگری در خانوادهٔ مونتاژ هم‌پوشان.
+- [Takara Bio USA، Applications Using In-Fusion Cloning](https://www.youtube.com/watch?v=eBvZ7UlmyLU) برای شناخت کاربردهای روش.
+- [DSS Takara Bio، In-Fusion Primer Design Tool](https://www.youtube.com/watch?v=2LZjg_tIpqw) برای مشاهدهٔ طراحی مرز در ابزار سازنده.
+
 ## درس ۵٫۴ — SLIC، LIC و CPEC
+
+**پیش‌نیاز** — انتخاب راهبرد در فاز ۱ و بازبینی مرز در فاز ۳ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — توضیح تفاوت نقش هم‌پوشانی در SLIC و LIC و CPEC.
 
 - **LIC:** مکمل‌بودن انتهای طراحی‌شده، اتصال بدون لیگاز در مرحله assembly و ترمیم پس از ورود به میزبان.
 - **SLIC:** ایجاد overhangهای مکمل با پردازش کنترل‌شده انتها؛ دنباله و شرایط واکنش وابسته به روش مرجع.
@@ -49,19 +120,99 @@ In-Fusion از انتهای هم‌پوشان اختصاصی و آنزیم‌ه�
 
 این نام‌ها به نسخه‌های متعددی از روش اشاره دارند. هنگام نوشتن SOP، منبع اصلی یا راهنمای سازنده، ترکیب واکنش، واحدها و مرحله بازیابی را دقیق مشخص کنید. در مقایسه روش‌ها، آیا اتصال درون لوله کامل می‌شود یا ترمیم میزبان بخشی از محصول را می‌سازد، پرسشی تعیین‌کننده است.
 
+**تمرین مدل کاغذی.** در سه کارت سازوکار، کارت ۱ اتصال از راه جفت‌شدن انتهای مکمل آماده و ترمیم بعدی را نشان می‌دهد. کارت ۲ ابتدا پردازش انتها برای آشکار شدن همولوژی را برجسته می‌کند. کارت ۳ از قطعهٔ هم‌پوشان به‌عنوان الگوی امتداد پلیمراز استفاده می‌کند. هر کارت به کدام روش نزدیک‌تر است و چرا تشخیص میان کارت‌های ۱ و ۲ تنها با دیدن محصول نهایی دشوار است؟
+
+**پاسخ تمرین.** کارت‌ها به‌ترتیب با مدل‌های LIC، SLIC و CPEC متناظرند. در دو کارت نخست، توالی نهایی می‌تواند یکسان باشد. برای تشخیص سازوکار، شواهد مرحلهٔ ایجاد انتها و محل ترمیم یا تعریف روش مرجع لازم است.
+
+**خودسنجی درس.** در نمودار سه روش، CPEC با اتصال آنزیمی یکسان برچسب خورده است. اصلاح چیست؟
+
+**پاسخ تشریحی.** تمایز بر اساس نقش امتداد قطعه‌های هم‌پوشان در CPEC و پردازش انتها و بازیابی در روش‌های LIC و SLIC است.
+
+**منابع همین درس**
+
+- [Li و Elledge، Harnessing homologous recombination in vitro](https://doi.org/10.1038/nmeth1010) برای مبنای SLIC.
+- [Gibson و همکاران، Enzymatic assembly of DNA molecules](https://doi.org/10.1038/nmeth.1318) برای سازوکار هم‌پوشانی.
+- [Quan و Tian، Circular Polymerase Extension Cloning](https://doi.org/10.1371/journal.pone.0006441) برای تمایز امتداد هم‌پوشان با روش‌های دیگر.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای زمینهٔ مقایسهٔ اتصال مستقل از لیگاز.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ مقایسهٔ اتصال مستقل از لیگاز.
+- [Usagi144، Circular Polymerase Extension Cloning](https://www.youtube.com/watch?v=VuZ4aXUINl4) برای نمایش مفهومی نقش امتداد در CPEC.
+- [Takara Bio USA، Applications Using In-Fusion Cloning](https://www.youtube.com/watch?v=eBvZ7UlmyLU) برای قیاس یک سامانهٔ دیگرِ اتصال هم‌پوشان با LIC و SLIC.
+
 ## درس ۵٫۵ — USER cloning
+
+**پیش‌نیاز** — انتخاب راهبرد در فاز ۱ و بازبینی مرز در فاز ۳ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — توضیح اثر پردازش باز اصلاح‌شده بر مرز پیش‌بینی‌شده.
 
 USER (Uracil-Specific Excision Reagent) cloning از پرایمرهای دارای dU و آنزیم‌های برش‌دهنده مجاور U برای ساخت انتهای مکمل بهره می‌گیرد. طراحی دنباله و تعداد/محل Uها به سامانه معتبر بستگی دارد. سازگاری پلیمراز با dU، کیفیت محصول، اتصال‌های ناخواسته و امکان بازآرایی باید پیش از سفارش بررسی شوند. این روش را با «ساخت هر overhang دلخواه» یکی ندانید؛ قواعد اختصاصی سامانه لازم است.
 
+**تمرین مدل کاغذی.** روی کارت کاغذی A، یک dU نشانه‌گذاری‌شده در مرز مدل وجود دارد. کارت B همان مرز را با T عادی نشان می‌دهد. کارت C دارای dU است، اما در سوی دیگر مرز قرار دارد. پیش‌بینی کنید کدام کارت با مدل برش موضعیِ مورد انتظار سازگار است و کدام ویژگی محصول باید خوانده شود.
+
+**پاسخ تمرین.** A با مکان نشانه‌گذاری‌شدهٔ هدف سازگار است. در B همان نقطه با برچسب dU تعریف نشده است. در C تغییر جایگاه، شکل و جای مرز پیش‌بینی‌شده را تغییر می‌دهد. برای پذیرش، خوانش باید خود مرز و بازهای مجاور هر دو طرف را پوشش دهد.
+
+**خودسنجی درس.** در یک مدل USER، تغییر یک جزء پذیرش باز اصلاح‌شده را نامطمئن می‌کند. چه چیز باید معلوم باشد؟
+
+**پاسخ تشریحی.** سازگاری پردازش آن باز با آنزیم و کیت همان روش و اثر آن بر مرز پیش‌بینی‌شده باید بررسی شود.
+
+**منابع همین درس**
+
+- [Addgene، Molecular Cloning Techniques](https://www.addgene.org/mol-bio-reference/cloning/) برای مقایسهٔ روش‌ها از نظر سازوکار و کاربرد.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای زمینهٔ آماده‌سازی انتها.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ آماده‌سازی انتها.
+- [Nour-Eldin و همکاران، Advancing Uracil-Excision Based Cloning](https://doi.org/10.1093/nar/gkl635) برای منطق برش مبتنی بر اوراسیل.
+- [Geu-Flores و همکاران، USER Fusion](https://doi.org/10.1093/nar/gkm106) برای مرزهای چندقطعه‌ای در USER.
+- [NEB، USER Enzyme M5505](https://www.neb.com/products/m5505-user-enzyme) برای نمودار سازوکار و تمایز نقش گلیکوزیلاز و اندونوکلئاز.
+- [Labster، پیش‌نمایش شبیه‌سازی USER Cloning](https://www.youtube.com/watch?v=0Uyzje2EMtY) برای دیدن چارچوب تمرین مجازی.
+- [Base Excision Repair basic animation](https://www.youtube.com/watch?v=5xK1iMMgyEc) برای پیش‌نیاز مفهومی برداشت باز و تشکیل محل بدون باز در DNA.
+
 ## درس ۵٫۶ — مرز با مونتاژ Type IIS
+
+**پیش‌نیاز** — انتخاب راهبرد در فاز ۱ و بازبینی مرز در فاز ۳ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — تفکیک طراحی هم‌پوشان از طراحی Type IIS.
 
 Golden Gate از برش بیرون از جایگاه شناسایی و اتصال هدفمند بهره می‌برد؛ بنابراین منطق آن با روش‌های هم‌پوشان فاز حاضر یکی نیست. اصول Type IIS، طراحی overhang، جایگاه داخلی و خطاهای آن در [فاز ۶](phase-06-type-iis.md) به‌تفصیل آمده است. برای مقایسه کلی، ردیف Golden Gate را در جدول پایین ببینید.
 
+**خودسنجی درس.** یک مونتاژ چندقطعه‌ای بی‌درز است. آیا سازوکار را از محصول به‌تنهایی می‌توان تشخیص داد؟
+
+**پاسخ تشریحی.** خیر. نقشهٔ طراحی و نوع انتهای برنامه‌ریزی‌شده لازم است؛ مرز دقیق می‌تواند از چند راهبرد حاصل شود.
+
+**منابع همین درس**
+
+- [Gibson و همکاران، Enzymatic assembly of DNA molecules](https://doi.org/10.1038/nmeth.1318) برای سازوکار هم‌پوشانی.
+- [Engler و همکاران، A one pot, one step, precision cloning method](https://doi.org/10.1371/journal.pone.0003647) برای مبنای Golden Gate.
+- [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی نقشه و جایگاه داخلی.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای زمینهٔ مقایسهٔ انتهای تعریف‌شده.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ مقایسهٔ انتهای تعریف‌شده.
+- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای مقایسهٔ طرح مرز در مونتاژ هم‌پوشان.
+
 ## درس ۵٫۷ — مونتاژ چندقطعه‌ای، ترکیبی و زیست‌شناسی سامانه‌ای
+
+**پیش‌نیاز** — انتخاب راهبرد در فاز ۱ و بازبینی مرز در فاز ۳ و اصطلاحات درس‌های قبلی همین فاز.
+
+**هدف قابل سنجش** — محاسبهٔ تعداد ترکیب‌های نظری و تفسیر محدودیت پوشش.
 
 مونتاژ combinatorial قطعه‌هایی را با چند حالت متغیر ترکیب می‌کند. اگر هر یک از n جایگاه به ki گزینه داشته باشد، اندازه نظری کتابخانه برابر حاصل‌ضرب kiها است. اگر هر عضو با احتمال یکسان ساخته شود، تعداد کلنی لازم برای پوشش هدف باید بر اساس اندازه کتابخانه، احتمال پوشش، سوگیری ساخت و کارایی روش تعیین شود. پوشش اسمی با پوشش واقعی برابر نیست؛ توالی‌یابی نمونه‌برداری‌شده می‌تواند سوگیری را آشکار کند.
 
 زیست‌شناسی سامانه‌ای و synthetic biology به طراحی ماژولار، استاندارد قطعه، مدار ژنی و پیش‌بینی برهم‌کنش‌ها نیاز دارند. هر ماژول باید شناسه، توالی، کارکرد مستند، میزبان آزموده‌شده و آزمون عملکردی داشته باشد. مونتاژ موفق به‌تنهایی اثبات نمی‌کند مدار در میزبان درست کار می‌کند.
+
+**تمرین مدل کاغذی.** در مدل چهارقطعه‌ای چپ→A→B→راست، برای A دو گزینه و برای B سه گزینه دارید. یک ترکیب A2–B3 در نقشه رد شده است. از ۱۲ مشاهدهٔ حاصل، فقط چهار ترکیب یکتای معتبر پیدا شده‌اند. تعداد مرزهای داخلیِ مسیر خطی و شمار ترکیب‌های مجاز را حساب کنید. پوشش را با مخرج درست گزارش کنید و برای ادعای کارکرد چه داده‌ای لازم است؟
+
+**پاسخ تمرین.** چهار قطعهٔ مرتب سه مرز مجاور دارند. از شش ترکیب نظری، پنج ترکیب در این مسئله مجازند. چهار ترکیب یکتا یعنی پوشش مشاهده‌شدهٔ ۴ از ۵ یا ۸۰ درصد. شمار مشاهده‌ها برای سنجش تنوع کافی نیست. برای ادعای کارکرد هر آرایش، سنجهٔ مستقل با کنترل زمینه لازم است.
+
+**خودسنجی درس.** سه گزینه برای ماژول چپ و چهار گزینه برای ماژول راست دارید. بیشینهٔ ترکیب‌های نظری چیست؟
+
+**پاسخ تشریحی.** در صورت استقلال و سازگاری همهٔ گزینه‌ها ۱۲ است. شمار کلونی نمایندگی یکسان این ۱۲ گزینه را ثابت نمی‌کند.
+
+**منابع همین درس**
+
+- [Gibson و همکاران، Enzymatic assembly of DNA molecules](https://doi.org/10.1038/nmeth.1318) برای سازوکار هم‌پوشانی.
+- [Sarrion-Perdigones و همکاران، GoldenBraid](https://doi.org/10.1371/journal.pone.0021622) برای استانداردسازی ماژول.
+- [Quan و Tian، Circular Polymerase Extension Cloning](https://doi.org/10.1371/journal.pone.0006441) برای تمایز امتداد هم‌پوشان با روش‌های دیگر.
+- [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای سازهٔ چندقطعه‌ای و نمایندگی کتابخانه.
+- [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۸](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای سازهٔ چندقطعه‌ای و نمایندگی کتابخانه.
+- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای مقایسهٔ طرح مرز در مونتاژ هم‌پوشان.
+- [NEB، Golden Gate Assembly Workflow](https://www.youtube.com/watch?v=EpHeu44hitI) برای منطق مونتاژ جهت‌دار چندقطعه‌ای.
 
 ## جدول مقایسه
 
@@ -102,6 +253,10 @@ Golden Gate از برش بیرون از جایگاه شناسایی و اتصا�
 **چرا سازه assembled را توالی‌یابی می‌کنیم؟**  
 برای یافتن جهش PCR، اتصال نادرست، بازآرایی یا خطا در مرزها؛ ژل تنها اندازه تقریبی را می‌دهد.
 
+### پیوند به انتخاب روش و پروندهٔ تمرین
+
+[ماتریس و سه مثال فاز ۱](phase-01-design.md) را برای مقایسه با Gateway مرور کنید. در [پروندهٔ نرم‌افزاری آموزشی](../SOFTWARE.md) می‌توانید ترتیب قطعه‌ها و وضعیت تأیید هر مرز را روی دادهٔ شبیه‌سازی‌شده بررسی کنید.
+
 ## منابع
 
 - Gibson DG et al. *Nat Methods* (2009). [DOI: 10.1038/nmeth.1318](https://doi.org/10.1038/nmeth.1318)
@@ -109,3 +264,6 @@ Golden Gate از برش بیرون از جایگاه شناسایی و اتصا�
 - [Addgene: Molecular Cloning Techniques](https://www.addgene.org/mol-bio-reference/cloning/)
 - [NEB DNA Assembly and Cloning](https://www.neb.com/en-us/tools-and-resources/feature-articles/dna-assembly-and-cloning)
 - برای منبع Golden Gate و Type IIS، به [فاز ۶](phase-06-type-iis.md) مراجعه کنید؛ مقاله Engler et al. (2008) در آن فاز ارجاع شده است.
+
+- [NEB، طراحی پرایمر و قطعه برای Gibson و HiFi](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) — طرح مرز و منطق هم‌پوشانی.
+- [NEB، Introduction to NEBuilder HiFi DNA Assembly](https://www.neb.com/en-us/tools-and-resources/video-library/introduction-to-nebuilder-hifi-dna-assembly?autoplay=1) — برای مقایسهٔ محصول تجاری HiFi با خانوادهٔ هم‌پوشان. نسخه و قواعد محصول را مستقل بررسی کنید.
