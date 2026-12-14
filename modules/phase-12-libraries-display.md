@@ -32,7 +32,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۸](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای معماری کتابخانه و نمایندگی کلون.
 - [Boder و Wittrup، Yeast Surface Display for Screening Combinatorial Polypeptide Libraries](https://doi.org/10.1038/nbt0697-553) برای تمایز نمایش و غربالگری یک کتابخانه.
 - [Shizuya و همکاران، Cloning and Stable Maintenance of Large DNA Fragments](https://pubmed.ncbi.nlm.nih.gov/1528894/) برای مطالعهٔ تاریخی ظرفیت و پایداری درج در BAC.
-- [MIT OpenCourseWare، Genomic and cDNA Libraries](https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/resources/genomic-and-cdna-libraries-1/) برای مقایسهٔ دامنهٔ نمایندگی کتابخانهٔ ژنومی و cDNA.
+- [MIT OpenCourseWare، Genomic and cDNA Libraries](https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/resources/genomic-and-cdna-libraries-1/) برای مقایسهٔ دامنهٔ نمایندگی کتابخانهٔ ژنومی و cDNA. پس از مشاهده، تعداد طرح‌های نظری را از تعداد اعضای یکتای مشاهده‌شده در جدول تمرین جدا کنید.
 - [Swayam Prabha، Construction of Genomic and cDNA Libraries](https://www.ndl.iitkgp.ac.in/he_document/swayamprabha/swayam_prabha/qp4p3mnvy2a) برای مثال آموزشی انتخاب نوع کتابخانه بر اساس پرسش.
 
 ## درس ۱۲٫۲ — ژنومی و cDNA
@@ -64,7 +64,7 @@
 - [Shizuya و همکاران، Cloning and Stable Maintenance of Large DNA Fragments](https://pubmed.ncbi.nlm.nih.gov/1528894/) برای مطالعهٔ تاریخی ظرفیت و پایداری درج در BAC.
 - [Gubler و Hoffman، A Simple and Very Efficient Method for Generating cDNA Libraries](https://pubmed.ncbi.nlm.nih.gov/6198242/) برای مبنای تاریخی تمایز منبع رونوشت از DNA ژنومی.
 - [MIT OpenCourseWare، Genomic and cDNA Libraries](https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/resources/genomic-and-cdna-libraries-1/) برای مقایسهٔ دامنهٔ نمایندگی کتابخانهٔ ژنومی و cDNA.
-- [Swayam Prabha، Construction of Genomic and cDNA Libraries](https://www.ndl.iitkgp.ac.in/he_document/swayamprabha/swayam_prabha/qp4p3mnvy2a) برای مثال آموزشی انتخاب نوع کتابخانه بر اساس پرسش.
+- [Swayam Prabha، Construction of Genomic and cDNA Libraries](https://www.ndl.iitkgp.ac.in/he_document/swayamprabha/swayam_prabha/qp4p3mnvy2a) برای مثال آموزشی انتخاب نوع کتابخانه بر اساس پرسش. از روی دو فهرست تمرین، مشخص کنید کدام داده دربارهٔ ساختار ژنومی و کدام دربارهٔ رونوشت‌های نمونه است.
 
 ## درس ۱۲٫۳ — جهشی، ترکیبی، بارکدی و metagenomic
 
@@ -105,7 +105,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۸](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ نمونه‌برداری کتابخانه‌ای.
 - [Quan و Tian، Circular Polymerase Extension Cloning](https://doi.org/10.1371/journal.pone.0006441) برای مقایسهٔ تعداد قطعات و پیچیدگی نظری در کتابخانهٔ ترکیبی.
 - [Nobel Prize، George Smith: Phage Display](https://www.youtube.com/watch?v=RfznqckzYCs) برای زمینهٔ تاریخی ارتباط ژنوتیپ و فنوتیپ در نمایش.
-- [Nobel Prize، Gregory Winter: Harnessing Evolution to Make Medicines](https://www.youtube.com/watch?v=kV8BXi3aRsI) برای تمایز تنوع اولیه، گزینش و تأیید کارکرد در یک مثال تاریخی.
+- [Nobel Prize، Gregory Winter: Harnessing Evolution to Make Medicines](https://www.youtube.com/watch?v=kV8BXi3aRsI) برای تمایز تنوع اولیه، گزینش و تأیید کارکرد در یک مثال تاریخی. این مثال تاریخی را برای تشخیص فرق جمعیت اولیه، نامزد غربال‌شده و نتیجهٔ تأییدشده ببینید. در دادهٔ درس بگویید هر شمارش به کدام مرحله تعلق دارد.
 
 ## درس ۱۲٫۴ — نمایش فاژی، باکتریایی، مخمری، ریبوزومی و mRNA
 
@@ -135,7 +135,7 @@
 - [Smith، Filamentous Fusion Phage](https://pubmed.ncbi.nlm.nih.gov/4001944/) برای صورت‌بندی تاریخی ارتباط نمایش و حامل ژنتیکی.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۳](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ مفهومی سنجش تعامل و کنترل مثبت کاذب.
 - [Boder و Wittrup، Yeast Surface Display for Screening Combinatorial Polypeptide Libraries](https://doi.org/10.1038/nbt0697-553) برای مقایسهٔ زمینهٔ نمایش مخمری با نمونهٔ تاریخی نمایش فاژی.
-- [Nobel Prize، George Smith: Phage Display](https://www.youtube.com/watch?v=RfznqckzYCs) برای زمینهٔ تاریخی ارتباط ژنوتیپ و فنوتیپ در نمایش.
+- [Nobel Prize، George Smith: Phage Display](https://www.youtube.com/watch?v=RfznqckzYCs) برای زمینهٔ تاریخی ارتباط ژنوتیپ و فنوتیپ در نمایش. در مثال تاریخی، رابطهٔ هویت حامل و سیگنال قابل مشاهده را مشخص کنید و سپس توضیح دهید چرا سیگنال حضور نشانگر به‌تنهایی شاهد اتصال اختصاصی نیست.
 - [Nobel Prize، Gregory Winter: Harnessing Evolution to Make Medicines](https://www.youtube.com/watch?v=kV8BXi3aRsI) برای تمایز تنوع اولیه، گزینش و تأیید کارکرد در یک مثال تاریخی.
 
 ## درس ۱۲٫۵ — درج بزرگ: BAC، YAC، fosmid و cosmid
@@ -165,7 +165,8 @@
 - [Shizuya و همکاران، Cloning and Stable Maintenance of Large DNA Fragments](https://pubmed.ncbi.nlm.nih.gov/1528894/) برای تفسیر دادهٔ پژوهشی پایداری درج بزرگ.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای ظرفیت وکتورهای درج بزرگ.
 - [Burke، Carle و Olson، Cloning of Large DNA Segments Using Artificial Chromosomes](https://pubmed.ncbi.nlm.nih.gov/3033825/) برای مقایسهٔ مفهومی درج بزرگ در مخمر و باکتری.
-- [Overview of BAC Vectors](https://www.youtube.com/watch?v=NkYcBOOBxuY) برای نمایش آموزشی اجزای نقشهٔ BAC و نقش ظرفیت درج.
+- [Bacterial Artificial Chromosome | BACs | BAC Vector](https://www.youtube.com/watch?v=PjqCjvID6ak) برای مرور مفهوم BAC. پس از مشاهده، هویت خانوادهٔ حامل را از شواهد یکپارچگی درج در پروندهٔ تمرین جدا کنید.
+- [NHGRI، Bacterial Artificial Chromosome](https://www.genome.gov/genetics-glossary/Bacterial-Artificial-Chromosome-BAC) برای تعریف مرجع BAC.
 - [MIT OpenCourseWare، Genomic and cDNA Libraries](https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/resources/genomic-and-cdna-libraries-1/) برای مقایسهٔ دامنهٔ نمایندگی کتابخانهٔ ژنومی و cDNA.
 
 ## تمرین و پاسخ
