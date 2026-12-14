@@ -30,7 +30,7 @@
 - [WHO، Laboratory Biosafety Manual، ویرایش ۴](https://www.who.int/publications/i/item/9789240011311) برای ارزیابی خطر و قواعد پایه.
 - [Desmond Nicholl، An Introduction to Genetic Engineering، ویرایش ۴، فصل ۱۵](https://assets.cambridge.org/97810091/80597/frontmatter/9781009180597_frontmatter.pdf#page=1) برای بخش ۱۵٫۲ برای زمینهٔ کاربرد درمانی، تحویل ژن و حدود اعتبار ادعا.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۵](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای بخش ۱۵٫۳ برای طبقه‌بندی مفهومی کاربرد و ملاحظات اخلاقی.
-- [ASGCT، Viral Vectors Overview](https://www.youtube.com/watch?v=Q6qk6Wh6cXU) برای آشنایی غیرعملیاتی با نقش حامل و محموله.
+- [ASGCT، Viral Vectors Overview](https://www.youtube.com/watch?v=Q6qk6Wh6cXU) برای آشنایی غیرعملیاتی با نقش حامل و محموله. در خلاصهٔ خود نقش حامل را از هویت محموله و از ادعای عملکرد جدا ثبت کنید.
 - [ASGCT، Gene Therapy Basics](https://www.youtube.com/watch?v=BxEoX6TkitY) برای تفکیک کاربرد درمانی، ورود محموله و ادعای عملکرد.
 - [FDA، What Is Gene Therapy?](https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/what-gene-therapy) برای طبقه‌بندی عمومی درمان‌ها و خانواده‌های حامل.
 - [Wirth و همکاران، History of Gene Therapy](https://pubmed.ncbi.nlm.nih.gov/23618815/) برای زمینهٔ تاریخی نقش حامل‌ها و تفاوت حوزه‌های کاربرد.
@@ -62,7 +62,7 @@
 - [Potency Testing of Cell and Gene Therapy Products](https://doi.org/10.3389/fmed.2023.1190016) برای خواندن تفاوت ادعاهای هویت و توان عملکرد در سطح کیفیت.
 - [EMA، Guideline on the Quality, Non-clinical and Clinical Aspects of Gene Therapy Medicinal Products](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-quality-non-clinical-and-clinical-aspects-gene-therapy-medicinal-products_en.pdf#page=15) برای خواندن مفاهیم هویت، خلوص و توان عملکرد بدون استفاده از راهنمای تولید.
 - [ASGCT، Viral Vectors Overview](https://www.youtube.com/watch?v=Q6qk6Wh6cXU) برای آشنایی غیرعملیاتی با نقش حامل و محموله.
-- [ASGCT، Gene Therapy Basics](https://www.youtube.com/watch?v=BxEoX6TkitY) برای تفکیک کاربرد درمانی، ورود محموله و ادعای عملکرد.
+- [ASGCT، Gene Therapy Basics](https://www.youtube.com/watch?v=BxEoX6TkitY) برای تفکیک کاربرد درمانی، ورود محموله و ادعای عملکرد. این فیلم پیش‌زمینهٔ مفهومی است. برای پرسش عددی همین درس، واحد سنجهٔ فیزیکی و واحد پاسخ کارکردی را جداگانه از دادهٔ فرضی بخوانید.
 - [Dunbar و همکاران، Gene Therapy Comes of Age](https://pubmed.ncbi.nlm.nih.gov/29326244/) برای مقایسهٔ مفهومی کاربرد حامل و شواهد بالینی.
 
 ## درس ۱۴٫۳ — اعتبارسنجی ناقل
@@ -89,7 +89,7 @@
 - [CDC/NIH، Biosafety in Microbiological and Biomedical Laboratories، ویرایش ۶، بخش ۲](https://stacks.cdc.gov/view/cdc/97733) برای چارچوب ارزیابی خطر و مسئولیت نهادی.
 - [Potency Testing of Cell and Gene Therapy Products](https://doi.org/10.3389/fmed.2023.1190016) برای خواندن تفاوت ادعاهای هویت و توان عملکرد در سطح کیفیت.
 - [EMA، Guideline on the Quality, Non-clinical and Clinical Aspects of Gene Therapy Medicinal Products](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-quality-non-clinical-and-clinical-aspects-gene-therapy-medicinal-products_en.pdf#page=15) برای خواندن مفاهیم هویت، خلوص و توان عملکرد بدون استفاده از راهنمای تولید.
-- [FDA، Safety Assessment of Genome Editing in Gene Therapy](https://www.youtube.com/watch?v=T4wLbpisyUA) برای درک محدودهٔ ادعای داده‌های ایمنی.
+- [FDA، Safety Assessment of Genome Editing in Gene Therapy](https://www.youtube.com/watch?v=T4wLbpisyUA) برای درک محدودهٔ ادعای داده‌های ایمنی. وبینار به پیش‌نویس راهنمای ارزیابی ایمنی می‌پردازد. برای پروندهٔ همین درس، شواهد معتبر و شرط‌های فاقد داده را در دو ستون گزارش کنید.
 - [CDC، Risk Assessment in Clinical Laboratories](https://www.youtube.com/watch?v=3itXV7YPvRY) برای تفسیر شکست کنترل و ارجاع به ارزیابی خطر.
 - [WHO، Laboratory Biosafety Manual، ویرایش ۴، بخش ۲](https://www.who.int/publications/i/item/9789240011311) برای چارچوب ارزیابی خطر پیش از کار.
 
@@ -121,7 +121,7 @@
 - [WHO، راهنمای اجرای عملی LBM4](https://www.who.int/publications/i/item/9789290211051) برای تعریف مسئولیت و کنترل‌ها.
 - [Kazic، Ten Simple Rules for Experiments’ Provenance](https://doi.org/10.1371/journal.pcbi.1004384) برای ردیابی مواد، روش و دادهٔ خام.
 - [Ten Simple Rules for Managing Laboratory Information](https://doi.org/10.1371/journal.pcbi.1011652) برای پیوند شناسه، نتیجه و منشأ داده.
-- [CDC، Fundamentals of Laboratory Safety: Incident or Near Miss Scenario](https://www.youtube.com/watch?v=PMH97ZhIFQw) برای تصمیم‌گیری دربارهٔ ثبت رویداد.
+- [CDC، Fundamentals of Laboratory Safety: Incident or Near Miss Scenario](https://www.youtube.com/watch?v=PMH97ZhIFQw) برای تصمیم‌گیری دربارهٔ ثبت رویداد. از شیوهٔ ثبت رویداد در سناریو برای توضیح اهمیت زمان، شناسه و منشأ داده در تمرین ردیابی استفاده کنید.
 - [CDC، Fundamentals of Laboratory Safety: Emergency Procedures and Reporting Scenario](https://www.youtube.com/watch?v=xcoAQSjo8vo) برای تشخیص نیاز به ثبت حادثه و اقدام طبق دستور محل.
 - [CDC/NIH، Biosafety in Microbiological and Biomedical Laboratories، ویرایش ۶، بخش ۲](https://stacks.cdc.gov/view/cdc/97733) برای چارچوب ارزیابی خطر و مسئولیت نهادی.
 - [WHO، Laboratory Biosafety Manual، ویرایش ۴، بخش ۲](https://www.who.int/publications/i/item/9789240011311) برای چارچوب ارزیابی خطر پیش از تغییر دامنهٔ کار.
@@ -147,7 +147,7 @@
 - [WHO، Laboratory Biosafety Manual، ویرایش ۴](https://www.who.int/publications/i/item/9789240011311) برای ارزیابی خطر و قواعد پایه.
 - [WHO، راهنمای اجرای عملی LBM4](https://www.who.int/publications/i/item/9789290211051) برای تعریف مسئولیت و کنترل‌ها.
 - [CDC، Risk Assessment in Clinical Laboratories](https://www.youtube.com/watch?v=3itXV7YPvRY) برای تمرین شناسایی خطر.
-- [Fondation Mérieux، WHO Laboratory Biosafety Manual 4th edition](https://www.youtube.com/watch?v=Zfow99vtV0Y) برای زمینهٔ ایمنی.
+- [CDC، Fundamentals of Laboratory Safety: Risk Management Scenario](https://www.youtube.com/watch?v=-aIJ6Zym9H4) برای مرور ارزیابی تغییر رویه. پس از مشاهده، مشخص کنید در پروندهٔ فرضی درس چه چیزهایی باید ثبت شوند و چه زمانی تغییر نیازمند بررسی نهادی است.
 - [Results of a 2020 Survey on Reporting Requirements and Practices for Biocontainment Laboratory Accidents](https://doi.org/10.1089/hs.2021.0083) برای بررسی موانع گزارش حادثه و ارجاع به نهاد مسئول.
 - [Rate of Errors During Routine Biological Manipulations](https://doi.org/10.1089/apb.2024.0009) برای تمایز مشاهدهٔ خطا و برآورد ریسک.
 - [CDC/NIH، Biosafety in Microbiological and Biomedical Laboratories، ویرایش ۶، بخش ۲](https://stacks.cdc.gov/view/cdc/97733) برای چارچوب ارزیابی خطر و مسئولیت نهادی.
