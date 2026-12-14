@@ -97,7 +97,7 @@
 **منابع همین درس**
 
 - [Addgene، Pipetting – Intro to the Lab Bench](https://www.youtube.com/watch?v=211ADoCk1yc) برای انتخاب و کار با پیپت.
-- [Addgene، Mixing Liquids Using a Pipette](https://www.youtube.com/watch?v=JkoR87Nx4jU) برای مشاهدهٔ اختلاط با پیپت.
+- [Addgene، Mixing Liquids Using a Pipette](https://www.youtube.com/watch?v=JkoR87Nx4jU) برای مشاهدهٔ اختلاط با پیپت. پس از تماشا، توضیح دهید مشاهدهٔ حباب در نوک چگونه تصمیم پذیرش انتقال آب رنگی را تغییر می‌دهد.
 - [Kathy Barker، At the Bench، ویرایش به‌روز‌شدهٔ ۲۰۰۵، فصل ۲](https://cshlpress.net/default.tpl?--eqSKUdatarq=470&action=full) برای انتخاب ابزار و محدودهٔ کاری.
 - [Kathy Barker، At the Bench، ویرایش به‌روز‌شدهٔ ۲۰۰۵، فصل ۷](https://cshlpress.net/default.tpl?--eqSKUdatarq=470&action=full) برای کار با حجم و جابه‌جایی مایع.
 - [Pipetting Performance across Laboratory Personnel](https://doi.org/10.1093/jalm/jfag006) برای سنجش دقت انتقال و رقت با اندازه‌گیری تکراری.
@@ -127,8 +127,8 @@
 - [Kathy Barker، At the Bench، ویرایش به‌روز‌شدهٔ ۲۰۰۵، فصل ۷](https://cshlpress.net/default.tpl?--eqSKUdatarq=470&action=full) برای توزین و ساخت محلول.
 - [Pipetting Performance across Laboratory Personnel](https://doi.org/10.1093/jalm/jfag006) برای سنجش دقت انتقال و رقت با اندازه‌گیری تکراری.
 - [Assessing Variations in Manual Pipetting](https://doi.org/10.1016/j.jmsacl.2023.09.001) برای تمایز خطای سیستماتیک از تغییرپذیری تکرارها.
-- [NIST، Use of Analytical Balances](https://www.nist.gov/video/use-analytical-balances) برای توزین تفاضلی و اثر تبخیر.
-- [JoVE، Measuring Mass in the Laboratory](https://www.jove.com/v/5037/measuring-mass-in-the-laboratory-using-analytical-balance) برای انتخاب ترازو و ثبت خوانش پایدار.
+- [NIST، Use of Analytical Balances](https://www.nist.gov/video/use-analytical-balances) برای توزین تفاضلی. دو خوانشی را که برای گزارش جرم خالص لازم‌اند مشخص کنید و توضیح دهید چرا شناسهٔ ظرف باید در هر دو خوانش یکی باشد.
+- [JoVE، Measuring Mass in the Laboratory](https://www.jove.com/v/5037/measuring-mass-in-the-laboratory-using-analytical-balance) برای انتخاب ترازو و ثبت خوانش پایدار. پخش کامل ممکن است به اشتراک نیاز داشته باشد.
 
 ## درس ۰٫۵ — سانتریفیوژ و اسپین‌داون
 
@@ -165,7 +165,7 @@
 - [Eppendorf، راهنمای 5418 R](https://www.eppendorf.com/product-media/doc/en/4964344/Centrifugation_Operating-manual_Centrifuge-5418R-compliant-2017-746-EC.pdf#page=50) برای مقادیر اختصاصی روتور و آداپتور.
 - [Kathy Barker، At the Bench، ویرایش به‌روز‌شدهٔ ۲۰۰۵، فصل ۱۴](https://cshlpress.net/default.tpl?--eqSKUdatarq=470&action=full) برای سازوکار و کار با سانتریفیوژ.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای زمینهٔ تفکیک و بازیابی DNA.
-- [Eppendorf، Maintenance of Eppendorf Centrifuges: How to Load Your Centrifuge](https://www.youtube.com/watch?v=G_HIHhFpnd8) برای مشاهدهٔ آرایش بار در روتور.
+- [Eppendorf، Maintenance of Eppendorf Centrifuges: How to Load Your Centrifuge](https://www.youtube.com/watch?v=G_HIHhFpnd8) برای مشاهدهٔ آرایش بار در روتور. سپس روی نقشهٔ شبیه‌ساز یک جفت جایگاه روبه‌رو را مشخص کنید و توضیح دهید چرا جرم کامل هر مجموعه ثبت می‌شود.
 - [Eppendorf، Maintenance of Eppendorf Centrifuges: How to Clean Your Centrifuge Rotor](https://www.youtube.com/watch?v=cgkR00kcx7Q) برای مراقبت و بازبینی روتور پس از استفاده.
 - [Miler و همکاران، Integrity of Serum Samples Is Changed by Modified Centrifugation Conditions](https://pubmed.ncbi.nlm.nih.gov/31343976/) برای خواندن RCF و زمان به‌عنوان دو متغیر؛ داده‌ها مربوط به سرم‌اند.
 - [Evaluation of Reduced Centrifugation Time and Higher Centrifugal Force](https://doi.org/10.1177/0004563216674030) برای بررسی وابستگی نتیجه به نوع نمونه پیش از تعمیم تنظیمات.
@@ -272,8 +272,8 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۳](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای سنجش جرم و غلظت DNA.
 - [Pipetting Performance across Laboratory Personnel](https://doi.org/10.1093/jalm/jfag006) برای سنجش دقت انتقال و رقت با اندازه‌گیری تکراری.
 - [Assessing Variations in Manual Pipetting](https://doi.org/10.1016/j.jmsacl.2023.09.001) برای تمایز خطای سیستماتیک از تغییرپذیری تکرارها.
-- [JoVE، Understanding Concentration and Measuring Volumes](https://www.jove.com/v/5026/learning-concentration-measuring-volumes-and-serial-dilutions) برای محاسبهٔ حجم و نمایش رقت متوالی.
-- [Experimentium، Serial Dilution with Kool-Aid](https://www.youtube.com/watch?v=P3uzMY0fm_o) برای نمایش رقت متوالی با محلول رنگی غیرزیستی.
+- [JoVE، Understanding Concentration and Measuring Volumes](https://www.jove.com/v/5026/learning-concentration-measuring-volumes-and-serial-dilutions) برای محاسبهٔ حجم و نمایش رقت متوالی. پخش کامل ممکن است به اشتراک نیاز داشته باشد.
+- [Experimentium، Serial Dilution with Kool-Aid](https://www.youtube.com/watch?v=P3uzMY0fm_o) برای نمایش رقت متوالی با محلول رنگی غیرزیستی. توضیح دهید برای محاسبهٔ ضریب رقت هر مرحله، کدام دو حجم لازم‌اند.
 
 ## چک‌لیست پایان کار
 
