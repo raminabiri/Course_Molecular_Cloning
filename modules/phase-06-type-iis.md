@@ -34,7 +34,7 @@
 **منابع همین درس**
 
 - [Engler و همکاران، A one pot, one step, precision cloning method](https://doi.org/10.1371/journal.pone.0003647) برای مبنای Golden Gate.
-- [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی نقشه و جایگاه داخلی.
+- [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی نقشه و جایگاه داخلی. در نمایش نقشه، نشانهٔ شناسایی و محل اتصال را جدا پیدا کنید و توضیح دهید هرکدام روی کدام بخش کارتِ درس قرار می‌گیرد.
 - [NEB، Golden Gate Assembly Domestication Tutorial](https://www.neb.com/en-au/tools-and-resources/video-library/golden-gate-assembly-domestication-tutorial) برای مسئلهٔ جایگاه داخلی.
 - [Potapov و همکاران، Comprehensive Profiling of Four Base Overhang Ligation Fidelity](https://doi.org/10.1021/acssynbio.8b00333) برای اثر توالی اتصال بر خطای جفت‌شدن.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای ردهٔ آنزیم‌های محدودکننده و محل برش.
@@ -73,7 +73,7 @@ overhangها باید هم مکمل اتصال درست باشند و هم از 
 
 - [Engler و همکاران، A one pot, one step, precision cloning method](https://doi.org/10.1371/journal.pone.0003647) برای مبنای Golden Gate.
 - [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی نقشه و جایگاه داخلی.
-- [NEB، Golden Gate Assembly Domestication Tutorial](https://www.neb.com/en-au/tools-and-resources/video-library/golden-gate-assembly-domestication-tutorial) برای مسئلهٔ جایگاه داخلی.
+- [NEB، Golden Gate Assembly Domestication Tutorial](https://www.neb.com/en-au/tools-and-resources/video-library/golden-gate-assembly-domestication-tutorial) برای مسئلهٔ جایگاه داخلی. پس از مشاهده، توضیح دهید اگر یک مرز در مشخصات طرح حفاظت‌شده باشد، چرا یافتن جایگاه داخلی پیش از تأیید نقشه اهمیت دارد.
 - [Potapov و همکاران، Comprehensive Profiling of Four Base Overhang Ligation Fidelity](https://doi.org/10.1021/acssynbio.8b00333) برای اثر توالی اتصال بر خطای جفت‌شدن.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای زمینهٔ طراحی برش و بازسازی مرز.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ طراحی برش و بازسازی مرز.
@@ -109,7 +109,7 @@ Golden Gate اغلب آنزیم Type IIS و لیگاز را در چرخه‌ها
 - [Potapov و همکاران، Comprehensive Profiling of Four Base Overhang Ligation Fidelity](https://doi.org/10.1021/acssynbio.8b00333) برای اثر توالی اتصال بر خطای جفت‌شدن.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای برش، اتصال و نقش کنترل‌ها.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای برش، اتصال و نقش کنترل‌ها.
-- [NEB، Golden Gate Assembly Workflow](https://www.youtube.com/watch?v=EpHeu44hitI) برای منطق مونتاژ جهت‌دار چندقطعه‌ای.
+- [NEB، Golden Gate Assembly Workflow](https://www.youtube.com/watch?v=EpHeu44hitI) برای منطق مونتاژ جهت‌دار چندقطعه‌ای. در شکل گردش کار، پیش‌بینی محصول را از دادهٔ شناسایی نامزد جدا کنید و مشخص کنید شاهد بدون درج به کدام پرسش جواب می‌دهد.
 
 ## درس ۶٫۴ — MoClo و GoldenBraid
 
@@ -132,10 +132,11 @@ Golden Gate اغلب آنزیم Type IIS و لیگاز را در چرخه‌ها
 **منابع همین درس**
 
 - [Sarrion-Perdigones و همکاران، GoldenBraid](https://doi.org/10.1371/journal.pone.0021622) برای استانداردسازی ماژول.
+- [Weber و همکاران، A Modular Cloning System for Standardized Assembly of Multigene Constructs](https://doi.org/10.1371/journal.pone.0016765) برای معماری و سلسله‌مراتب MoClo در کنار مقالات GoldenBraid.
 - [Sarrion-Perdigones و همکاران، GoldenBraid 2.0](https://doi.org/10.1104/pp.113.217661) برای نسخهٔ توسعه‌یافتهٔ استاندارد.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای زمینهٔ آنزیمی مونتاژ مدولار.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ آنزیمی مونتاژ مدولار.
-- [NEB، Golden Gate Assembly Workflow](https://www.youtube.com/watch?v=EpHeu44hitI) برای منطق مونتاژ جهت‌دار چندقطعه‌ای.
+- [NEB، Golden Gate Assembly Workflow](https://www.youtube.com/watch?v=EpHeu44hitI) برای منطق مونتاژ جهت‌دار چندقطعه‌ای. این فیلم زمینهٔ مشترک مونتاژ چندقطعه‌ای را نشان می‌دهد. برای مقایسهٔ واقعی سطح و نسخه، شکل معماری را در مقالهٔ مربوط به هر استاندارد بخوانید.
 - [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی مرزها و جایگاه‌های داخلی در طراحی مدل.
 
 ## درس ۶٫۵ — عیب‌یابی
@@ -164,7 +165,7 @@ Golden Gate اغلب آنزیم Type IIS و لیگاز را در چرخه‌ها
 
 - [Engler و همکاران، A one pot, one step, precision cloning method](https://doi.org/10.1371/journal.pone.0003647) برای مبنای Golden Gate.
 - [NEB، Golden Gate Assembly Domestication Tutorial](https://www.neb.com/en-au/tools-and-resources/video-library/golden-gate-assembly-domestication-tutorial) برای مسئلهٔ جایگاه داخلی.
-- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری.
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری. بخش پیش‌بینی الگوی باند از ۳:۲۱ را ببینید و توضیح دهید چرا یک الگوی هم‌اندازه برای داوری دربارهٔ اختلاف تک‌بازیِ تمرین کافی نیست.
 - [Potapov و همکاران، Comprehensive Profiling of Four Base Overhang Ligation Fidelity](https://doi.org/10.1021/acssynbio.8b00333) برای اثر توالی اتصال بر خطای جفت‌شدن.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای پیش‌بینی خطا و الگوی حاصل.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای پیش‌بینی خطا و الگوی حاصل.
