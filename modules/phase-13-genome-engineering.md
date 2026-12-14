@@ -31,7 +31,7 @@ Cas9 به راهنمای RNA و PAM سازگار نیاز دارد تا محل �
 
 - [Addgene، CRISPR Guide](https://www.addgene.org/guides/crispr/) برای مقایسهٔ مفهومی سامانه‌ها.
 - [iBiology، Jennifer Doudna: Genome Engineering with CRISPR-Cas9](https://www.ibiology.org/genetics-and-gene-regulation/crispr-cas9/) برای درک مفهومی منشأ و سازوکار.
-- [iBiology و Science Communication Lab، Good Chemistry](https://www.ibiology.org/genetics-and-gene-regulation/doudna-charpentier-nobel-prize-crispr/) برای زمینهٔ کشف و خواندن روایت یک مطالعهٔ بنیادی.
+- [iBiology و Science Communication Lab، Good Chemistry](https://www.ibiology.org/genetics-and-gene-regulation/doudna-charpentier-nobel-prize-crispr/) برای زمینهٔ کشف و خواندن روایت یک مطالعهٔ بنیادی. در پاسخ تمرین، روایت سازوکار را از شواهد تغییر ژنوتیپ و فنوتیپ در هر نمونه جدا کنید.
 - [Desmond Nicholl، An Introduction to Genetic Engineering، ویرایش ۴، فصل ۱۲](https://www.cambridge.org/highereducation/books/an-introduction-to-genetic-engineering/2A7AAFE7AFAFD680E7CE19F1697CB29D/genome-editing/7F955056F14B9D8534BEB2A6E87CCB57) برای مقایسهٔ مفهومی نوکلئازهای هدفمند و نسل‌های ویرایش.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای معرفی ویرایش با نوکلئاز برنامه‌پذیر.
 - [Jinek و همکاران، A Programmable Dual-RNA-Guided DNA Endonuclease](https://doi.org/10.1126/science.1225829) برای پیشینهٔ سازوکار Cas9.
@@ -60,7 +60,8 @@ CRISPRi از سامانه غیربرشی یا مهارشده برای کاهش �
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۱](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای جداسازی سنجهٔ بیان از تغییر ژنوتیپ.
 - [Qi و همکاران، Repurposing CRISPR for Sequence-Specific Control of Gene Expression](https://doi.org/10.1016/j.cell.2013.02.022) برای منطق سرکوب رونویسی با Cas9 غیربرشی.
 - [Using CRISPR to Understand and Manipulate Gene Regulation](https://pubmed.ncbi.nlm.nih.gov/33913466/) برای مقایسهٔ مفهومی مهار و فعال‌سازی.
-- [Jonathan Weissman، Turning Genes On and Off with CRISPRa and CRISPRi](https://vimeo.com/157663934) برای مقایسهٔ مفهومی افزایش و کاهش بیان.
+- [Jonathan Weissman، Turning Genes On and Off with CRISPRa and CRISPRi](https://vimeo.com/157663934) برای مقایسهٔ مفهومی افزایش و کاهش بیان. در مثال همین درس، کاهش یا افزایش بیان را جدا از نتیجهٔ خوانش توالی گزارش کنید.
+- [صفحهٔ سخنرانی Weissman در IGI](https://innovativegenomics.org/multimedia-library/weissman-on-turning-genes-on-and-off-with-crispra-and-crispri-at-wme16/) برای معرفی رسمی و پیوند جایگزین پخش.
 - [CRISPRi and CRISPRa](https://www.youtube.com/watch?v=bRlQcIAtThk) برای مرور تفاوت مهار و فعال‌سازی رونویسی.
 
 ## درس ۱۳٫۳ — Base editing و Prime editing
@@ -89,7 +90,7 @@ CRISPRi از سامانه غیربرشی یا مهارشده برای کاهش �
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ تفاوت تغییر باز و برش.
 - [Komor و همکاران، Programmable Editing of a Target Base](https://pubmed.ncbi.nlm.nih.gov/27096365/) برای تفاوت مفهومی تغییر باز و شکست دورشته‌ای.
 - [Anzalone و همکاران، Search-and-Replace Genome Editing](https://pubmed.ncbi.nlm.nih.gov/31634902/) برای تمایز رونوشت الگو در Prime از تبدیل مستقیم باز.
-- [Broad Institute، Base Editing and Prime Editing: Precise Chemistry](https://www.broadinstitute.org/videos/base-editing-and-prime-editing-precise-chemistry-genome-without-double-strand-dna-breaks) برای مقایسهٔ مفهومی دو روش.
+- [Broad Institute، Base Editing and Prime Editing: Precise Chemistry](https://www.broadinstitute.org/videos/base-editing-and-prime-editing-precise-chemistry-genome-without-double-strand-dna-breaks) برای مقایسهٔ مفهومی دو روش. پس از مشاهده، سازگاری مفهومی یک خروجی با یک روش را از شناسایی قطعی روش اجراشده جدا توضیح دهید.
 - [David Liu در TED، Can We Cure Genetic Diseases by Rewriting DNA?](https://www.youtube.com/watch?v=ONs9FCY74p0) برای زمینهٔ علمی و ترجمهٔ درمانی ویرایش باز.
 
 ## درس ۱۳٫۴ — TALEN و ZFN
@@ -115,7 +116,7 @@ TALEN و zinc finger nuclease پروتئین‌های اتصال‌دهنده DN
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ نوکلئاز برنامه‌پذیر.
 - [Wood و همکاران، Targeted Genome Editing across Species Using ZFNs and TALENs](https://pubmed.ncbi.nlm.nih.gov/21700836/) برای مقایسهٔ دو خانواده در مطالعهٔ بنیادی.
 - [Hsu، Lander و Zhang، Development and Applications of CRISPR-Cas9](https://doi.org/10.1016/j.cell.2014.05.010) برای رده‌بندی مفهومی مسیرهای نتیجه و محدودیت ادعا.
-- [Harrison Ngue، But What Is CRISPR-Cas9?](https://www.youtube.com/watch?v=ANehpGhbuF4) برای نمایش مفهومی تاریخچهٔ ZFN، TALEN و Cas9.
+- [Harrison Ngue، But What Is CRISPR-Cas9?](https://www.youtube.com/watch?v=ANehpGhbuF4) برای نمایش مفهومی تاریخچهٔ ZFN، TALEN و Cas9. در مقایسهٔ تاریخی، بخش تشخیص و بخش اثرگذار را روی دو نمودار کاغذی درس نام‌گذاری کنید.
 - [iBiology، Jennifer Doudna: Genome Engineering with CRISPR-Cas9](https://www.ibiology.org/genetics-and-gene-regulation/crispr-cas9/) برای مقایسهٔ تاریخی سامانه‌های هدف‌گیری.
 
 ## درس ۱۳٫۵ — RNA interference: siRNA و shRNA
@@ -143,7 +144,7 @@ RNAi بیان RNA هدف را پس از رونویسی کاهش می‌دهد؛ 
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ مهار بیان با RNA.
 - [Fire و همکاران، Potent and Specific Genetic Interference by Double-Stranded RNA](https://doi.org/10.1038/35888) برای پایهٔ تجربی تمایز خاموشی بیان از تغییر DNA.
 - [Fire، Gene Silencing by Double-Stranded RNA](https://pubmed.ncbi.nlm.nih.gov/17722137/) برای تفسیر مفهومی داده‌های RNAi.
-- [Silencing Genes: The Fascinating Mechanism of RNA Interference](https://www.youtube.com/watch?v=cL-IZnpY6Qg) برای نمایش مفهومی خاموشی ژن.
+- [Silencing Genes: The Fascinating Mechanism of RNA Interference](https://www.youtube.com/watch?v=cL-IZnpY6Qg) برای نمایش مفهومی خاموشی ژن. در دادهٔ فرضی، کاهش RNA را از تغییر ژنوتیپ و تغییر پروتئین جدا گزارش کنید.
 - [UMass Chan Medical School، What Is RNAi?](https://www.umassmed.edu/rti/biology/rna/how-rnai-works/) برای فیلم آموزشی نقش RNA در تنظیم بیان.
 
 ## درس ۱۳٫۶ — جهش‌زایی و تکامل هدایت‌شده
@@ -173,7 +174,7 @@ RNAi بیان RNA هدف را پس از رونویسی کاهش می‌دهد؛ 
 - [WHO، Laboratory Biosafety Manual، ویرایش ۴](https://www.who.int/publications/i/item/9789240011311) برای ارزیابی خطر و قواعد پایه.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۴](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای تمایز مفهومی تنوع و جهش‌زایی.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۱](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تفکیک سنجهٔ عملکرد از تأیید تغییر.
-- [Nobel Prize، Frances Arnold: Innovation by Evolution](https://www.youtube.com/watch?v=6hOZ5e0g9Uo) برای مقایسهٔ انتخاب و غربالگری با مثال آنزیم صنعتی.
+- [Nobel Prize، Frances Arnold: Innovation by Evolution](https://www.youtube.com/watch?v=6hOZ5e0g9Uo) برای مقایسهٔ انتخاب و غربالگری با مثال آنزیم صنعتی. با استفاده از مثال تاریخی، سه نامزد اولیه را از نامزد تکرارپذیرِ تمرین جدا کنید و مخرج هر شمارش را بنویسید.
 - [Chen و Arnold، Random Mutagenesis to Enhance the Activity of Subtilisin](https://pubmed.ncbi.nlm.nih.gov/18600995/) برای نمونهٔ تفسیر کارکرد آنزیم صنعتی پس از غربالگری.
 - [Chen و همکاران، Enzyme Engineering for Nonaqueous Solvents](https://doi.org/10.1038/nbt1191-1073) برای مقایسهٔ انتخاب بر اساس معیار عملکرد تعریف‌شده.
 - [Nobel Prize، Gregory Winter: Harnessing Evolution to Make Medicines](https://www.youtube.com/watch?v=kV8BXi3aRsI) برای تمایز تنوع اولیه، گزینش و تأیید کارکرد در یک مثال تاریخی.
@@ -202,7 +203,7 @@ RNAi بیان RNA هدف را پس از رونویسی کاهش می‌دهد؛ 
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای حدود مشاهده توسط سنجه‌های توالی‌یابی.
 - [Hsu و همکاران، DNA Targeting Specificity of RNA-Guided Cas9 Nucleases](https://doi.org/10.1038/nbt.2647) برای خواندن شواهد تشخیص رخدادهای خارج از هدف.
 - [Pattanayak و همکاران، High-Throughput Profiling of Off-Target DNA Cleavage](https://doi.org/10.1038/nbt.2673) برای مقایسهٔ پیش‌بینی با شاهد سنجش.
-- [FDA، Safety Assessment of Genome Editing in Gene Therapy](https://www.youtube.com/watch?v=T4wLbpisyUA) برای درک محدودهٔ شواهد ایمنی و محدودیت فراخوان.
+- [FDA، Safety Assessment of Genome Editing in Gene Therapy](https://www.youtube.com/watch?v=T4wLbpisyUA) برای درک محدودهٔ شواهد ایمنی و محدودیت فراخوان. این وبینار دربارهٔ پیش‌نویس راهنمای FDA است. در گزارش فرضی درس، جایگاه‌های معتبر، نامطمئن و سنجیده‌نشده را جدا بشمارید.
 - [Harrison Ngue، But What Is CRISPR-Cas9?](https://www.youtube.com/watch?v=ANehpGhbuF4) برای نمایش مفهومی تاریخچهٔ ZFN، TALEN و Cas9.
 
 ## تمرین و پاسخ
