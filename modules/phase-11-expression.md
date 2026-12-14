@@ -29,8 +29,8 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای انتخاب سامانه برای تولید پروتئین از ژن کلون‌شده.
 - [Guzman و همکاران، Tight Regulation by Vectors Containing the Arabinose PBAD Promoter](https://doi.org/10.1128/jb.177.14.4121-4130.1995) برای رفتار تنظیمی سامانهٔ pBAD.
 - [Studier، Protein Production by Auto-induction](https://doi.org/10.1016/j.pep.2005.01.016) برای رابطهٔ تنظیم بیان T7 و زمینهٔ سامانه.
-- [Khan Academy، Lac Operon](https://www.khanacademy.org/v/lac-operon) برای توضیح نقش القاگر، اپراتور و پروموتر در مثال lac.
-- [Khan Academy، Operons and Gene Regulation in Bacteria](https://www.khanacademy.org/science/biology/ap-biology/ap-gene-regulation/v/operons-and-gene-regulation-in-bacteria) برای تفکیک تنظیم مثبت و منفی قبل از قیاس T7 و lac و arabinose.
+- [Khan Academy، Lac Operon](https://www.youtube.com/watch?v=LuOaEe89_HE) برای توضیح نقش القاگر، اپراتور و پروموتر در مثال lac. پروموتر را از جایگاه تنظیمی تفکیک کنید. سپس در نقشهٔ همین درس، موقعیت آن‌ها را با شواهد حضور RNA و پروتئین جدا گزارش کنید.
+- [Khan Academy، Operons and Gene Regulation in Bacteria](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/regulation-of-gene-expression-and-cell-specialization/v/operons-and-gene-regulation-in-bacteria) برای تفکیک تنظیم مثبت و منفی قبل از قیاس T7 و lac و arabinose.
 
 ## درس ۱۱٫۲ — سامانه‌های T7، lac، arabinose و constitutive
 
@@ -58,8 +58,8 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای انتخاب سامانه برای تولید پروتئین از ژن کلون‌شده.
 - [Guzman و همکاران، Tight Regulation by Vectors Containing the Arabinose PBAD Promoter](https://doi.org/10.1128/jb.177.14.4121-4130.1995) برای رفتار تنظیمی سامانهٔ pBAD.
 - [Studier، Protein Production by Auto-induction](https://doi.org/10.1016/j.pep.2005.01.016) برای رابطهٔ تنظیم بیان T7 و زمینهٔ سامانه.
-- [Khan Academy، Lac Operon](https://www.khanacademy.org/v/lac-operon) برای توضیح نقش القاگر، اپراتور و پروموتر در مثال lac.
-- [Khan Academy، Operons and Gene Regulation in Bacteria](https://www.khanacademy.org/science/biology/ap-biology/ap-gene-regulation/v/operons-and-gene-regulation-in-bacteria) برای تفکیک تنظیم مثبت و منفی قبل از قیاس T7 و lac و arabinose.
+- [Khan Academy، Lac Operon](https://www.youtube.com/watch?v=LuOaEe89_HE) برای توضیح نقش القاگر، اپراتور و پروموتر در مثال lac. در مقایسهٔ حالت پایه و پاسخ، توضیح دهید زمینهٔ کنترل و مقدار پاسخ نمونه از کدام دو داده به دست می‌آیند.
+- [Khan Academy، Operons and Gene Regulation in Bacteria](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/regulation-of-gene-expression-and-cell-specialization/v/operons-and-gene-regulation-in-bacteria) برای تفکیک تنظیم مثبت و منفی قبل از قیاس T7 و lac و arabinose.
 
 ## درس ۱۱٫۳ — حل‌پذیری، inclusion body، پری‌پلاسم و ترشح
 
@@ -87,7 +87,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای انتخاب سامانه برای تولید پروتئین از ژن کلون‌شده.
 - [Rosano و Ceccarelli، Recombinant Protein Expression in Escherichia coli](https://doi.org/10.3389/fmicb.2014.00172) برای شناسایی محدودیت‌های بیان و محلول‌پذیری.
 - [Folding and Purification of Insoluble Proteins from Escherichia coli](https://doi.org/10.1002/0471140864.ps0605s78) برای زمینهٔ تفسیر کسر نامحلول.
-- [Roger Tsien، Microscopy: Fluorescent Proteins، iBiology](https://www.youtube.com/watch?v=qK9aYnkIr3w) برای اثر تاخوردگی و ویژگی پروتئین بر سیگنال.
+- [Roger Tsien، Microscopy: Fluorescent Proteins، iBiology](https://www.youtube.com/watch?v=qK9aYnkIr3w) برای اثر تاخوردگی و ویژگی پروتئین بر سیگنال. توضیح دهید چرا سیگنال گزارشگر، برآورد مستقیمِ مقدار کل پروتئین در کسرهای محلول و نامحلول نیست.
 - [Cube Biotech، How to Do FPLC: An Example of Affinity Chromatography](https://www.youtube.com/watch?v=ohQKaTeAhzQ) برای تشخیص نقش تگ His و خواندن مراحل جداسازی.
 
 ## درس ۱۱٫۴ — تگ و هم‌بیانی
@@ -117,7 +117,7 @@ Co-expression برای زنجیره‌های چندجزئی، chaperone یا م�
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای انتخاب سامانه برای تولید پروتئین از ژن کلون‌شده.
 - [Rosano و Ceccarelli، Recombinant Protein Expression in Escherichia coli](https://doi.org/10.3389/fmicb.2014.00172) برای شناسایی محدودیت‌های بیان و محلول‌پذیری.
 - [Hochuli، Protein Engineering to Optimize Recombinant Protein Purification](https://doi.org/10.1042/bst0160111) برای پیوند طراحی fusion و انتخاب سنجهٔ خالص‌سازی.
-- [Cytiva، Simplify Tagged Protein Purification and Tag Removal](https://www.youtube.com/watch?v=nySexFmcO54) برای تفکیک نقش تگ، گرفتن پروتئین و برداشت تگ در نمونهٔ سازنده.
+- [Cytiva، Simplify Tagged Protein Purification and Tag Removal](https://www.youtube.com/watch?v=nySexFmcO54) برای تفکیک نقش تگ، گرفتن پروتئین و برداشت تگ در نمونهٔ سازنده. در نمونهٔ سازنده، وجود تگ را از شواهد جداسازی یا برداشت تگ جدا مشخص کنید و آن را با دادهٔ دو جزئی همین درس بسنجید.
 - [Cube Biotech، How to Do FPLC: An Example of Affinity Chromatography](https://www.youtube.com/watch?v=ohQKaTeAhzQ) برای تشخیص نقش تگ His و خواندن مراحل جداسازی.
 
 ## درس ۱۱٫۵ — reporter assay
@@ -146,7 +146,7 @@ GFP، luciferase، آنزیم رنگ‌زا و reporterهای دیگر خروج�
 **منابع همین درس**
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۷](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای اصول گزارشگر و کنترل زمینه.
 - [Chalfie و همکاران، Green Fluorescent Protein as a Marker for Gene Expression](https://doi.org/10.1126/science.8303295) برای مبنای استفاده از GFP به‌عنوان گزارشگر.
-- [Martin Chalfie، Expression of the Green Fluorescence Protein، Explorer’s Guide to Biology](https://www.youtube.com/watch?v=rKT9X6Hhnxo) برای طراحی و تفسیر یک شاهد گزارشگری.
+- [Martin Chalfie، Expression of the Green Fluorescence Protein، Explorer’s Guide to Biology](https://vimeo.com/341761254) برای طراحی و تفسیر یک شاهد گزارشگری. در پاسخ تمرینِ گزارشگر، ثبت سیگنال را از مقایسه با زمینه و از ادعای عملکرد مستقل تفکیک کنید.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۱](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای گزارشگر و تحلیل بیان.
 - [Rosano و Ceccarelli، Recombinant Protein Expression in Escherichia coli](https://doi.org/10.3389/fmicb.2014.00172) برای شناسایی محدودیت‌های بیان و محلول‌پذیری.
 - [Roger Tsien، Microscopy: Fluorescent Proteins، iBiology](https://www.youtube.com/watch?v=qK9aYnkIr3w) برای اثر تاخوردگی و ویژگی پروتئین بر سیگنال.
