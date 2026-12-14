@@ -27,12 +27,12 @@
 **منابع همین درس**
 
 - [Addgene، Diagnostic Restriction Digest](https://www.addgene.org/protocols/diagnostic-digest/) برای پیش‌بینی و تفسیر الگوی هضم.
-- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری.
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای سنجش کلون‌های نوترکیب.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۵](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای سنجش کلون‌های نوترکیب.
 - [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای ارتباط تکثیر، کلونینگ و تأیید توالی.
 - [Birnboim و Doly، A Rapid Alkaline Extraction Procedure](https://doi.org/10.1093/nar/7.6.1513) برای پایهٔ غربالگری پلاسمید نوترکیب.
-- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی.
+- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی. در این معرفی نرم‌افزار، نمایش دادهٔ توالی را از تصمیم پذیرش جدا کنید. سپس توضیح دهید پرونده‌ای که فقط باند دارد برای کدام تصمیم کافی است.
 
 ## درس ۸٫۲ — PCR کلونی
 
@@ -66,11 +66,11 @@
 **منابع همین درس**
 
 - [Untergasser و همکاران، Primer3—new capabilities and interfaces](https://doi.org/10.1093/nar/gks596) برای Tm، دایمر و قراردادهای خروجی.
-- [Addgene، Agarose Gel Electrophoresis](https://youtu.be/TIZRGt3YAug) برای مشاهده و تفسیر جداسازی باندها.
+- [Addgene، Agarose Gel Electrophoresis](https://youtu.be/TIZRGt3YAug) برای مشاهده و تفسیر جداسازی باندها. در نمای ژل، نقش نردبان را توضیح دهید. سپس روی دادهٔ فرضی همین درس مشخص کنید چرا اندازهٔ باند جهت را تعیین نمی‌کند.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۷](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای اصول غربالگری PCR.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای اصول غربالگری PCR.
 - [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای ارتباط تکثیر، کلونینگ و تأیید توالی.
-- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
 
 ## درس ۸٫۳ — غربالگری آبی-سفید
 
@@ -102,8 +102,8 @@
 - [Yanisch-Perron، Vieira و Messing، توالی وکتور pUC19 و سامانهٔ M13mp18](https://pubmed.ncbi.nlm.nih.gov/2985470/) برای تطبیق رکورد یک وکتور آموزشی با مقالهٔ مرجع.
 - [Rüther و همکاران، pUR222: A Vector for Cloning and Rapid Chemical Sequencing of DNA](https://pmc.ncbi.nlm.nih.gov/articles/PMC327416/) برای تفسیر ارتباط غیرفعال‌سازی گزارشگر با رنگ کلون.
 - [Ullmann، Jacob و Monod، In Vitro Complementation of a β-Galactosidase Peptide](https://pubmed.ncbi.nlm.nih.gov/5339877/) برای پشتوانهٔ تجربی مفهوم مکمل‌سازی آلفا.
-- [Khan Academy، Insertional Inactivation Using LacZ](https://www.khanacademy.org/science/ka-biology-grade-12/x406cf103e0507862%3Ain-in-biotechnology-principles-and-processes/x406cf103e0507862%3Arestriction-digests-cloning-and-transformation/v/insertional-inactivation-using-lac-z-gene-blue-white-screening) برای تفسیر تفاوت رنگ کلونی در یک طرح آموزشی.
-- [NEB، Polymerase Fidelity Testing Workflow](https://www.neb.com/en/tools-and-resources/video-library/fidelity-testing-workflow) برای مقایسهٔ استفاده از رنگ lacZ به‌عنوان غربالگری با تأیید توالی.
+- [Khan Academy، Insertional Inactivation Using LacZ](https://www.khanacademy.org/science/ka-biology-grade-12/x406cf103e0507862%3Ain-in-biotechnology-principles-and-processes/x406cf103e0507862%3Arestriction-digests-cloning-and-transformation/v/insertional-inactivation-using-lac-z-gene-blue-white-screening) برای تفسیر تفاوت رنگ کلونی در یک طرح آموزشی. پس از مشاهده، نقش کنترل وکتورِ خالی را توضیح دهید و بگویید سفیدشدن آن چه تغییری در تصمیم غربالگری می‌دهد.
+- [NEB، Polymerase Fidelity Testing Workflow](https://www.neb.com/en-us/tools-and-resources/video-library/fidelity-testing-workflow) برای مقایسهٔ استفاده از رنگ lacZ به‌عنوان غربالگری با تأیید توالی.
 
 ## درس ۸٫۴ — هضم تشخیصی
 
@@ -124,7 +124,7 @@
 **منابع همین درس**
 
 - [Addgene، Diagnostic Restriction Digest](https://www.addgene.org/protocols/diagnostic-digest/) برای پیش‌بینی و تفسیر الگوی هضم.
-- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری.
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری. از بخش پیش‌بینی الگو در ۳:۲۱، یک نمونه برای ثبت باندهای مورد انتظار پیدا کنید. همان شیوهٔ ثبت را روی نقشهٔ حلقویِ تمرین اجرا کنید.
 - [Addgene، Agarose Gel Electrophoresis](https://youtu.be/TIZRGt3YAug) برای مشاهده و تفسیر جداسازی باندها.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۲](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای اندازه‌خوانی باند و نقشهٔ هضم.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای اندازه‌خوانی باند و نقشهٔ هضم.
@@ -176,8 +176,8 @@
 - [Birnboim و Doly، A Rapid Alkaline Extraction Procedure](https://doi.org/10.1093/nar/7.6.1513) برای مبنای تاریخی لیز قلیایی و غربالگری.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۳](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای استخراج و خلوص DNA پلاسمیدی.
 - [Preparation of Bacterial Plasmid DNA](https://pubmed.ncbi.nlm.nih.gov/18432694/) برای مقایسهٔ دامنهٔ روش استخراج با بازده و کاربرد بعدی.
-- [JoVE، Plasmid Purification](https://www.jove.com/v/5062/plasmid-purification-isolation-and-purification-of-plasmid-dna) برای تفاوت مفهومی مقیاس‌های استخراج پلاسمید.
-- [JoVE، Purifying Plasmid DNA Using the Qiagen Miniprep Kit](https://www.jove.com/v/247/purifying-plasmid-dna-from-bacterial-colonies-using-qiagen-miniprep) برای دیدن نمونهٔ مشخص مینی‌پرپ؛ متن یا نمایش کامل ممکن است به اشتراک نیاز داشته باشد.
+- [JoVE، Plasmid Purification](https://www.jove.com/v/5062/plasmid-purification-isolation-and-purification-of-plasmid-dna) برای مرور مفهوم جداسازی پلاسمید. پخش کامل ممکن است به اشتراک نیاز داشته باشد.
+- [JoVE، Purifying Plasmid DNA Using the Qiagen Miniprep Kit](https://www.jove.com/v/247/purifying-plasmid-dna-from-bacterial-colonies-using-qiagen-miniprep) برای دیدن نمونهٔ مشخص مینی‌پرپ؛ متن یا نمایش کامل ممکن است به اشتراک نیاز داشته باشد. این نمونهٔ مینی‌پرپ را با جدول فرضی درس مقایسه کنید. حجم، غلظت و خلوص را در سه ستون جدا گزارش کنید و دلیل کافی نبودن نام مقیاس را بنویسید.
 
 ## درس ۸٫۶ — خلوص، کمیت و نگهداری
 
@@ -202,7 +202,7 @@ A260/280 و A260/230 شاخص‌های کمکی‌اند، نه حکم قطعی.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۳](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای اندازه‌گیری و خلوص DNA.
 - [Gallagher و Desjardins، Quantitation of DNA and RNA with Absorption and Fluorescence Spectroscopy](https://pubmed.ncbi.nlm.nih.gov/18428401/) برای تفکیک اندازه‌گیری جذبی، فلورسانس و محدودیت هر کدام.
 - [Thermo Fisher Scientific، NanoDrop: Nucleic Acid Measurement](https://vimeo.com/501312767) برای مشاهدهٔ خواندن غلظت و نوع نمونه در دستگاه.
-- [Thermo Fisher Scientific در SelectScience، NanoDrop One Finds and Fixes DNA/RNA Contamination](https://www.selectscience.net/video/nanodrop-one-spectrophotometer-finds-and-fixes-dna-rna-contamination-5139) برای خواندن اثر آلودگی بر نتیجهٔ کمی و گزارش عدم‌قطعیت.
+- [Thermo Fisher Scientific در SelectScience، NanoDrop One Finds and Fixes DNA/RNA Contamination](https://www.selectscience.net/video/nanodrop-one-spectrophotometer-finds-and-fixes-dna-rna-contamination-5139) برای خواندن اثر آلودگی بر نتیجهٔ کمی و گزارش عدم‌قطعیت. در گزارش ویدیو، مقدار اندازه‌گیری‌شده را از نشانهٔ آلودگی جدا کنید. روی دادهٔ تمرین توضیح دهید چرا نتیجهٔ سنجهٔ خلوص می‌تواند تصمیم پذیرش را تغییر دهد.
 
 ## تمرین و پاسخ
 
