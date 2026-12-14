@@ -19,8 +19,8 @@
 | 11 | Restriction Site Mapping | [4.1](modules/phase-04-classical-cloning.md#%D8%AF%D8%B1%D8%B3-%DB%B4%DB%B1--%D8%A2%D9%86%D8%B2%DB%8C%D9%85-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%88-%D9%86%D9%82%D8%B4%D9%87-%D8%A8%D8%B1%D8%B4) | تمرین‌دار |
 | 12 | DNA Ligation | [4.4](modules/phase-04-classical-cloning.md#%D8%AF%D8%B1%D8%B3-%DB%B4%DB%B4--%D9%84%DB%8C%DA%AF%DB%8C%D8%B4%D9%86-%D9%88-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87-%D8%AF%D8%B1%D8%AC%D9%88%DA%A9%D8%AA%D9%88%D8%B1) | تمرین‌دار |
 | 13 | Primer Design | [3.3](modules/phase-03-primer-design.md#%D8%AF%D8%B1%D8%B3-%DB%B3%DB%B3--%D8%B3%D9%86%D8%AC%D8%B4-%D9%88%DB%8C%DA%98%DA%AF%DB%8C-%D9%BE%D8%B1%D8%A7%DB%8C%D9%85%D8%B1) | تمرین‌دار |
-| 14 | Insert Design | [3.1](modules/phase-03-primer-design.md#%D8%AF%D8%B1%D8%B3-%DB%B3%DB%B1--%D9%82%D9%81%D9%84%DA%A9%D8%B1%D8%AF%D9%86-%D8%AA%D9%88%D8%A7%D9%84%DB%8C-%D9%87%D8%AF%D9%81) | درون درس مشترک |
-| 15 | Codon Optimization | [3.1](modules/phase-03-primer-design.md#%D8%AF%D8%B1%D8%B3-%DB%B3%DB%B1--%D9%82%D9%81%D9%84%DA%A9%D8%B1%D8%AF%D9%86-%D8%AA%D9%88%D8%A7%D9%84%DB%8C-%D9%87%D8%AF%D9%81) | درون درس مشترک |
+| 14 | Insert Design | [3.1](modules/phase-03-primer-design.md#%D8%AF%D8%B1%D8%B3-%DB%B3%DB%B1--%D9%82%D9%81%D9%84%DA%A9%D8%B1%D8%AF%D9%86-%D8%AA%D9%88%D8%A7%D9%84%DB%8C-%D9%87%D8%AF%D9%81) | تمرین‌دار |
+| 15 | Codon Optimization | [3.1](modules/phase-03-primer-design.md#%D8%AF%D8%B1%D8%B3-%DB%B3%DB%B1--%D9%82%D9%81%D9%84%DA%A9%D8%B1%D8%AF%D9%86-%D8%AA%D9%88%D8%A7%D9%84%DB%8C-%D9%87%D8%AF%D9%81) | تمرین تفسیری |
 | 16 | Synthetic Gene Design | [3.1](modules/phase-03-primer-design.md#%D8%AF%D8%B1%D8%B3-%DB%B3%DB%B1--%D9%82%D9%81%D9%84%DA%A9%D8%B1%D8%AF%D9%86-%D8%AA%D9%88%D8%A7%D9%84%DB%8C-%D9%87%D8%AF%D9%81) | نمونهٔ آموزشی حل‌شده |
 
 ## ۲. کلونینگ کلاسیک
