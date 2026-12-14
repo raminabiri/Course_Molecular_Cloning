@@ -108,7 +108,7 @@
 | 1 | Yeast Cloning | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
 | 2 | Saccharomyces cerevisiae Cloning | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
 | 3 | Pichia pastoris Cloning | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
-| 4 | Yeast Transformation | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | درون درس مشترک |
+| 4 | Yeast Transformation | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
 | 5 | Yeast Homologous Recombination | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
 | 6 | Yeast Artificial Chromosome (YAC) | [12.5](modules/phase-12-libraries-display.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B2%DB%B5--%D8%AF%D8%B1%D8%AC-%D8%A8%D8%B2%D8%B1%DA%AF-bac-yac-fosmid-%D9%88-cosmid) | تمرین‌دار |
 | 7 | Yeast Two-Hybrid System | [10.2](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B2--%D9%85%D8%AE%D9%85%D8%B1-saccharomyces-%D9%88-pichiakomagataella) | تمرین تفسیری |
@@ -134,21 +134,21 @@
 
 | ردیف | سرفصل اولیه | درس مسئول | وضعیت |
 |---:|---|---|---|
-| 1 | Mammalian Expression Vector Construction | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 2 | HEK293 Expression System | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 3 | CHO Expression System | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 4 | Mammalian Cell Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 5 | Calcium Phosphate Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 6 | Lipofection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 7 | Electroporation | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 8 | Nucleofection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
-| 9 | Polyethylenimine (PEI) Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
+| 1 | Mammalian Expression Vector Construction | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 2 | HEK293 Expression System | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 3 | CHO Expression System | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 4 | Mammalian Cell Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 5 | Calcium Phosphate Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 6 | Lipofection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 7 | Electroporation | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 8 | Nucleofection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
+| 9 | Polyethylenimine (PEI) Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
 | 10 | Transient Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
 | 11 | Stable Transfection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
 | 12 | Stable Cell Line Generation | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
 | 13 | Clonal Cell Line Selection | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
 | 14 | Reporter Cell Line Construction | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
-| 15 | Recombinant Protein Expression in Mammalian Cells | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | درون درس مشترک |
+| 15 | Recombinant Protein Expression in Mammalian Cells | [10.4](modules/phase-10-eukaryotic-hosts.md#%D8%AF%D8%B1%D8%B3-%DB%B1%DB%B0%DB%B4--%D8%B3%D9%84%D9%88%D9%84-%D9%BE%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1) | تمرین تفسیری |
 
 ## ۹. وکتورهای ویروسی و انتقال ژن
 
