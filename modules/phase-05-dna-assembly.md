@@ -106,7 +106,7 @@ In-Fusion از انتهای هم‌پوشان اختصاصی و آنزیم‌ه�
 - [Zhu و همکاران، In-Fusion Assembly](https://doi.org/10.2144/000112536) برای طرح اتصال و مرز در In-Fusion.
 - [Berrow و همکاران، A Versatile Ligation-Independent Cloning Method](https://doi.org/10.1093/nar/gkm047) برای نمونهٔ طراحی وکتور و غربالگری در خانوادهٔ مونتاژ هم‌پوشان.
 - [Takara Bio USA، Applications Using In-Fusion Cloning](https://www.youtube.com/watch?v=eBvZ7UlmyLU) برای شناخت کاربردهای روش.
-- [DSS Takara Bio، In-Fusion Primer Design Tool](https://www.youtube.com/watch?v=2LZjg_tIpqw) برای مشاهدهٔ طراحی مرز در ابزار سازنده.
+- [DSS Takara Bio، In-Fusion Primer Design Tool](https://www.youtube.com/watch?v=2LZjg_tIpqw) برای مشاهدهٔ رابط ابزار سازنده. نام نسخهٔ نمایش‌داده‌شده، اطلاعات ورودی و جای نمایش مرز پیشنهادی را در بازبینی ثبت کنید.
 
 ## درس ۵٫۴ — SLIC، LIC و CPEC
 
@@ -135,7 +135,7 @@ In-Fusion از انتهای هم‌پوشان اختصاصی و آنزیم‌ه�
 - [Quan و Tian، Circular Polymerase Extension Cloning](https://doi.org/10.1371/journal.pone.0006441) برای تمایز امتداد هم‌پوشان با روش‌های دیگر.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای زمینهٔ مقایسهٔ اتصال مستقل از لیگاز.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای زمینهٔ مقایسهٔ اتصال مستقل از لیگاز.
-- [Usagi144، Circular Polymerase Extension Cloning](https://www.youtube.com/watch?v=VuZ4aXUINl4) برای نمایش مفهومی نقش امتداد در CPEC.
+- [Usagi144، Circular Polymerase Extension Cloning](https://www.youtube.com/watch?v=VuZ4aXUINl4) برای مشاهدهٔ انیمیشن مفهومی نقش امتداد در CPEC. پس از تماشا، کارت امتداد را در تمرین همین درس مشخص کنید.
 - [Takara Bio USA، Applications Using In-Fusion Cloning](https://www.youtube.com/watch?v=eBvZ7UlmyLU) برای قیاس یک سامانهٔ دیگرِ اتصال هم‌پوشان با LIC و SLIC.
 
 ## درس ۵٫۵ — USER cloning
@@ -162,8 +162,8 @@ USER (Uracil-Specific Excision Reagent) cloning از پرایمرهای دارا
 - [Nour-Eldin و همکاران، Advancing Uracil-Excision Based Cloning](https://doi.org/10.1093/nar/gkl635) برای منطق برش مبتنی بر اوراسیل.
 - [Geu-Flores و همکاران، USER Fusion](https://doi.org/10.1093/nar/gkm106) برای مرزهای چندقطعه‌ای در USER.
 - [NEB، USER Enzyme M5505](https://www.neb.com/products/m5505-user-enzyme) برای نمودار سازوکار و تمایز نقش گلیکوزیلاز و اندونوکلئاز.
-- [Labster، پیش‌نمایش شبیه‌سازی USER Cloning](https://www.youtube.com/watch?v=0Uyzje2EMtY) برای دیدن چارچوب تمرین مجازی.
-- [Base Excision Repair basic animation](https://www.youtube.com/watch?v=5xK1iMMgyEc) برای پیش‌نیاز مفهومی برداشت باز و تشکیل محل بدون باز در DNA.
+- [Labster، پیش‌نمایش شبیه‌سازی USER Cloning](https://www.youtube.com/watch?v=0Uyzje2EMtY) برای آشنایی با هدف و چارچوب تمرین مجازی؛ پیوند به پیش‌نمایش است.
+- [NEB، NEBuilder HiFi: The Next Generation of DNA Assembly](https://www.neb.com/en-gb/tools-and-resources/video-library/nebuilder-hifi-the-next-generation-of-dna-assembly) برای مقایسهٔ مفهومی USER با سایر روش‌های مونتاژ. در رونوشت همین صفحه عبارت `USER` را پیدا کنید و توضیح تعریف‌شدن مرز را بخوانید.
 
 ## درس ۵٫۶ — مرز با مونتاژ Type IIS
 
