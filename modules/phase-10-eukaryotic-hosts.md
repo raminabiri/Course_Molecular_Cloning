@@ -30,7 +30,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای انتخاب سامانه برای تولید پروتئین از ژن کلون‌شده.
 - [Wurm، Production of Recombinant Protein Therapeutics in Cultivated Mammalian Cells](https://doi.org/10.1038/nbt1026) برای مقایسهٔ انتخاب رده با کیفیت و کاربرد پروتئین.
 - [Advances in the Production of Human Therapeutic Proteins in Yeasts and Filamentous Fungi](https://doi.org/10.1038/nbt1028) برای فهم اثر پردازش پساترجمۀ مخمر بر محصول.
-- [Addgene، Getting Started with Tissue Culture](https://youtu.be/x7HVw1Va4qs) برای شناخت زمینهٔ کار با سلول و اهمیت وضعیت رده.
+- [Addgene، Getting Started with Tissue Culture](https://youtu.be/x7HVw1Va4qs) برای شناخت زمینهٔ کار با سلول و اهمیت وضعیت رده. از روی تمرین همین درس، ثبت وضعیت رده را از سنجش کیفیت محصول جدا کنید و مشخص کنید کدام داده انتخاب میزبان را توجیه می‌کند.
 - [Roger Tsien، Microscopy: Fluorescent Proteins، iBiology](https://www.youtube.com/watch?v=qK9aYnkIr3w) برای تفسیر سیگنال پروتئین گزارشگر در زمینهٔ سلولی.
 
 ## درس ۱۰٫۲ — مخمر: Saccharomyces و Pichia/Komagataella
@@ -85,8 +85,8 @@ Yeast Artificial Chromosome برای نگهداری قطعه‌های بزرگ �
 - [Fields و Song، A Novel Genetic System to Detect Protein–Protein Interactions](https://doi.org/10.1038/340245a0) برای مبنای گزارشگر دو‌هیبرید.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای مخمر، بیان و سنجهٔ هیبرید.
 - [Advances in the Production of Human Therapeutic Proteins in Yeasts and Filamentous Fungi](https://doi.org/10.1038/nbt1028) برای فهم اثر پردازش پساترجمۀ مخمر بر محصول.
-- [JoVE، Yeast Two-Hybrid Assay to Determine Protein Self-Association](https://www.jove.com/v/30519/yeast-two-hybrid-assay-to-determine-protein-self-association-yeast) برای تفسیر کنترل و سنجهٔ تعامل در مخمر.
-- [Yeast Two-Hybrid System Animation](https://www.youtube.com/watch?v=AcDcvDeT_Rg) برای دیدن ایدهٔ اتصال دامنه‌ها و فعال‌شدن گزارشگر.
+- [JoVE، Yeast Two-Hybrid Assay to Determine Protein Self-Association](https://www.jove.com/v/30519/yeast-two-hybrid-assay-to-determine-protein-self-association-yeast) برای تفسیر کنترل و سنجهٔ تعامل در مخمر. دسترسی مستقیم به پخش در بازبینی تأیید نشد. برای مطالعهٔ همان مورد از [صفحهٔ متنی JoVE](https://www.jove.com/t/30519/yeast-two-hybrid-assay-to-determine-protein-self-association-yeast) استفاده کنید.
+- [Yeast Two-Hybrid System Animation](https://www.youtube.com/watch?v=AcDcvDeT_Rg) برای دیدن ایدهٔ اتصال دامنه‌ها و فعال‌شدن گزارشگر. در مدل تصویری، فعال‌شدن گزارشگر را مشخص کنید و در پروندهٔ B همین درس توضیح دهید چرا سیگنال پروتئینِ تنها برای داوری دربارهٔ تعامل مهم است.
 
 ## درس ۱۰٫۳ — سلول حشره و سامانه Baculovirus
 
@@ -117,7 +117,7 @@ Yeast Artificial Chromosome برای نگهداری قطعه‌های بزرگ �
 - [Wurm، Production of Recombinant Protein Therapeutics in Cultivated Mammalian Cells](https://doi.org/10.1038/nbt1026) برای مقایسهٔ انتخاب رده با کیفیت و کاربرد پروتئین.
 - [Advances in the Production of Human Therapeutic Proteins in Yeasts and Filamentous Fungi](https://doi.org/10.1038/nbt1028) برای فهم اثر پردازش پساترجمۀ مخمر بر محصول.
 - [Roger Tsien، Microscopy: Fluorescent Proteins، iBiology](https://www.youtube.com/watch?v=qK9aYnkIr3w) برای تفسیر سیگنال پروتئین گزارشگر در زمینهٔ سلولی.
-- [NDSU Virtual Cell، Protein Modification (Golgi)](https://www.youtube.com/watch?v=u38LjCOvDZU) برای پیش‌نیاز مفهومی تغییرات پساترجمه‌ای در مقایسهٔ میزبان‌های یوکاریوتی.
+- [NDSU Virtual Cell، Protein Modification (Golgi)](https://www.youtube.com/watch?v=u38LjCOvDZU) برای پیش‌نیاز مفهومی تغییرات پساترجمه‌ای در مقایسهٔ میزبان‌های یوکاریوتی. پس از مشاهده، نقش پردازش پساترجمه‌ای را در مقایسهٔ میزبان‌ها توضیح دهید و بگویید چرا گزارش هویت حامل، شاهد اندازه‌گیری این ویژگی نیست.
 
 ## درس ۱۰٫۴ — سلول پستاندار
 
@@ -172,7 +172,7 @@ HEK293 برای کارهای گوناگون بیان/ترانسفکشن به‌�
 - [Wurm، Production of Recombinant Protein Therapeutics in Cultivated Mammalian Cells](https://doi.org/10.1038/nbt1026) برای مقایسهٔ انتخاب رده با کیفیت و کاربرد پروتئین.
 - [Chalfie و همکاران، Green Fluorescent Protein as a Marker for Gene Expression](https://doi.org/10.1126/science.8303295) برای پایهٔ تجربی تمایز حضور DNA و سیگنال بیان.
 - [Addgene، Getting Started with Tissue Culture](https://youtu.be/x7HVw1Va4qs) برای شناخت زمینهٔ کار با سلول و اهمیت وضعیت رده.
-- [Roger Tsien، Microscopy: Fluorescent Proteins، iBiology](https://www.youtube.com/watch?v=qK9aYnkIr3w) برای تفسیر سیگنال پروتئین گزارشگر در زمینهٔ سلولی.
+- [Roger Tsien، Microscopy: Fluorescent Proteins، iBiology](https://www.youtube.com/watch?v=qK9aYnkIr3w) برای تفسیر سیگنال پروتئین گزارشگر در زمینهٔ سلولی. در دادهٔ دو زمانهٔ همین درس، تفاوت ثبت حضور سیگنال و نتیجه‌گیری دربارهٔ پایداری یا ادغام را بنویسید.
 
 ## تمرین و پاسخ
 
