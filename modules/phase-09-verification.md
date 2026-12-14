@@ -43,7 +43,7 @@ PCR کلونی یا مقاومت آنتی‌بیوتیکی تنها بخشی ا�
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای کمی‌سازی و تفکیک شواهد.
 - [Sanger، Nicklen و Coulson، DNA Sequencing with Chain-Terminating Inhibitors](https://doi.org/10.1073/pnas.74.12.5463) برای زمینهٔ تأیید سازه از راه خوانش توالی.
 - [Gallagher و Desjardins، Quantitation of DNA and RNA](https://pubmed.ncbi.nlm.nih.gov/18428401/) برای تفکیک کمیت DNA از هویت توالی.
-- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای دیدن یک شاهد نقشه‌ای مستقل.
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای دیدن یک شاهد نقشه‌ای مستقل. از روی مثال ژل توضیح دهید چه شواهدی دربارهٔ اندازه دارید و برای تأیید هویت بازها چه شاهد جداگانه‌ای لازم است.
 - [Thermo Fisher، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای دیدن شاهد خوانش توالی و معنای فراخوان پایه.
 
 ## درس ۹٫۲ — توالی‌یابی سنگر
@@ -77,7 +77,7 @@ Sanger برای بررسی ناحیه‌های محدود و شناخته‌شد
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای اصول توالی‌یابی دایدئوکسی و تفسیر خوانش.
 - [Ewing و همکاران، Phred I: Accuracy Assessment](https://doi.org/10.1101/gr.8.3.175) برای تفاوت فراخوان پایه و ارزیابی صحت خوانش.
 - [Thermo Fisher Scientific، How to Perform Sanger Sequencing](https://www.youtube.com/watch?v=ksMuuz6qNtI) برای فهم ارتباط مراحل توالی‌یابی با منشأ دادهٔ خوانش.
-- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای نمونهٔ تصویری بازبینی و تفسیر داده؛ مسیر اجرایی کارگاه بر UGENE است.
+- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای نمونهٔ تصویری بازبینی و تفسیر داده؛ مسیر اجرایی کارگاه بر UGENE است. پس از مشاهده، فایل ABIF کارگاه را در ابزار آفلاین باز کنید و فراخوان نامطمئن را از اختلاف روشن جدا ثبت کنید.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۰](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای سازوکار و تفسیر توالی‌یابی.
 
 ## درس ۹٫۳ — توالی‌یابی کل پلاسمید
@@ -117,7 +117,7 @@ Whole-plasmid sequencing می‌تواند ناحیه‌هایی را پیدا �
 - [Ewing و همکاران، Phred I: Accuracy Assessment](https://doi.org/10.1101/gr.8.3.175) برای تفاوت فراخوان پایه و ارزیابی صحت خوانش.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۰](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای پوشش خوانش و محدودیت ادعا.
 - [Sanger، Nicklen و Coulson، DNA Sequencing with Chain-Terminating Inhibitors](https://doi.org/10.1073/pnas.74.12.5463) برای مقایسهٔ روش مرجع و دامنهٔ خوانش.
-- [Thermo Fisher Scientific، How to Perform Sanger Sequencing](https://www.youtube.com/watch?v=ksMuuz6qNtI) برای پیوند مرحلهٔ توالی‌یابی با منشأ دادهٔ خوانش.
+- [Addgene و Plasmidsaurus، How Well Do You Actually Know Your Plasmid?](https://www.youtube.com/watch?v=Vv_yu_Z4mSI) برای زمینهٔ توالی‌یابی خوانش‌بلند کل پلاسمید. پس از مشاهده توضیح دهید چرا در تمرین این درس، بازه‌های دارای پوشش معتبر باید جداگانه گزارش شوند.
 - [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی.
 
 ## درس ۹٫۴ — جهت و یکپارچگی درج
@@ -148,7 +148,7 @@ Whole-plasmid sequencing می‌تواند ناحیه‌هایی را پیدا �
 - [Ewing و همکاران، Phred I: Accuracy Assessment](https://doi.org/10.1101/gr.8.3.175) برای تفاوت فراخوان پایه و ارزیابی صحت خوانش.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۰](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای بازبینی جهت و پوشش.
 - [Thermo Fisher Scientific، How to Perform Sanger Sequencing](https://www.youtube.com/watch?v=ksMuuz6qNtI) برای پیوند مرحلهٔ توالی‌یابی با منشأ دادهٔ خوانش.
-- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی.
+- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی. در پاسخ تمرینِ دو نامزد، شواهد جهت را جدا از شواهد تغییر داخل درج بنویسید.
 
 ## درس ۹٫۵ — اعتبارسنجی بیان و عملکرد
 
@@ -188,7 +188,7 @@ Whole-plasmid sequencing می‌تواند ناحیه‌هایی را پیدا �
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۱](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای گزارشگر و تحلیل کارکرد.
 - [Rosano و Ceccarelli، Recombinant Protein Expression in Escherichia coli](https://doi.org/10.3389/fmicb.2014.00172) برای شناسایی محدودیت‌های بیان و محلول‌پذیری.
 - [Roger Tsien، Microscopy: Fluorescent Proteins، iBiology](https://www.youtube.com/watch?v=qK9aYnkIr3w) برای اثر تاخوردگی و ویژگی پروتئین بر سیگنال.
-- [Nico Stuurman، Introduction to Fluorescence Microscopy، iBiology](https://www.youtube.com/watch?v=AhzhOzgYoqw) برای تفکیک زمینهٔ تصویربرداری از سیگنال گزارشگر.
+- [Nico Stuurman، Introduction to Fluorescence Microscopy، iBiology](https://www.youtube.com/watch?v=AhzhOzgYoqw) برای تفکیک زمینهٔ تصویربرداری از سیگنال گزارشگر. در دادهٔ مثال درس، زمینه، سیگنال گزارشگر و شاهد مستقل کارکرد را جدا مشخص کنید.
 
 ## درس ۹٫۶ — Off-target در ویرایش ژنوم
 
@@ -214,7 +214,7 @@ Off-target به تغییر یا اثر خارج از هدف طراحی‌شده 
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۰](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای محدودهٔ پوشش داده و محدودیت خوانش.
 - [Hsu و همکاران، DNA Targeting Specificity of RNA-Guided Cas9 Nucleases](https://doi.org/10.1038/nbt.2647) برای خواندن شواهد تشخیص رخدادهای خارج از هدف.
 - [Pattanayak و همکاران، High-Throughput Profiling of Off-Target DNA Cleavage](https://doi.org/10.1038/nbt.2673) برای مقایسهٔ پیش‌بینی با شاهد سنجش.
-- [FDA، Safety Assessment of Genome Editing in Gene Therapy](https://www.youtube.com/watch?v=T4wLbpisyUA) برای درک محدودهٔ شواهد ایمنی و محدودیت فراخوان.
+- [FDA، Safety Assessment of Genome Editing in Gene Therapy](https://www.youtube.com/watch?v=T4wLbpisyUA) برای درک محدودهٔ شواهد ایمنی و محدودیت فراخوان. وبینار به زمینهٔ درمان ژنی می‌پردازد. برای تمرین مفهومی همین درس، محدودهٔ سنجیده‌شده، کیفیت داده و جایگاه‌های سنجیده‌نشده را جدا گزارش کنید.
 - [Harrison Ngue، But What Is CRISPR-Cas9?](https://www.youtube.com/watch?v=ANehpGhbuF4) برای نمایش مفهومی تاریخچهٔ ZFN، TALEN و Cas9.
 
 ## تمرین و پاسخ
