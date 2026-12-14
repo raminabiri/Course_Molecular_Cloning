@@ -34,7 +34,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۵](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تمایز ورود DNA از غربالگری.
 - [Hanahan، Studies on Transformation of Escherichia coli with Plasmids](https://pubmed.ncbi.nlm.nih.gov/6345791/) برای تمایز دادهٔ ورود DNA و هویت سازه.
 - [Dower، Miller و Ragsdale، High Efficiency Transformation of E. coli by High Voltage Electroporation](https://doi.org/10.1093/nar/16.13.6127) برای مقایسهٔ مفهومی راه‌های ورود DNA.
-- [NEB، The Mechanism of Transformation with Competent Cells](https://www.neb.com/en-us/tools-and-resources/video-library/the-mechanism-of-transformation-with-competent-cells?autoplay=1) برای نمایش مفهومی ورود DNA.
+- [NEB، The Mechanism of Transformation with Competent Cells](https://www.neb.com/en-us/tools-and-resources/video-library/the-mechanism-of-transformation-with-competent-cells) برای نمایش مفهومی ورود DNA. از توضیح سازوکار، نوع شاهدی را مشخص کنید که به نفع ورود DNA آزاد است. آن را با شاهد وابستگی به تماس در تمرین همین درس مقایسه کنید.
 - [Addgene، Bacterial Transformations](https://www.youtube.com/watch?v=1PqWnu2uBrY) برای تشخیص جایگاه تبدیل و کنترل‌ها در زنجیرهٔ کلونینگ.
 
 ## درس ۷٫۲ — انتخاب میزبان
@@ -77,8 +77,8 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۵](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای نقش میزبان در بازیابی سازه.
 - [Hanahan، Studies on Transformation of Escherichia coli with Plasmids](https://pubmed.ncbi.nlm.nih.gov/6345791/) برای تمایز دادهٔ ورود DNA و هویت سازه.
 - [Dower، Miller و Ragsdale، High Efficiency Transformation of E. coli by High Voltage Electroporation](https://doi.org/10.1093/nar/16.13.6127) برای مقایسهٔ مفهومی راه‌های ورود DNA.
-- [NEB، The Mechanism of Transformation with Competent Cells](https://www.neb.com/en-us/tools-and-resources/video-library/the-mechanism-of-transformation-with-competent-cells?autoplay=1) برای نمایش مفهومی ورود DNA.
-- [Addgene، Bacterial Transformations](https://www.youtube.com/watch?v=1PqWnu2uBrY) برای تشخیص جایگاه تبدیل و کنترل‌ها در زنجیرهٔ کلونینگ.
+- [NEB، The Mechanism of Transformation with Competent Cells](https://www.neb.com/en-us/tools-and-resources/video-library/the-mechanism-of-transformation-with-competent-cells) برای نمایش مفهومی ورود DNA.
+- [Addgene، Origin of Replication](https://www.youtube.com/watch?v=pN4Hx11QVS4) برای تفسیر نقش مبدأ در نگهداری پلاسمید. پس از تماشا، توضیح دهید چرا سازگاری مبدأ با میزبان دربارهٔ نگهداری اطلاعات می‌دهد و برای ادعای بیان باید سنجه‌ای مستقل داشت.
 
 ## درس ۷٫۳ — شیمیایی یا الکتروپوریشن؟
 
@@ -115,7 +115,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۵](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای مقایسهٔ مفهومی راه‌های ورود DNA.
 - [Hanahan، Studies on Transformation of Escherichia coli with Plasmids](https://pubmed.ncbi.nlm.nih.gov/6345791/) برای تمایز دادهٔ ورود DNA و هویت سازه.
 - [Dower، Miller و Ragsdale، High Efficiency Transformation of E. coli by High Voltage Electroporation](https://doi.org/10.1093/nar/16.13.6127) برای مقایسهٔ مفهومی راه‌های ورود DNA.
-- [NEB، The Mechanism of Transformation with Competent Cells](https://www.neb.com/en-us/tools-and-resources/video-library/the-mechanism-of-transformation-with-competent-cells?autoplay=1) برای نمایش مفهومی ورود DNA.
+- [NEB، The Mechanism of Transformation with Competent Cells](https://www.neb.com/en-us/tools-and-resources/video-library/the-mechanism-of-transformation-with-competent-cells) برای نمایش مفهومی ورود DNA. فیلم دو سازوکار ورود را مقایسه می‌کند. در تمرین همین درس، توضیح دهید چرا شکست کنترل مثبت مانع نسبت‌دادن نتیجهٔ صفر به خود نمونه است.
 - [Addgene، Bacterial Transformations](https://www.youtube.com/watch?v=1PqWnu2uBrY) برای تشخیص جایگاه تبدیل و کنترل‌ها در زنجیرهٔ کلونینگ.
 
 ## درس ۷٫۴ — انتقال میان گونه‌ها و وکتورهای چندمیزبانه
@@ -147,7 +147,7 @@ Conjugation و transduction می‌توانند انتقال میان میزبا
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۲](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای دامنهٔ میزبانی و نگهداری پلاسمید.
 - [Sikorski و Hieter، A system of shuttle vectors and yeast host strains](https://pubmed.ncbi.nlm.nih.gov/2659436/) برای نمونهٔ وکتور شاتل مخمر نانوایی.
 - [Lloyd و Thomas، The logic of bacterial plasmids](https://pubmed.ncbi.nlm.nih.gov/37395112/) برای تفکیک همانندسازی و قابلیت انتقال در سطح مفهومی.
-- [Yeast cloning vectors](https://www.youtube.com/watch?v=F65FmnGtBZo) برای مقایسهٔ وکتورهای مخمر و شناخت وکتور شاتل.
+- [Yeast cloning vectors](https://www.youtube.com/watch?v=F65FmnGtBZo) برای مقایسهٔ وکتورهای مخمر و شناخت وکتور شاتل. در مثال شاتل مخمر، ادعای نگهداری در میزبان‌های مشخص را از ادعای دامنهٔ عمومی میزبان جدا بنویسید.
 - [Addgene، Origin of Replication](https://www.youtube.com/watch?v=pN4Hx11QVS4) برای نقش سازگاری مبدأ با میزبان.
 
 ## درس ۷٫۵ — سازگاری و پایداری پلاسمید
@@ -179,7 +179,7 @@ Conjugation و transduction می‌توانند انتقال میان میزبا
 - [Novick، Plasmid Incompatibility](https://doi.org/10.1128/mr.51.4.381-395.1987) برای تمایز تعداد نسخه، کنترل همانندسازی و سازگاری.
 - [Novick، On Plasmid Incompatibility](https://doi.org/10.1016/0147-619x(78)90001-x) برای رابطهٔ توزیع تعداد نسخه و پایداری دو پلاسمید.
 - [Addgene، Origin of Replication](https://www.youtube.com/watch?v=pN4Hx11QVS4) برای ارتباط مبدأ همانندسازی با تعداد نسخه.
-- [Copy number control in plasmids](https://www.youtube.com/watch?v=C8Z9L6h_U2E) برای زمینهٔ مفهومی تنظیم تعداد نسخه.
+- [Copy number control in plasmids](https://www.youtube.com/watch?v=C8Z9L6h_U2E) برای زمینهٔ مفهومی تنظیم تعداد نسخه. پس از تماشا، تفاوت تعداد نسخه در یک مشاهده و حفظ پلاسمید در چند مشاهدهٔ متوالی را با مثال درس توضیح دهید.
 
 ## تمرین و پاسخ
 
