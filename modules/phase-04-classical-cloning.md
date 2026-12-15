@@ -34,7 +34,7 @@
 **منابع همین درس**
 
 - [Addgene، Diagnostic Restriction Digest](https://www.addgene.org/protocols/diagnostic-digest/) برای پیش‌بینی و تفسیر الگوی هضم.
-- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری. کدام اندازه از نقشه پیش‌بینی می‌شود و کدام را از روی تصویر ژل تخمین می‌زنید؟
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری. کدام اندازه از نقشه پیش‌بینی می‌شود و کدام را از روی تصویر ژل تخمین می‌زنید؟
 - [Kathleen Bower-Phipps، Reading Plasmid Maps](https://www.youtube.com/watch?v=6PUpQolbB74) برای خواندن جایگاه و پیش‌بینی اندازهٔ باند.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای پیش‌بینی برش و اندازهٔ قطعه از نقشه.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای برش و نقشهٔ محدودکننده.
@@ -67,7 +67,7 @@
 - [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای ارتباط تکثیر، کلونینگ و تأیید توالی.
 - [Engler و همکاران، A One Pot, One Step, Precision Cloning Method](https://doi.org/10.1371/journal.pone.0003647) برای نقش انتخاب مرز در مونتاژ Type IIS.
 - [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی. آیا از روی اندازهٔ باند می‌توان شکل انتهای قطعه را تعیین کرد؟ دلیل خود را بنویسید.
-- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
 
 ## درس ۴٫۳ — طراحی برش-لیگیشن
 
@@ -106,7 +106,7 @@
 - [NEB، Traditional Cloning Quick Guide](https://www.neb.com/tools-and-resources/usage-guidelines/cloning-guide) برای خواندن منطق تعیین جهت با دو انتهای متفاوت.
 - [Engler و همکاران، A One Pot, One Step, Precision Cloning Method](https://doi.org/10.1371/journal.pone.0003647) برای نقش انتخاب مرز در مونتاژ Type IIS.
 - [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی. یک نتیجه را که با الگوی باندها سازگار است و یک ادعا را که به شواهد بیشتری نیاز دارد، بیان کنید.
-- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
 
 ## درس ۴٫۴ — لیگیشن و محاسبه درج/وکتور
 
@@ -140,7 +140,7 @@
 - [Gibson و همکاران، Enzymatic Assembly of DNA Molecules](https://doi.org/10.1038/nmeth.1318) برای مقایسهٔ سازوکار مونتاژ هم‌پوشان با انتخاب مبتنی بر جایگاه.
 - [Engler و همکاران، A One Pot, One Step, Precision Cloning Method](https://doi.org/10.1371/journal.pone.0003647) برای نقش انتخاب مرز در مونتاژ Type IIS.
 - [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی. چرا نسبت مولی محاسبه‌شده در تمرین را نمی‌توان معادل درصد موفقیت اتصال دانست؟
-- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
 
 ## درس ۴٫۵ — TA cloning و blunt-end
 
@@ -333,6 +333,6 @@ LR:  کلون ورودی + مقصد دارای attR1/attR2
 - [Addgene Gibson and cloning protocols](https://www.addgene.org/protocols/)
 - [NEB Restriction Enzyme Resources](https://www.neb.com/en-us/tools-and-resources/feature-articles/restriction-enzyme-cloning)
 - Sambrook & Russell, *Molecular Cloning: A Laboratory Manual*, Cold Spring Harbor Laboratory Press.
-- [فیلم هضم تشخیصی پلاسمید](https://youtu.be/3esTzddSgX8)
-- [فیلم ژل آگارز](https://youtu.be/TIZRGt3YAug)
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8)
+- [Addgene، Agarose Gel Electrophoresis](https://www.youtube.com/watch?v=TIZRGt3YAug)
 
