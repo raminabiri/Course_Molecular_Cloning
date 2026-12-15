@@ -50,7 +50,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تعریف رکورد و قالب مرجع.
 - [Okonechnikov و همکاران، Unipro UGENE: A Unified Bioinformatics Toolkit](https://pubmed.ncbi.nlm.nih.gov/22368248/) برای پردازش و بازبینی رکورد حاشیه‌نویسی‌شده.
 - [Koressaar و Remm، Enhancements and Modifications of Primer3](https://doi.org/10.1093/bioinformatics/btm091) برای تفکیک دمای ذوب از انتخاب حدود طول محصول.
-- [SnapGene، How to Create, Open, and Import DNA Files](https://www.youtube.com/watch?v=4JebBqHdYno) برای بازکردن رکورد توالی و مدیریت فایل.
+- [SnapGene، How to Create, Open, and Import DNA Files](https://www.youtube.com/watch?v=4JebBqHdYno) برای بازکردن رکورد توالی و مدیریت فایل. هنگام باز کردن فایل، کدام اطلاعات به شما کمک می‌کند دو نسخهٔ هم‌نام از یک توالی را از هم تشخیص دهید؟
 - [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای تطبیق مختصات و حاشیه‌نویسی ویژگی با نقشه.
 
 ## درس ۳٫۲ — ساختار پرایمر
@@ -81,7 +81,7 @@
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۷](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای مبانی PCR و نقش پرایمر.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای ساختار پرایمر و PCR.
 - [Koressaar و Remm، Enhancements and Modifications of Primer3](https://doi.org/10.1093/bioinformatics/btm091) برای نقش پارامترهای محاسبهٔ دمای ذوب.
-- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای مقایسهٔ طرح مرز در مونتاژ هم‌پوشان.
+- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای مقایسهٔ طرح مرز در مونتاژ هم‌پوشان. در نمایش پرایمر، کدام بخش از روی توالی مرجع خوانده می‌شود و کدام بخش را نرم‌افزار به‌عنوان پیشنهاد نشان می‌دهد؟
 - [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی مرزها و جایگاه‌های داخلی در طراحی مدل.
 
 ## درس ۳٫۳ — سنجش ویژگی پرایمر
@@ -119,7 +119,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تفسیر ویژگی پرایمر و محصول.
 - [Koressaar و Remm، Enhancements and Modifications of Primer3](https://doi.org/10.1093/bioinformatics/btm091) برای برآورد Tm.
 - [Ye و همکاران، Primer-BLAST](https://doi.org/10.1186/1471-2105-13-134) برای تمایز انتخاب زوج پرایمر و جست‌وجوی محصولات ناخواسته.
-- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای مقایسهٔ طرح مرز در مونتاژ هم‌پوشان.
+- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای مقایسهٔ طرح مرز در مونتاژ هم‌پوشان. یک مقدار پیش‌بینی‌شده را یادداشت کنید. چرا این عدد به‌تنهایی شاهد اختصاصیت تجربی نیست؟
 - [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی مرزها و جایگاه‌های داخلی در طراحی مدل.
 
 ## درس ۳٫۴ — دنباله بر پایه روش کلونینگ
@@ -156,7 +156,7 @@
 
 - [Gibson و همکاران، Enzymatic assembly of DNA molecules](https://doi.org/10.1038/nmeth.1318) برای سازوکار هم‌پوشانی.
 - [Engler و همکاران، A one pot, one step, precision cloning method](https://doi.org/10.1371/journal.pone.0003647) برای مبنای Golden Gate.
-- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای طراحی مرز هم‌پوشان.
+- [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای طراحی مرز هم‌پوشان. نمایش دو ابزار این درس را مقایسه کنید. کدام تفاوت به شیوهٔ نمایش مربوط است و کدام به روش کلونینگ؟
 - [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی نقشه و جایگاه داخلی.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای تفکیک دنباله بر پایهٔ راهبرد اتصال.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تفکیک دنباله بر پایهٔ راهبرد اتصال.
@@ -191,7 +191,7 @@ PCR کلونی با پرایمرهای درون درج شاید کلونی دا�
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۱۱](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای پوشش خوانش برای تأیید مرز.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱۰](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای پوشش خوانش برای تأیید مرز.
 - [Ye و همکاران، Primer-BLAST](https://doi.org/10.1186/1471-2105-13-134) برای ارزیابی زوج پرایمر و هدف‌های جانبی.
-- [Thermo Fisher Scientific، How to Perform Sanger Sequencing](https://www.youtube.com/watch?v=ksMuuz6qNtI) برای پیوند مرحلهٔ توالی‌یابی با منشأ دادهٔ خوانش.
+- [Thermo Fisher Scientific، How to Perform Sanger Sequencing](https://www.youtube.com/watch?v=ksMuuz6qNtI) برای پیوند مرحلهٔ توالی‌یابی با منشأ دادهٔ خوانش. بین سیگنال ثبت‌شده و حرفی که نرم‌افزار برای یک باز گزارش می‌کند چه تفاوتی وجود دارد؟
 - [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی.
 
 ## درس ۳٫۶ — بازبینی in silico
@@ -224,7 +224,7 @@ PCR کلونی با پرایمرهای درون درج شاید کلونی دا�
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای ثبت داده و بازبینی محصول.
 - [Untergasser و همکاران، Primer3—new capabilities and interfaces](https://doi.org/10.1093/nar/gks596) برای بازتولید تنظیم‌ها و قرارداد خروجی.
 - [Ye و همکاران، Primer-BLAST](https://doi.org/10.1186/1471-2105-13-134) برای بازبینی مستقل اختصاصیت.
-- [SnapGene، How to Create, Open, and Import DNA Files](https://www.youtube.com/watch?v=4JebBqHdYno) برای بازکردن رکورد توالی و مدیریت فایل.
+- [SnapGene، How to Create, Open, and Import DNA Files](https://www.youtube.com/watch?v=4JebBqHdYno) برای بازکردن رکورد توالی و مدیریت فایل. برای یک تصویر از نقشه چه توضیحی می‌نویسید تا خواننده آن را با نتیجهٔ توالی‌یابی اشتباه نگیرد؟
 - [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای تطبیق مختصات و حاشیه‌نویسی ویژگی با نقشه.
 
 ## تمرین و پاسخ
