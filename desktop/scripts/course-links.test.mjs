@@ -1,3 +1,9 @@
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import Markdown from 'react-markdown';
+import rehypeSlug from 'rehype-slug';
+import remarkGfm from 'remark-gfm';
+import remarkMath from 'remark-math';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { expect, it } from 'vitest';
@@ -31,4 +37,34 @@ it('uses a consistent title for each YouTube video across phases', () => {
     titles.set(id, title);
   }
   expect(titles.size).toBeGreaterThan(0);
+});
+
+it('links all 168 outline rows to the numbered lesson in the rendered module', async () => {
+  const outline = await readFile(new URL('../OUTLINE_CROSSWALK.md', modules), 'utf8');
+  const rows = outline.split(/\r?\n/).filter(line => /^\|\s*\d+\s*\|/.test(line));
+  expect(rows).toHaveLength(168);
+  const headings = new Map();
+  for (const row of rows) {
+    const link = row.match(/\[([\d.]+)\]\(modules\/([^#)]+)#([^)]+)\)/);
+    expect(link, row).toBeTruthy();
+    const [, number, file, fragment] = link;
+    if (!headings.has(file)) {
+      const markdown = await readFile(new URL(file, modules), 'utf8');
+      const lessons = new Map();
+      renderToStaticMarkup(createElement(Markdown, {
+        remarkPlugins: [remarkGfm, remarkMath],
+        rehypePlugins: [rehypeSlug],
+        components: {
+          h2({ id, children }) {
+            const label = String(children).replace(/[۰-۹]/g, d => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
+            const lesson = label.match(/^درس (\d+)٫(\d+)/);
+            if (lesson) lessons.set(id, lesson[1] + '.' + lesson[2]);
+            return null;
+          },
+        },
+      }, markdown));
+      headings.set(file, lessons);
+    }
+    expect(headings.get(file).get(decodeURIComponent(fragment)), row).toBe(number);
+  }
 });
