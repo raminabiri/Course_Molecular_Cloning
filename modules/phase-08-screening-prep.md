@@ -66,7 +66,7 @@
 **منابع همین درس**
 
 - [Untergasser و همکاران، Primer3—new capabilities and interfaces](https://doi.org/10.1093/nar/gks596) برای Tm، دایمر و قراردادهای خروجی.
-- [Addgene، Agarose Gel Electrophoresis](https://youtu.be/TIZRGt3YAug) برای مشاهده و تفسیر جداسازی باندها. در نمای ژل، نقش نردبان را توضیح دهید. سپس روی دادهٔ فرضی همین درس مشخص کنید چرا اندازهٔ باند جهت را تعیین نمی‌کند.
+- [Addgene، Agarose Gel Electrophoresis](https://www.youtube.com/watch?v=TIZRGt3YAug) برای مشاهده و تفسیر جداسازی باندها. در نمای ژل، نقش نردبان را توضیح دهید. سپس روی دادهٔ فرضی همین درس مشخص کنید چرا اندازهٔ باند جهت را تعیین نمی‌کند.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۷](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای اصول غربالگری PCR.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای اصول غربالگری PCR.
 - [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای ارتباط تکثیر، کلونینگ و تأیید توالی.
@@ -125,7 +125,7 @@
 
 - [Addgene، Diagnostic Restriction Digest](https://www.addgene.org/protocols/diagnostic-digest/) برای پیش‌بینی و تفسیر الگوی هضم.
 - [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری. از بخش پیش‌بینی الگو در ۳:۲۱، یک نمونه برای ثبت باندهای مورد انتظار پیدا کنید. همان شیوهٔ ثبت را روی نقشهٔ حلقویِ تمرین اجرا کنید.
-- [Addgene، Agarose Gel Electrophoresis](https://youtu.be/TIZRGt3YAug) برای مشاهده و تفسیر جداسازی باندها.
+- [Addgene، Agarose Gel Electrophoresis](https://www.youtube.com/watch?v=TIZRGt3YAug) برای مشاهده و تفسیر جداسازی باندها.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۲](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای اندازه‌خوانی باند و نقشهٔ هضم.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای اندازه‌خوانی باند و نقشهٔ هضم.
 - [Engler و همکاران، A One Pot, One Step, Precision Cloning Method](https://doi.org/10.1371/journal.pone.0003647) برای نقش انتخاب مرز در مونتاژ Type IIS.
@@ -236,6 +236,6 @@ PCR کلونی با پرایمرهای دو سوی درج باندی هم‌ان
 
 - [Addgene protocols](https://www.addgene.org/protocols/)
 - [Addgene diagnostic restriction digest](https://www.addgene.org/protocols/diagnostic-digest/)
-- [فیلم غربالگری با هضم تشخیصی](https://youtu.be/3esTzddSgX8)
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8)
 - [فهرست فیلم‌های پروتکل Addgene](https://www.addgene.org/protocols/videos/)
 - Green MR, Sambrook J. *Molecular Cloning: A Laboratory Manual*, 4th ed.
