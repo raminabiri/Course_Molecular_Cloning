@@ -209,7 +209,7 @@ Conjugation و transduction می‌توانند انتقال میان میزبا
 ## منابع
 
 - [Addgene Bacterial Transformation Protocol](https://www.addgene.org/protocols/bacterial-transformation/)
-- [فیلم تبدیل باکتریایی Addgene](https://youtu.be/1PqWnu2uBrY)
+- [Addgene، Bacterial Transformations](https://www.youtube.com/watch?v=1PqWnu2uBrY)
 - [فیلم کشت مایع باکتریایی Addgene](https://youtu.be/5XbLrXtWNOk)
 - [WHO Laboratory Biosafety Manual](https://www.who.int/publications/i/item/9789240011311)
 - Green MR, Sambrook J. *Molecular Cloning: A Laboratory Manual*, 4th ed.
