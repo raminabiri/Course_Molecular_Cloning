@@ -44,7 +44,7 @@ PCR کلونی یا مقاومت آنتی‌بیوتیکی تنها بخشی ا�
 - [Sanger، Nicklen و Coulson، DNA Sequencing with Chain-Terminating Inhibitors](https://doi.org/10.1073/pnas.74.12.5463) برای زمینهٔ تأیید سازه از راه خوانش توالی.
 - [Gallagher و Desjardins، Quantitation of DNA and RNA](https://pubmed.ncbi.nlm.nih.gov/18428401/) برای تفکیک کمیت DNA از هویت توالی.
 - [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای دیدن یک شاهد نقشه‌ای مستقل. از روی مثال ژل توضیح دهید چه شواهدی دربارهٔ اندازه دارید و برای تأیید هویت بازها چه شاهد جداگانه‌ای لازم است.
-- [Thermo Fisher، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای دیدن شاهد خوانش توالی و معنای فراخوان پایه.
+- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای دیدن شاهد خوانش توالی و معنای فراخوان پایه.
 
 ## درس ۹٫۲ — توالی‌یابی سنگر
 
