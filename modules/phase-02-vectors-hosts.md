@@ -43,7 +43,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱](https://catalogimages.wiley.com/images/db/pdf/9781119640783.excerpt.pdf#page=1) برای اصول و هدف کلونینگ.
 - [Yanisch-Perron، Vieira و Messing، توالی وکتور pUC19 و سامانهٔ M13mp18](https://pubmed.ncbi.nlm.nih.gov/2985470/) برای تطبیق رکورد یک وکتور آموزشی با مقالهٔ مرجع.
 - [Novick، Plasmid Incompatibility](https://doi.org/10.1128/mr.51.4.381-395.1987) برای تمایز تعداد نسخه، کنترل همانندسازی و سازگاری.
-- [Kathleen Bower-Phipps، Reading Plasmid Maps](https://www.youtube.com/watch?v=6PUpQolbB74) برای خواندن جایگاه‌ها و پیش‌بینی اندازه‌ها.
+- [Kathleen Bower-Phipps، Reading Plasmid Maps](https://www.youtube.com/watch?v=6PUpQolbB74) برای خواندن جایگاه‌ها و پیش‌بینی اندازه‌ها. کدام بخش نقشه نقش حامل را نشان می‌دهد و چه اطلاعاتی دربارهٔ کاربرد آن از نقشه به‌تنهایی به دست نمی‌آید؟
 - [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای بازبینی مختصات و جهت اجزای نقشه.
 
 ## درس ۲٫۲ — اجزای اصلی نقشه پلاسمید
@@ -91,7 +91,7 @@
 
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای وکتور پلاسمیدی و کلونینگ.
 - [Addgene Help Center، How does Addgene create plasmid maps?](https://help.addgene.org/hc/en-us/articles/115005662726-How-does-Addgene-create-plasmid-maps) برای تفسیر نقشه و قالب توالی.
-- [Kathleen Bower-Phipps، Reading Plasmid Maps](https://www.youtube.com/watch?v=6PUpQolbB74) برای خواندن جایگاه و پیش‌بینی اندازهٔ باند.
+- [Kathleen Bower-Phipps، Reading Plasmid Maps](https://www.youtube.com/watch?v=6PUpQolbB74) برای خواندن جایگاه و پیش‌بینی اندازهٔ باند. یک پیکان را انتخاب کنید. از روی شکل آن چه می‌فهمید و برای دانستن نام ویژگی به کدام برچسب نیاز دارید؟
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای اجزای وکتورهای پلاسمیدی و تفسیر نقشه.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۲](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای اجزای نقشه و سازگاری.
 - [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای تطبیق مختصات و حاشیه‌نویسی ویژگی با نقشه.
@@ -156,7 +156,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۲](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای طبقه‌بندی بر اساس ویژگی‌های مستقل.
 - [Yanisch-Perron، Vieira و Messing، توالی وکتور pUC19 و سامانهٔ M13mp18](https://pubmed.ncbi.nlm.nih.gov/2985470/) برای تطبیق رکورد یک وکتور آموزشی با مقالهٔ مرجع.
 - [Shizuya و همکاران، Cloning and Stable Maintenance of Large DNA Fragments](https://pubmed.ncbi.nlm.nih.gov/1528894/) برای نمونهٔ یک خانوادهٔ وکتور با ظرفیت درج متفاوت.
-- [Kathleen Bower-Phipps، Reading Plasmid Maps](https://www.youtube.com/watch?v=6PUpQolbB74) برای خواندن جایگاه‌ها و پیش‌بینی اندازه‌ها.
+- [Kathleen Bower-Phipps، Reading Plasmid Maps](https://www.youtube.com/watch?v=6PUpQolbB74) برای خواندن جایگاه‌ها و پیش‌بینی اندازه‌ها. یک ویژگی ساختاری و یک کاربرد را نام ببرید. کدام‌یک مستقیماً روی نقشه دیده می‌شود؟
 - [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای بازبینی مختصات و جهت اجزای نقشه.
 
 ## درس ۲٫۴ — طراحی پلاسمید و برگزیدن وکتور
@@ -195,7 +195,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای تناسب وکتور با هدف و میزبان.
 - [Yanisch-Perron، Vieira و Messing، توالی وکتور pUC19 و سامانهٔ M13mp18](https://pubmed.ncbi.nlm.nih.gov/2985470/) برای تطبیق رکورد یک وکتور آموزشی با مقالهٔ مرجع.
 - [Novick، Plasmid Incompatibility](https://doi.org/10.1128/mr.51.4.381-395.1987) برای تمایز تعداد نسخه، کنترل همانندسازی و سازگاری.
-- [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای بازبینی مختصات و جهت اجزای نقشه.
+- [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای بازبینی مختصات و جهت اجزای نقشه. اگر نام یک ویژگی را در نرم‌افزار عوض کنید، چه چیزی در نقشه تغییر می‌کند و چه چیزی در توالی ثابت می‌ماند؟
 - [Addgene، Plasmid Modification by Annealed Oligo Cloning](https://www.youtube.com/watch?v=z6MB_IHTGoE) برای خواندن نقشهٔ backbone و تفسیر مرز تحت تغییر.
 
 ## درس ۲٫۵ — خواندن و ثبت رکورد دیتابیس
@@ -223,7 +223,7 @@
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۸](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای قالب فایل و رکورد وکتور.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۶](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای قالب فایل و رکورد وکتور.
 - [Okonechnikov و همکاران، Unipro UGENE: A Unified Bioinformatics Toolkit](https://pubmed.ncbi.nlm.nih.gov/22368248/) برای پردازش و بازبینی رکورد حاشیه‌نویسی‌شده.
-- [SnapGene، How to Create, Open, and Import DNA Files](https://www.youtube.com/watch?v=4JebBqHdYno) برای بازکردن رکورد توالی و مدیریت فایل.
+- [SnapGene، How to Create, Open, and Import DNA Files](https://www.youtube.com/watch?v=4JebBqHdYno) برای بازکردن رکورد توالی و مدیریت فایل. نام فایل و شناسهٔ رکورد را کنار هم بنویسید. کدام‌یک پس از تغییر نام فایل همچنان قابل استناد است؟
 - [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای تطبیق مختصات و حاشیه‌نویسی ویژگی با نقشه.
 - [Yanisch-Perron، Vieira و Messing، توالی وکتور pUC19 و سامانهٔ M13mp18](https://pubmed.ncbi.nlm.nih.gov/2985470/) برای تطبیق رکورد یک وکتور آموزشی با مقالهٔ مرجع.
 
