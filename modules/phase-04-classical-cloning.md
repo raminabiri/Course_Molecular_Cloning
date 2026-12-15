@@ -34,7 +34,7 @@
 **منابع همین درس**
 
 - [Addgene، Diagnostic Restriction Digest](https://www.addgene.org/protocols/diagnostic-digest/) برای پیش‌بینی و تفسیر الگوی هضم.
-- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری.
+- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری. کدام اندازه از نقشه پیش‌بینی می‌شود و کدام را از روی تصویر ژل تخمین می‌زنید؟
 - [Kathleen Bower-Phipps، Reading Plasmid Maps](https://www.youtube.com/watch?v=6PUpQolbB74) برای خواندن جایگاه و پیش‌بینی اندازهٔ باند.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای پیش‌بینی برش و اندازهٔ قطعه از نقشه.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای برش و نقشهٔ محدودکننده.
@@ -66,7 +66,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای انتهای صاف و چسبنده.
 - [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای ارتباط تکثیر، کلونینگ و تأیید توالی.
 - [Engler و همکاران، A One Pot, One Step, Precision Cloning Method](https://doi.org/10.1371/journal.pone.0003647) برای نقش انتخاب مرز در مونتاژ Type IIS.
-- [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی.
+- [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی. آیا از روی اندازهٔ باند می‌توان شکل انتهای قطعه را تعیین کرد؟ دلیل خود را بنویسید.
 - [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
 
 ## درس ۴٫۳ — طراحی برش-لیگیشن
@@ -105,7 +105,7 @@
 - [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای نمونهٔ تاریخی پیوند PCR و کلونینگ.
 - [NEB، Traditional Cloning Quick Guide](https://www.neb.com/tools-and-resources/usage-guidelines/cloning-guide) برای خواندن منطق تعیین جهت با دو انتهای متفاوت.
 - [Engler و همکاران، A One Pot, One Step, Precision Cloning Method](https://doi.org/10.1371/journal.pone.0003647) برای نقش انتخاب مرز در مونتاژ Type IIS.
-- [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی.
+- [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی. یک نتیجه را که با الگوی باندها سازگار است و یک ادعا را که به شواهد بیشتری نیاز دارد، بیان کنید.
 - [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
 
 ## درس ۴٫۴ — لیگیشن و محاسبه درج/وکتور
@@ -139,7 +139,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای منطق اتصال قطعه‌های DNA.
 - [Gibson و همکاران، Enzymatic Assembly of DNA Molecules](https://doi.org/10.1038/nmeth.1318) برای مقایسهٔ سازوکار مونتاژ هم‌پوشان با انتخاب مبتنی بر جایگاه.
 - [Engler و همکاران، A One Pot, One Step, Precision Cloning Method](https://doi.org/10.1371/journal.pone.0003647) برای نقش انتخاب مرز در مونتاژ Type IIS.
-- [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی.
+- [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی. چرا نسبت مولی محاسبه‌شده در تمرین را نمی‌توان معادل درصد موفقیت اتصال دانست؟
 - [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای پیش‌بینی باندهای غربالگری و خواندن نتیجهٔ هضم.
 
 ## درس ۴٫۵ — TA cloning و blunt-end
@@ -172,7 +172,7 @@
 - [Green و Sambrook، Cloning PCR Products: TA Cloning](https://cshprotocols.cshlp.org/content/2021/6/pdb.prot101303.full.pdf#page=5) برای مقایسهٔ منطق گرفتن محصول PCR با طرح برش‌ـ‌لیگیشن.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۷](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای کلونینگ فرآوردهٔ PCR.
 - [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای ارتباط تکثیر، کلونینگ و تأیید توالی.
-- [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی.
+- [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی. در شرح تصویر مشخص کنید کدام اصطلاح شکل انتهای DNA را توصیف می‌کند و کدام نام سامانهٔ اتصال است.
 - [Life Technologies، How TOPO PCR Cloning Works](https://www.youtube.com/watch?v=7ZtpcKGZxfA) برای تفاوت TA و Zero Blunt در یک خانوادهٔ محصول.
 
 ## درس ۴٫۶ — TOPO cloning
@@ -197,7 +197,7 @@
 - [Addgene، Molecular Cloning Techniques](https://www.addgene.org/mol-bio-reference/cloning/) برای مقایسهٔ روش‌ها از نظر سازوکار و کاربرد.
 - [Shuman، Novel Approach to Molecular Cloning Using DNA Topoisomerase](https://pubmed.ncbi.nlm.nih.gov/7798275/) برای منطق واسطهٔ اتصال در TOPO.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای فرق TOPO و لیگیشن معمول.
-- [Life Technologies، How TOPO PCR Cloning Works](https://www.youtube.com/watch?v=7ZtpcKGZxfA) برای تفاوت TA و Zero Blunt در یک خانوادهٔ محصول.
+- [Life Technologies، How TOPO PCR Cloning Works](https://www.youtube.com/watch?v=7ZtpcKGZxfA) برای تفاوت TA و Zero Blunt در یک خانوادهٔ محصول. نمایش پویانمایی را با شبیه‌سازی SnapGene مقایسه کنید. هرکدام به چه پرسشی پاسخ می‌دهد؟
 - [Thermo Fisher، راهنمای TOPO TA، MAN0000047، Rev A.0](https://tools.thermofisher.com/content/sfs/manuals/topota_man.pdf#page=9) برای تشخیص نسخه، نقشهٔ واکنش و قواعد همان کیت.
 - [Marchuk و همکاران، Construction of T-Vectors](https://doi.org/10.1093/nar/19.5.1154) برای زمینهٔ فرق سازگاری انتهای TA با واسطهٔ اتصال TOPO.
 - [SnapGene، How to Simulate TOPO Cloning](https://www.youtube.com/watch?v=BaxhYj1k7Zs) برای مقایسهٔ خروجی TA، Directional و Blunt در شبیه‌ساز.
@@ -241,7 +241,7 @@ LR:  کلون ورودی + مقصد دارای attR1/attR2
 - [Desmond Nicholl، An Introduction to Genetic Engineering، ویرایش ۴، فصل ۸، بخش ۸٫۴٫۴](https://assets.cambridge.org/97810091/80597/toc/9781009180597_toc.pdf#page=4) برای مقایسهٔ Gateway با روش‌های دیگر.
 - [Hartley و همکاران، DNA Cloning Using In Vitro Site-Specific Recombination](https://doi.org/10.1101/gr.143000) برای اصل کلونینگ مبتنی بر نوترکیبی جایگاه‌ویژه.
 - [Cheo و همکاران، Concerted Assembly and Cloning of Multiple DNA Segments](https://doi.org/10.1101/gr.2512204) برای ارتباط جفت‌های جایگاهی با طرح چندقطعه‌ای.
-- [Geneious، Simulate Gateway Cloning in Geneious Prime](https://www.youtube.com/watch?v=HKQ-MEDrumw) برای ردیابی ورودی و مقصد در شبیه‌سازی تک‌درجی.
+- [Geneious، Simulate Gateway Cloning in Geneious Prime](https://www.youtube.com/watch?v=HKQ-MEDrumw) برای ردیابی ورودی و مقصد در شبیه‌سازی تک‌درجی. در دو فیلم Geneious، تعداد قطعات ورودی را از روی نقشه‌ها مقایسه کنید. کدام نشانهٔ تصویری مبنای شمارش شماست؟
 - [Geneious، Simulate Multisite Gateway Cloning in Geneious Prime](https://www.youtube.com/watch?v=nX-3QgOoT-8) برای مقایسهٔ انتخاب جایگاه‌ها در شبیه‌سازی چندجایگاهی.
 - [Addgene، Plasmids 101: Gateway Cloning](https://blog.addgene.org/plasmids-101-gateway-cloning) برای مرور سازوکار و کاربرد.
 
@@ -288,7 +288,7 @@ LR:  کلون ورودی + مقصد دارای attR1/attR2
 
 **پاسخ به یک مشاهدهٔ متعارض.** اگر PCR کلونی در یک نامزد اندازهٔ درستی داشته باشد ولی خوانش پیوستهٔ مرز نشان دهد درج وارونه است، حضور درج در محدودهٔ آزمون و فقدان جهت مورد انتظار را جدا ثبت کنید. اگر خوانش یکی از مرزها مبهم باشد، کد «نامعین» بگذارید و ادعای صحت کل سازه را تا پوشش مستقل به تعویق بیندازید.
 - [Aslanidis و de Jong، Ligation-Independent Cloning of PCR Products](https://doi.org/10.1093/nar/18.20.6069) برای پایهٔ تجربی تشخیص روش LIC.
-- [Usagi144، Circular Polymerase Extension Cloning](https://www.youtube.com/watch?v=VuZ4aXUINl4) برای نمایش مفهومی نقش امتداد در CPEC.
+- [Usagi144، Circular Polymerase Extension Cloning](https://www.youtube.com/watch?v=VuZ4aXUINl4) برای نمایش مفهومی نقش امتداد در CPEC. فیلم CPEC و معرفی In-Fusion را مقایسه کنید. چرا شباهت شکل هم‌پوشانی برای یکسان دانستن سازوکار این روش‌ها با LIC و SLIC کافی نیست؟
 - [Takara Bio USA، Applications Using In-Fusion Cloning](https://www.youtube.com/watch?v=eBvZ7UlmyLU) برای قیاس یک سامانهٔ دیگرِ اتصال هم‌پوشان با LIC و SLIC.
 
 ## مقایسه روش‌ها
