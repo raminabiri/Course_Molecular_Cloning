@@ -51,7 +51,7 @@
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۱](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای جایگاه تاریخی و هدف کلونینگ؛ فصل اول نسخهٔ ناشر در نمایه نیز پیوند دارد.
 - [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای ارتباط تکثیر، کلونینگ و تأیید توالی.
 - [Gibson و همکاران، Enzymatic Assembly of DNA Molecules](https://doi.org/10.1038/nmeth.1318) برای مقایسهٔ سازوکار مونتاژ هم‌پوشان با انتخاب مبتنی بر جایگاه.
-- [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی.
+- [NEB، Cloning With Restriction Enzymes](https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes) برای تفسیر انتهای سازگار و وارسی جایگاه داخلی. در مثال همین درس، پیش‌بینی ساختار، غربالگری و تأیید توالی را به سه نوع شاهد متفاوت نسبت دهید.
 - [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای مقایسهٔ طرح مرز در مونتاژ هم‌پوشان.
 
 ## درس ۱٫۲ — تعریف سازه و نقشه
@@ -84,13 +84,13 @@
 **منابع همین درس**
 
 - [Addgene Help Center، How does Addgene create plasmid maps?](https://help.addgene.org/hc/en-us/articles/115005662726-How-does-Addgene-create-plasmid-maps) برای تفسیر نقشه و قالب توالی.
-- [Kathleen Bower-Phipps، Reading Plasmid Maps](https://www.youtube.com/watch?v=6PUpQolbB74) برای خواندن جایگاه و پیش‌بینی اندازهٔ باند.
+- [Kathleen Bower-Phipps، Reading Plasmid Maps](https://www.youtube.com/watch?v=6PUpQolbB74) برای خواندن جایگاه و پیش‌بینی اندازهٔ باند. یک ویژگی را از روی نقشه پیدا کنید و جهت و مختصات را با بازهٔ درج در فایل تمرینی مقایسه کنید.
 - [UGENE، Sequence View](https://ugene.net/docs/sequence-view/) برای بازبینی توالی و حاشیه‌نویسی.
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای خواندن نقشه و اجزای وکتور.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۲](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای خواندن نقشه و اجزای وکتور.
 - [Okonechnikov و همکاران، Unipro UGENE: A Unified Bioinformatics Toolkit](https://pubmed.ncbi.nlm.nih.gov/22368248/) برای پردازش و بازبینی رکورد حاشیه‌نویسی‌شده.
 - [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای ارتباط تکثیر، کلونینگ و تأیید توالی.
-- [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای تطبیق مختصات و حاشیه‌نویسی ویژگی با نقشه.
+- [SnapGene، How to Create and Edit DNA Features](https://www.youtube.com/watch?v=inENGRfmBpY) برای تطبیق مختصات و حاشیه‌نویسی ویژگی با نقشه. بخش «Working with Features» در [صفحهٔ رسمی آموزش SnapGene](https://www.snapgene.com/series/annotate) مسیر دسترسی مکمل است.
 
 ## درس ۱٫۳ — طراحی آزمایش و کنترل‌ها
 
@@ -120,11 +120,11 @@
 
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25) برای وکتور پلاسمیدی و کلونینگ.
 - [Addgene، Diagnostic Restriction Digest](https://www.addgene.org/protocols/diagnostic-digest/) برای پیش‌بینی و تفسیر الگوی هضم.
-- [Addgene، Diagnostic Restriction Digest](https://youtu.be/3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری.
+- [Addgene، Restriction Digest Analysis](https://www.youtube.com/watch?v=3esTzddSgX8) برای مشاهدهٔ مسیر غربالگری.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۵](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای طراحی کنترل و غربالگری.
 - [Scharf و همکاران، Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences](https://doi.org/10.1126/science.3461561) برای ارتباط تکثیر، کلونینگ و تأیید توالی.
 - [Ewing و همکاران، Phred I: Accuracy Assessment](https://doi.org/10.1101/gr.8.3.175) برای محدودیت خوانش به‌عنوان شاهد تأیید.
-- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی.
+- [Thermo Fisher Scientific، InnoviGene Suite for Sanger Sequencing](https://www.youtube.com/watch?v=BWKM2apcMSE) برای تمایز دادهٔ فراخوان پایه از تفسیر نهایی. پس از مشاهده، شرح دهید چرا نتیجهٔ خوانش جایگزین ثبت کنترل فرایند نمی‌شود.
 
 ## درس ۱٫۴ — برگزیدن راهبرد
 
@@ -181,7 +181,8 @@
 - [Green و Sambrook، Molecular Cloning، ویرایش ۴، فصل ۳](https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ) برای مقایسه بر اساس منطق دست‌کاری و اتصال DNA.
 - [Brown، Gene Cloning and DNA Analysis، ویرایش ۸، فصل ۴](https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677) برای مقایسه بر اساس منطق دست‌کاری و اتصال DNA.
 - [NEB، Primer Design and Fragment Assembly Using NEBuilder HiFi or Gibson](https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1) برای مقایسهٔ طرح مرز در مونتاژ هم‌پوشان.
-- [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی مرزها و جایگاه‌های داخلی در طراحی مدل.
+- [NEB، Golden Gate Assembly Tool Tutorial](https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial) برای بازبینی مرزها و جایگاه‌های داخلی در طراحی مدل. نمایش نقشه را با فیلم‌های Gibson و Gateway همین درس مقایسه کنید. برای هر روش یک قیدِ تغییر‌دهندهٔ تصمیم از تمرین استخراج کنید.
+- [Geneious، Simulate Gateway Cloning in Geneious Prime](https://www.youtube.com/watch?v=HKQ-MEDrumw) برای مشاهدهٔ نقشهٔ ورودی و مقصد و مقایسهٔ محدودیت مرز با دو روش دیگر.
 
 ## تمرین‌ها و پاسخ تشریحی
 
