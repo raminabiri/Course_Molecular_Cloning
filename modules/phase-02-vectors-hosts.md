@@ -271,5 +271,5 @@
 - [Addgene pSAM — وکتور بیانی باکتریایی و LIC](https://www.addgene.org/45174/)
 - [Addgene pHRW32 — وکتور مخمری](https://www.addgene.org/130972/)
 - [Addgene pFastBac-Dual-M2 — وکتور انتقال/بیان حشره‌ای](https://www.addgene.org/135584/)
-- [Addgene Videos: نگهداری پلاسمید](https://youtu.be/S6cvTIVsgOw)
+- [فیلم نگهداری و کار با پلاسمیدهای Addgene](https://www.youtube.com/watch?v=S6cvTIVsgOw)
 - [Addgene Protocol Videos](https://www.addgene.org/protocols/videos/)
