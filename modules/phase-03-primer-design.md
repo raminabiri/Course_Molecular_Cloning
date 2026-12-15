@@ -263,7 +263,7 @@ PCR کلونی با پرایمرهای درون درج شاید کلونی دا�
 - [Primer3](https://primer3.org/) — ابزار طراحی؛ خروجی نیازمند ارزیابی زیستی و روش‌شناختی است.
 - [Gibson et al., 2009](https://doi.org/10.1038/nmeth.1318)
 - [Engler et al., 2008](https://doi.org/10.1371/journal.pone.0003647)
-- [فیلم الکتروفورز ژل Addgene](https://youtu.be/TIZRGt3YAug)
+- [Addgene، Agarose Gel Electrophoresis](https://www.youtube.com/watch?v=TIZRGt3YAug)
 - [فهرست ویدیوهای پروتکل Addgene](https://www.addgene.org/protocols/videos/)
 
 ## تمرین ابزار و بازبینی مستقل
