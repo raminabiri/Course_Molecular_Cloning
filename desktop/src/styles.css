@@ -257,3 +257,7 @@ progress { width: 100%; height: 7px; margin-block-start: .2rem; accent-color: va
   .saved-row { grid-template-columns: 1fr; }
   .saved-row-actions { justify-content: flex-start; }
 }
+
+.reader-bar { display: flex; align-items: center; gap: .45rem; flex-wrap: wrap; margin-block: 1rem; }
+.reader-bar select { flex: 1 1 15rem; min-width: 0; max-width: 100%; }
+.reader-bar button:disabled { opacity: .5; cursor: default; }

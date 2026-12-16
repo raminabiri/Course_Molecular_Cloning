@@ -22,6 +22,10 @@ jobs:
           - platform: windows-x64
             os: windows-latest
             config: src-tauri/tauri.windows.conf.json
+          - platform: macos-universal
+            os: macos-latest
+            config: src-tauri/tauri.macos.conf.json
+            args: --target universal-apple-darwin
     steps:
       - name: Check out source
         uses: actions/checkout@v4
@@ -33,6 +37,9 @@ jobs:
           cache-dependency-path: desktop/package-lock.json
       - name: Set up Rust
         uses: dtolnay/rust-toolchain@stable
+      - name: Install both macOS targets
+        if: runner.os == 'macOS'
+        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
       - name: Install Linux build dependencies
         if: runner.os == 'Linux'
         run: |
@@ -48,12 +55,16 @@ jobs:
         run: npm test
       - name: Build desktop package
         working-directory: desktop
-        run: npm run tauri build -- --config ${{ matrix.config }}
+        run: npm run tauri build -- --config ${{ matrix.config }} ${{ matrix.args }}
       - name: Upload packages
         uses: actions/upload-artifact@v4
         with:
           name: cloning-desktop-${{ matrix.platform }}
-          path: desktop/src-tauri/target/release/bundle/
+          path: |
+            desktop/src-tauri/target/**/release/bundle/deb/*.deb
+            desktop/src-tauri/target/**/release/bundle/appimage/*.AppImage
+            desktop/src-tauri/target/**/release/bundle/nsis/*.exe
+            desktop/src-tauri/target/**/release/bundle/dmg/*.dmg
           if-no-files-found: error
           retention-days: 7
 
@@ -80,9 +91,11 @@ jobs:
             echo "No desktop packages were downloaded." >&2
             exit 1
           fi
-          find release-assets -type f -print0 | sort -z | xargs -0 sha256sum > release-assets/SHA256SUMS
+          for asset in "${assets[@]}"; do
+            (cd "$(dirname "$asset")" && sha256sum "$(basename "$asset")")
+          done > release-assets/SHA256SUMS
           gh release create "$GITHUB_REF_NAME" "${assets[@]}" release-assets/SHA256SUMS \
             --repo "$GITHUB_REPOSITORY" \
             --verify-tag \
             --title "Molecular Cloning Course ${GITHUB_REF_NAME#cloning-desktop-v}" \
-            --notes "نسخهٔ دسکتاپ دورهٔ کلونینگ مولکولی برای Windows و Linux. هش SHA-256 فایل‌ها در SHA256SUMS آمده است."
+            --notes "نسخهٔ دسکتاپ دورهٔ کلونینگ مولکولی برای Windows، Linux و macOS. هش SHA-256 فایل‌ها در SHA256SUMS آمده است."

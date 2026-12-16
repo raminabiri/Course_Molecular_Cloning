@@ -133,6 +133,8 @@ function App() {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
+  const [zoom, setZoom] = useState(100);
+  const reading = useRef<HTMLDivElement>(null);
   const currentMarkdown = course.pages[page] ?? '';
   const currentTitle = currentMarkdown.match(/^#\s+(.+)$/m)?.[1]?.trim() ?? page;
   const readCount = course.modules.filter(module => saved.read.includes(module.path)).length;
@@ -167,6 +169,11 @@ function App() {
   }
 
   function openExternal(url: string) {
+    if (!/^https?:\/\//i.test(url)) return;
+    if (!('__TAURI_INTERNALS__' in window)) {
+      window.open(url, '_blank', 'noopener,noreferrer');
+      return;
+    }
     void openUrl(url).catch(error => {
       setAppError(`بازکردن پیوند بیرونی ناموفق بود: ${error instanceof Error ? error.message : String(error)}`);
     });
@@ -425,7 +432,21 @@ function App() {
                   >{saved.bookmarks.includes(page) ? 'نشان‌دار شد ★' : 'نشان‌گذاری ☆'}</button>
                 </div>
               </div>
-              <div className="reading">
+              <div className="reader-bar">
+                <select key={page} aria-label="پرش به بخش" defaultValue="" onChange={event => {
+                  const value = event.target.value;
+                  if (value) reading.current?.querySelectorAll('h2')[Number(value)]?.scrollIntoView();
+                  event.target.value = '';
+                }}>
+                  <option value="">پرش به بخش…</option>
+                  {Array.from(currentMarkdown.matchAll(/^## (.+)$/gm), (match, index) =>
+                    <option key={index} value={index}>{match[1]}</option>)}
+                </select>
+                <button className="outline" aria-label="کوچک‌تر" disabled={zoom <= 80} onClick={() => setZoom(zoom - 10)}>−</button>
+                <button className="outline" aria-label="اندازهٔ اصلی" onClick={() => setZoom(100)}>{fa(zoom)}٪</button>
+                <button className="outline" aria-label="بزرگ‌تر" disabled={zoom >= 160} onClick={() => setZoom(zoom + 10)}>+</button>
+              </div>
+              <div className="reading" ref={reading} style={{fontSize: zoom + '%'}}>
                 <ReactMarkdown
                   remarkPlugins={[remarkGfm, remarkMath]}
                   rehypePlugins={[rehypeSlug, rehypeKatex]}

@@ -2,3 +2,10 @@ desktop/node_modules/
 desktop/dist/
 desktop/src/course.generated.json
 desktop/src-tauri/target/
+desktop/src-tauri/icons/android/
+desktop/src-tauri/icons/ios/
+desktop/src-tauri/icons/Square*.png
+desktop/src-tauri/icons/StoreLogo.png
+desktop/src-tauri/icons/64x64.png
+desktop/src-tauri/gen/
+desktop/portable/
