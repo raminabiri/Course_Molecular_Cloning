@@ -96,6 +96,9 @@ for (const path of allContentFiles) {
   }
 }
 
+// The repository preview is redundant inside the application.
+pages['README.md'] = pages['README.md'].replace(/<img src="desktop\/overview\.png"[^>]*>/, '');
+
 const modulePaths = [
   { path: 'FOUNDATIONS.md', phase: 0 },
   ...Object.keys(pages)

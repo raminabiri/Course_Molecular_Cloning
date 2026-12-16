@@ -14,34 +14,51 @@
 
 یادداشت‌ها و پیشرفت در localStorage همان برنامه می‌مانند. فایل پشتیبان ممکن است یادداشت‌های شخصی داشته باشد؛ آن را عمومی نکنید. داده‌های بانک وکتور گزینش‌شده‌اند و ویژگی‌های ثبت‌نشده را نباید از روی نام وکتور حدس زد. محاسبه‌گرها جای SOP مصوب، راهنمای جاری سازنده یا بازبینی مسئول آزمایشگاه نیستند.
 
-## اجرای توسعه و آزمون
+## راهنمای کاربر
 
-پیش‌نیازها: Node.js 22، Rust پایدار و پیش‌نیازهای Tauri. از پوشهٔ `desktop`:
+[دانلود و نصب در ویندوز، لینوکس و مک](../README.md) · [انتشارها](https://github.com/raminabiri/Course_Molecular_Cloning/releases)
+
+## ساخت از منبع
+
+از پوشهٔ `desktop` با Node.js 22 و npm اجرا کنید. برای نسخهٔ قابل‌حمل، Rust لازم نیست.
 
 ```sh
 npm ci
-npm run dev
 npm test
-npm run tauri dev
+npm run portable
 ```
 
-`npm run dev` رابط توسعه را اجرا می‌کند. `npm run tauri dev` همان رابط را در پنجرهٔ دسکتاپ باز می‌کند. پیش از هر دو، فایل محتوای JSON از Markdown و CSV همین مخزن ساخته می‌شود.
+فایل `portable/Molecular-Cloning.html` شامل کد رابط، درس‌ها و پرونده‌های تمرینی است. آن را مستقیماً در مرورگر باز کنید. برای توسعه از `npm run dev` و برای خروجی وب از `npm run build` استفاده کنید. تغییرات فایل‌های دوره در اجرای بعدی فرمان ساخت وارد بسته می‌شوند.
 
-## ساخت
+## بستهٔ بومی
+
+ابتدا Rust پایدار و [پیش‌نیازهای رسمی Tauri](https://v2.tauri.app/start/prerequisites/) را نصب کنید. در ویندوز به ابزار ساخت C++ مایکروسافت و WebView2، در لینوکس به WebKitGTK 4.1 و در مک به ابزار خط فرمان Xcode نیاز دارید. برای آزمایش پنجرهٔ بومی، `npm run tauri dev` را اجرا کنید.
+
+هر فرمان ساخت را روی سیستم مقصد در پوشهٔ `desktop` اجرا کنید.
+
+**لینوکس x86-64**
 
 ```sh
-npm run build
 npm run tauri build -- --config src-tauri/tauri.linux.conf.json
 ```
 
-ساخت Windows باید روی Windows یا در GitHub Actions انجام شود:
+**ویندوز x64**
 
-```sh
+```powershell
 npm run tauri build -- --config src-tauri/tauri.windows.conf.json
 ```
 
-فایل‌های خروجی در `src-tauri/target/release/bundle/` قرار می‌گیرند. گردش ساخت هر دو سیستم‌عامل در [گردش GitHub Actions](../.github/workflows/cloning-desktop.yml) تعریف شده است. انتشار تگ `cloning-desktop-v*` بسته‌های Linux (`.deb` و AppImage) و Windows (NSIS installer) را آماده و منتشر می‌کند.
+**مک با خروجی مشترک Intel و Apple Silicon**
 
-## محدوده
+```sh
+rustup target add aarch64-apple-darwin x86_64-apple-darwin
+npm run tauri build -- --config src-tauri/tauri.macos.conf.json --target universal-apple-darwin
+```
 
-این برنامه ابزار یادگیری و پیگیری مطالعه است. توالی ورودی به سرویس بیرونی فرستاده نمی‌شود؛ نسخهٔ نخست ابزار طراحی پرایمر، طراحی خودکار سازه یا گردش‌کار اجرایی ناقل ویروسی ندارد. دستورهای آزمایشگاهی فقط باید با نسخهٔ جاری مرجع، دستور سازنده، ارزیابی خطر و SOP محل تطبیق داده شوند.
+خروجی زیر `src-tauri/target/release/bundle/` قرار می‌گیرد. در ساخت مک، پوشهٔ `universal-apple-darwin` بین `target` و `release` است. آیکون‌ها از `course.svg` با فرمان `npm run tauri icon -- course.svg` تولید می‌شوند.
+
+[گردش ساخت](../.github/workflows/cloning-desktop.yml) با اجرای دستی بسته‌های آزمایشی را می‌سازد. تگ‌های `cloning-desktop-v*` پس از موفقیت ساخت‌ها انتشار خودکار را آغاز می‌کنند. در این گردش امضای تجاری یا گواهی تأیید اپل پیکربندی نشده است.
+
+## آزمون آفلاین
+
+پس از ساخت نسخهٔ قابل‌حمل، با Python دارای بستهٔ Playwright و مرورگر Google Chrome، فرمان `python3 scripts/check_portable.py` را اجرا کنید. آزمون در یک پروفایل موقت و بدون اتصال شبکه، ۱۵ فاز، فهرست بخش‌ها، تغییر اندازهٔ متن، ماندگاری یادداشت و انتقال پیشرفت با پشتیبان JSON را بررسی می‌کند.
