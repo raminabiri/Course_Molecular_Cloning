@@ -41,7 +41,7 @@ for phase,p in enumerate(files):
             refs.append([code,kind,label,url,status,name,'pending'])
         flags=['هدف قابل سنجش','تمرین','پاسخ','خودسنجی درس']
         lessons.append([code,p.name,title,size,*[int(k in main) for k in flags],len(urls),sum(map(video,urls)),sum(results.get(u,[0])[0]!=200 for u in urls),main.count('![')])
-        for label,url in re.findall(r'!\[(.*?)\]\((.*?)\)',main): figs.append([code,label,url])
+        for label,url in re.findall(r'!\[(.*?)\]\((.*?)\)',main): figs.append([code,label,str(p.parent/url)])
     summary.append([phase,len(parts),min(sizes),max(sizes),sum(x<150 for x in sizes)])
 save('LESSON_AUDIT','id file title opening_words objective exercise answer self_check urls video_candidates unresolved images',lessons)
 save('REFERENCE_AUDIT','lesson kind label url status metadata_title content_review',refs)

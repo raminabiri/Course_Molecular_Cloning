@@ -2,6 +2,7 @@ export type Progress = {
   version: 1;
   lastPage: string;
   read: string[];
+  lessons?: string[];
   bookmarks: string[];
   notes: Record<string, string>;
   answers: Record<string, string>;
@@ -42,6 +43,7 @@ export function isProgress(value: unknown): value is Progress {
   return item.version === 1 &&
     typeof item.lastPage === 'string' &&
     isStringArray(item.read) &&
+    (item.lessons === undefined || isStringArray(item.lessons)) &&
     isStringArray(item.bookmarks) &&
     isStringMap(item.notes) &&
     isStringMap(item.answers) &&

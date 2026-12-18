@@ -136,6 +136,12 @@ function App() {
   const [zoom, setZoom] = useState(100);
   const reading = useRef<HTMLDivElement>(null);
   const currentMarkdown = course.pages[page] ?? '';
+  const lessonList = Array.from(currentMarkdown.matchAll(/^## (.+)$/gm), (match, index) => ({
+    index, title: match[1], code: match[1].match(/^درس ([۰-۹]+٫[۰-۹]+)/)?.[1],
+  })).filter(item => item.code);
+  const completedLessons = new Set(saved.lessons);
+  const figure = useRef<HTMLDialogElement>(null);
+  const [preview, setPreview] = useState({src: '', caption: ''});
   const currentTitle = currentMarkdown.match(/^#\s+(.+)$/m)?.[1]?.trim() ?? page;
   const readCount = course.modules.filter(module => saved.read.includes(module.path)).length;
   const overallProgress = course.modules.length ? Math.round(readCount * 100 / course.modules.length) : 0;
@@ -285,7 +291,12 @@ function App() {
       const data = course.assets[path];
       if (!data || !/\.(svg|png)$/.test(path)) return <span>{alt}</span>;
       const mime = path.endsWith('.svg') ? 'svg+xml' : 'png';
-      return <img alt={alt ?? ''} src={'data:image/' + mime + ';base64,' + data} />;
+      const source = 'data:image/' + mime + ';base64,' + data;
+      return <button type="button" className="figure-preview" aria-label={'بزرگ‌نمایی ' + alt}
+        onClick={() => {
+          setPreview({src: source, caption: alt ?? ''});
+          figure.current?.showModal();
+        }}><img alt={alt ?? ''} src={source} /></button>;
     },
     a: ({ href, children }: { href?: string; children?: ReactNode }) => (
       <a href={href} onClick={event => handleMarkdownLink(event, href)}>{children}</a>
@@ -453,6 +464,25 @@ function App() {
                 <button className="outline" aria-label="اندازهٔ اصلی" onClick={() => setZoom(100)}>{fa(zoom)}٪</button>
                 <button className="outline" aria-label="بزرگ‌تر" disabled={zoom >= 160} onClick={() => setZoom(zoom + 10)}>+</button>
               </div>
+              {lessonList.length > 0 && <details className="lesson-list" key={page}>
+                <summary>فهرست و پیگیری درس‌ها · {fa(lessonList.filter(item => completedLessons.has(item.code!)).length)} از {fa(lessonList.length)}</summary>
+                {lessonList.map(({code, title, index}) => <div key={code}>
+                  <input type="checkbox" checked={completedLessons.has(code!)}
+                    aria-label={'ثبت مطالعهٔ ' + title}
+                    onChange={() => setSaved(previous => {
+                      const next = new Set(previous.lessons);
+                      if (next.has(code!)) next.delete(code!);
+                      else next.add(code!);
+                      return {...previous, lessons: [...next]};
+                    })} />
+                  <button type="button" onClick={() => reading.current?.querySelectorAll('h2')[index]?.scrollIntoView()}>{title}</button>
+                </div>)}
+              </details>}
+              <dialog ref={figure} aria-label="نمای بزرگ شکل" className="figure-dialog" onClose={() => setPreview({src: '', caption: ''})}>
+                <button className="outline" type="button" onClick={() => figure.current?.close()}>بستن</button>
+                {preview.src && <img src={preview.src} alt={preview.caption} />}
+                <p>{preview.caption}</p>
+              </dialog>
               <div className="reading" ref={reading} style={{fontSize: zoom + '%'}}>
                 <ReactMarkdown
                   remarkPlugins={[remarkGfm, remarkMath]}

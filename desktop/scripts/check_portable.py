@@ -16,12 +16,22 @@ def check_reader():
         page.goto(html.as_uri())
         phases = page.locator(".phase-number")
         assert phases.count() == 15
+        total = 0
         for index in range(phases.count()):
             phases.nth(index).click()
-            if index == 0:
-                page.locator(".lesson .reading img").first.evaluate("img => img.decode()")
+            images = page.locator(".lesson .reading img")
+            assert images.count() >= 1
+            for image in images.all():
+                image.evaluate("img => img.decode()")
+            total += page.locator(".lesson-list input").count()
             headings = page.locator(".lesson .reading h2")
             assert headings.count() == page.locator(".reader-bar option").count() - 1
+        assert total == 86
+        page.locator(".figure-preview").first.click()
+        page.locator("dialog[open] img").evaluate("img => img.decode()")
+        page.keyboard.press("Escape")
+        page.locator(".lesson-list summary").click()
+        page.locator(".lesson-list input").first.check()
         page.locator(".reader-bar select").select_option("1")
         page.get_by_label("بزرگ‌تر").click()
         assert page.locator(".lesson .reading").evaluate("el => el.style.fontSize") == "110%"
@@ -38,6 +48,7 @@ def check_reader():
         data = json.loads(backup.read_text(encoding="utf-8"))
         assert note in data["notes"].values()
         assert data["read"]
+        assert data["lessons"] == ["۱۴٫۱"]
         page.evaluate("localStorage.clear()")
         page.reload()
         page.locator(".nav-item").filter(has_text="نشان‌ها و یادداشت‌ها").click()
