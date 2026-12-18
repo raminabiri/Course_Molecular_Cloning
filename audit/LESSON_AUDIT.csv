@@ -1,0 +1,87 @@
+﻿id,file,title,opening_words,objective,exercise,answer,self_check,urls,video_candidates,unresolved,images
+۰٫۱,FOUNDATIONS.md,۰٫۱ — پیش از ورود,204,1,1,1,1,10,3,4,0
+۰٫۲,FOUNDATIONS.md,۰٫۲ — دفتر آزمایش و ردیابی,103,1,1,1,1,8,2,3,0
+۰٫۳,FOUNDATIONS.md,۰٫۳ — پیپت‌کردن و جابه‌جایی مایع,164,1,1,1,1,5,2,2,0
+۰٫۴,FOUNDATIONS.md,۰٫۴ — توزین، حل‌کردن و مخلوط‌کردن,135,1,1,1,1,6,2,1,0
+۰٫۵,FOUNDATIONS.md,۰٫۵ — سانتریفیوژ و اسپین‌داون,211,1,1,1,1,8,2,5,0
+۰٫۶,FOUNDATIONS.md,۰٫۶ — هم‌زدن و یخ‌گذاری,124,1,1,1,1,7,2,2,0
+۰٫۷,FOUNDATIONS.md,۰٫۷ — زنجیره سرد، دمای اتاق و نگهداری,237,1,1,1,1,8,2,3,0
+۰٫۸,FOUNDATIONS.md,۰٫۸ — رقت و نسبت مولی درج/وکتور,125,1,1,1,1,7,2,3,0
+۱٫۱,phase-01-design.md,۱٫۱ — کلونینگ مولکولی چیست؟,254,1,1,1,1,7,2,3,0
+۱٫۲,phase-01-design.md,۱٫۲ — تعریف سازه و نقشه,148,1,1,1,1,9,3,5,0
+۱٫۳,phase-01-design.md,۱٫۳ — طراحی آزمایش و کنترل‌ها,147,1,1,1,1,7,2,3,0
+۱٫۴,phase-01-design.md,۱٫۴ — برگزیدن راهبرد,676,1,1,1,1,9,3,4,0
+۲٫۱,phase-02-vectors-hosts.md,۲٫۱ — وکتور، پلاسمید و مولکول حامل,182,1,1,1,1,6,2,3,0
+۲٫۲,phase-02-vectors-hosts.md,۲٫۲ — اجزای اصلی نقشه پلاسمید,381,1,1,1,1,7,2,4,0
+۲٫۳,phase-02-vectors-hosts.md,۲٫۳ — خانواده‌های وکتور و کاربرد,504,1,1,1,1,7,2,5,0
+۲٫۴,phase-02-vectors-hosts.md,۲٫۴ — طراحی پلاسمید و برگزیدن وکتور,211,1,1,1,1,7,2,4,0
+۲٫۵,phase-02-vectors-hosts.md,۲٫۵ — خواندن و ثبت رکورد دیتابیس,130,1,1,1,1,8,2,5,0
+۳٫۱,phase-03-primer-design.md,۳٫۱ — قفل‌کردن توالی هدف,224,1,1,1,1,8,2,4,0
+۳٫۲,phase-03-primer-design.md,۳٫۲ — ساختار پرایمر,118,1,1,1,1,7,2,3,0
+۳٫۳,phase-03-primer-design.md,۳٫۳ — سنجش ویژگی پرایمر,150,1,1,1,1,9,2,3,0
+۳٫۴,phase-03-primer-design.md,۳٫۴ — دنباله بر پایه روش کلونینگ,306,1,1,1,1,6,2,3,0
+۳٫۵,phase-03-primer-design.md,۳٫۵ — طراحی پرایمر تأیید,122,1,1,1,1,7,2,3,0
+۳٫۶,phase-03-primer-design.md,۳٫۶ — بازبینی in silico,98,1,1,1,1,8,2,3,0
+۴٫۱,phase-04-classical-cloning.md,۴٫۱ — آنزیم محدودکننده و نقشه برش,203,1,1,1,1,7,2,3,0
+۴٫۲,phase-04-classical-cloning.md,۴٫۲ — انتهای چسبنده و صاف,121,1,1,1,1,7,2,3,0
+۴٫۳,phase-04-classical-cloning.md,۴٫۳ — طراحی برش-لیگیشن,167,1,1,1,1,9,2,4,0
+۴٫۴,phase-04-classical-cloning.md,۴٫۴ — لیگیشن و محاسبه درج/وکتور,105,1,1,1,1,6,2,3,0
+۴٫۵,phase-04-classical-cloning.md,۴٫۵ — TA cloning و blunt-end,150,1,1,1,1,8,2,3,0
+۴٫۶,phase-04-classical-cloning.md,۴٫۶ — TOPO cloning,98,1,1,1,1,8,2,5,0
+۴٫۷,phase-04-classical-cloning.md,۴٫۷ — Gateway cloning,354,1,1,1,1,7,2,3,0
+۴٫۸,phase-04-classical-cloning.md,۴٫۸ — LIC و SLIC,281,1,1,1,1,7,2,3,0
+۵٫۱,phase-05-dna-assembly.md,۵٫۱ — انتخاب روش مونتاژ,76,1,1,1,1,7,2,3,0
+۵٫۲,phase-05-dna-assembly.md,۵٫۲ — Gibson Assembly,272,1,1,1,1,7,2,4,0
+۵٫۳,phase-05-dna-assembly.md,۵٫۳ — In-Fusion,100,1,1,1,1,7,2,3,0
+۵٫۴,phase-05-dna-assembly.md,۵٫۴ — SLIC، LIC و CPEC,136,1,1,1,1,7,2,3,0
+۵٫۵,phase-05-dna-assembly.md,۵٫۵ — USER cloning,91,1,1,1,1,8,2,4,0
+۵٫۶,phase-05-dna-assembly.md,۵٫۶ — مرز با مونتاژ Type IIS,79,1,1,1,1,6,2,3,0
+۵٫۷,phase-05-dna-assembly.md,۵٫۷ — مونتاژ چندقطعه‌ای، ترکیبی و زیست‌شناسی سامانه‌ای,139,1,1,1,1,7,2,3,0
+۶٫۱,phase-06-type-iis.md,۶٫۱ — منطق Type IIS,129,1,1,1,1,6,2,3,0
+۶٫۲,phase-06-type-iis.md,۶٫۲ — طراحی اسمبلی,219,1,1,1,1,7,2,3,0
+۶٫۳,phase-06-type-iis.md,۶٫۳ — واکنش یک‌مرحله‌ای برش-لیگیشن,139,1,1,1,1,7,2,3,0
+۶٫۴,phase-06-type-iis.md,۶٫۴ — MoClo و GoldenBraid,131,1,1,1,1,7,2,3,0
+۶٫۵,phase-06-type-iis.md,۶٫۵ — عیب‌یابی,148,1,1,1,1,6,2,3,0
+۷٫۱,phase-07-transformation.md,۷٫۱ — واژه‌ها و سازوکارها,125,1,1,1,1,7,2,4,0
+۷٫۲,phase-07-transformation.md,۷٫۲ — انتخاب میزبان,175,1,1,1,1,6,2,4,0
+۷٫۳,phase-07-transformation.md,۷٫۳ — شیمیایی یا الکتروپوریشن؟,186,1,1,1,1,7,2,4,0
+۷٫۴,phase-07-transformation.md,۷٫۴ — انتقال میان گونه‌ها و وکتورهای چندمیزبانه,115,1,1,1,1,7,2,5,0
+۷٫۵,phase-07-transformation.md,۷٫۵ — سازگاری و پایداری پلاسمید,114,1,1,1,1,6,2,3,0
+۸٫۱,phase-08-screening-prep.md,۸٫۱ — انتخاب کلونی، غربالگری و تأیید,53,1,1,1,1,7,2,3,0
+۸٫۲,phase-08-screening-prep.md,۸٫۲ — PCR کلونی,211,1,1,1,1,6,2,3,0
+۸٫۳,phase-08-screening-prep.md,۸٫۳ — غربالگری آبی-سفید,120,1,1,1,1,7,2,4,0
+۸٫۴,phase-08-screening-prep.md,۸٫۴ — هضم تشخیصی,88,1,1,1,1,7,2,3,0
+۸٫۵,phase-08-screening-prep.md,"۸٫۵ — استخراج پلاسمید: mini, midi, maxi",328,1,1,1,1,6,2,4,0
+۸٫۶,phase-08-screening-prep.md,۸٫۶ — خلوص، کمیت و نگهداری,97,1,1,1,1,6,2,3,0
+۹٫۱,phase-09-verification.md,۹٫۱ — لایه‌های اعتبارسنجی,174,1,1,1,1,8,2,4,0
+۹٫۲,phase-09-verification.md,۹٫۲ — توالی‌یابی سنگر,152,1,1,1,1,7,2,3,0
+۹٫۳,phase-09-verification.md,۹٫۳ — توالی‌یابی کل پلاسمید,121,1,1,1,1,8,2,3,0
+۹٫۴,phase-09-verification.md,۹٫۴ — جهت و یکپارچگی درج,108,1,1,1,1,7,2,3,0
+۹٫۵,phase-09-verification.md,۹٫۵ — اعتبارسنجی بیان و عملکرد,148,1,1,1,1,7,2,3,0
+۹٫۶,phase-09-verification.md,۹٫۶ — Off-target در ویرایش ژنوم,82,1,1,1,1,8,2,3,0
+۱۰٫۱,phase-10-eukaryotic-hosts.md,۱۰٫۱ — انتخاب میزبان یوکاریوتی,128,1,1,1,1,8,2,3,0
+۱۰٫۲,phase-10-eukaryotic-hosts.md,۱۰٫۲ — مخمر: Saccharomyces و Pichia/Komagataella,307,1,1,1,1,8,2,4,0
+۱۰٫۳,phase-10-eukaryotic-hosts.md,۱۰٫۳ — سلول حشره و سامانه Baculovirus,153,1,1,1,1,8,2,3,0
+۱۰٫۴,phase-10-eukaryotic-hosts.md,۱۰٫۴ — سلول پستاندار,264,1,1,1,1,8,2,3,0
+۱۱٫۱,phase-11-expression.md,۱۱٫۱ — ساخت وکتور بیانی پروکاریوتی,99,1,1,1,1,6,2,2,0
+۱۱٫۲,phase-11-expression.md,۱۱٫۲ — سامانه‌های T7، lac، arabinose و constitutive,141,1,1,1,1,6,2,2,0
+۱۱٫۳,phase-11-expression.md,۱۱٫۳ — حل‌پذیری، inclusion body، پری‌پلاسم و ترشح,129,1,1,1,1,6,2,3,0
+۱۱٫۴,phase-11-expression.md,۱۱٫۴ — تگ و هم‌بیانی,122,1,1,1,1,6,2,3,0
+۱۱٫۵,phase-11-expression.md,۱۱٫۵ — reporter assay,111,1,1,1,1,7,3,4,0
+۱۲٫۱,phase-12-libraries-display.md,۱۲٫۱ — معماری کتابخانه,132,1,1,1,1,6,2,4,0
+۱۲٫۲,phase-12-libraries-display.md,۱۲٫۲ — ژنومی و cDNA,121,1,1,1,1,6,2,5,0
+۱۲٫۳,phase-12-libraries-display.md,۱۲٫۳ — جهشی، ترکیبی، بارکدی و metagenomic,212,1,1,1,1,6,2,3,0
+۱۲٫۴,phase-12-libraries-display.md,۱۲٫۴ — نمایش فاژی، باکتریایی، مخمری، ریبوزومی و mRNA,152,1,1,1,1,6,2,4,0
+۱۲٫۵,phase-12-libraries-display.md,۱۲٫۵ — درج بزرگ: BAC، YAC، fosmid و cosmid,94,1,1,1,1,8,2,5,0
+۱۳٫۱,phase-13-genome-engineering.md,۱۳٫۱ — CRISPR/Cas9 و ترمیم DNA,138,1,1,1,1,7,2,3,0
+۱۳٫۲,phase-13-genome-engineering.md,۱۳٫۲ — CRISPRi و CRISPRa,80,1,1,1,1,8,3,4,0
+۱۳٫۳,phase-13-genome-engineering.md,۱۳٫۳ — Base editing و Prime editing,98,1,1,1,1,7,2,5,0
+۱۳٫۴,phase-13-genome-engineering.md,۱۳٫۴ — TALEN و ZFN,69,1,1,1,1,7,2,4,0
+۱۳٫۵,phase-13-genome-engineering.md,۱۳٫۵ — RNA interference: siRNA و shRNA,109,1,1,1,1,7,2,4,0
+۱۳٫۶,phase-13-genome-engineering.md,۱۳٫۶ — جهش‌زایی و تکامل هدایت‌شده,133,1,1,1,1,7,2,4,0
+۱۳٫۷,phase-13-genome-engineering.md,۱۳٫۷ — Off-target و اعتبارسنجی,75,1,1,1,1,8,2,2,0
+۱۴٫۱,phase-14-viral-quality-ethics.md,۱۴٫۱ — خانواده‌های ناقل و تفاوت کارکرد,252,1,1,1,1,8,2,6,0
+۱۴٫۲,phase-14-viral-quality-ethics.md,۱۴٫۲ — packaging، transduction و titration: مفاهیم,249,1,1,1,1,8,2,4,0
+۱۴٫۳,phase-14-viral-quality-ethics.md,۱۴٫۳ — اعتبارسنجی ناقل,237,1,1,1,1,8,2,3,0
+۱۴٫۴,phase-14-viral-quality-ethics.md,۱۴٫۴ — کیفیت سازه و گزارش روش,222,1,1,1,1,7,2,3,0
+۱۴٫۵,phase-14-viral-quality-ethics.md,۱۴٫۵ — اخلاق، مجوز و بازتولیدپذیری,247,1,1,1,1,7,2,3,0

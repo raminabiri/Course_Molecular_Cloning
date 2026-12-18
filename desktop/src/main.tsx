@@ -280,6 +280,13 @@ function App() {
   }
 
   const pageComponents = {
+    img: ({ src, alt }: { src?: string; alt?: string }) => {
+      const path = resolveLocalPath(page, src ?? '');
+      const data = course.assets[path];
+      if (!data || !/\.(svg|png)$/.test(path)) return <span>{alt}</span>;
+      const mime = path.endsWith('.svg') ? 'svg+xml' : 'png';
+      return <img alt={alt ?? ''} src={'data:image/' + mime + ';base64,' + data} />;
+    },
     a: ({ href, children }: { href?: string; children?: ReactNode }) => (
       <a href={href} onClick={event => handleMarkdownLink(event, href)}>{children}</a>
     ),

@@ -1,0 +1,878 @@
+{
+  "https://assets.cambridge.org/97810091/80597/frontmatter/9781009180597_frontmatter.pdf#page=1": [
+    200,
+    ""
+  ],
+  "https://assets.cambridge.org/97810091/80597/toc/9781009180597_toc.pdf#page=4": [
+    200,
+    ""
+  ],
+  "https://blog.addgene.org/plasmids-101-gateway-cloning": [
+    200,
+    ""
+  ],
+  "https://catalogimages.wiley.com/images/db/pdf/9781119640783.excerpt.pdf#page=1": [
+    200,
+    ""
+  ],
+  "https://cshlpress.net/default.tpl?--eqSKUdatarq=470&action=full": [
+    200,
+    ""
+  ],
+  "https://cshlpress.org/default.tpl?--eqskudatarq=1150&action=full": [
+    403,
+    ""
+  ],
+  "https://cshprotocols.cshlp.org/content/2021/6/pdb.prot101303.full.pdf#page=5": [
+    200,
+    ""
+  ],
+  "https://documents.thermofisher.com/TFS-Assets/LSG/manuals/multisite_gateway_man.pdf#page=7": [
+    200,
+    ""
+  ],
+  "https://doi.org/10.1002/0471140864.ps0605s78": [
+    200,
+    "Folding and Purification of Insoluble (Inclusion Body) Proteins from <i>Escherichia coli</i>"
+  ],
+  "https://doi.org/10.1016/0147-619x(78)90001-x": [
+    200,
+    "On plasmid incompatibility"
+  ],
+  "https://doi.org/10.1016/j.cell.2013.02.022": [
+    200,
+    "Repurposing CRISPR as an RNA-Guided Platform for Sequence-Specific Control of Gene Expression"
+  ],
+  "https://doi.org/10.1016/j.cell.2014.05.010": [
+    200,
+    "Development and Applications of CRISPR-Cas9 for Genome Engineering"
+  ],
+  "https://doi.org/10.1016/j.jmsacl.2023.09.001": [
+    200,
+    "Assessing variations in manual pipetting: An under-investigated requirement of good laboratory practice"
+  ],
+  "https://doi.org/10.1016/j.lanmic.2025.101157": [
+    200,
+    "Risk factors and mitigation strategies of laboratory-acquired infections in research and clinical laboratories worldwide: a systematic review"
+  ],
+  "https://doi.org/10.1016/j.pep.2005.01.016": [
+    200,
+    "Protein production by auto-induction in high-density shaking cultures"
+  ],
+  "https://doi.org/10.1021/acssynbio.8b00333": [
+    200,
+    "Comprehensive Profiling of Four Base Overhang Ligation\nFidelity by T4 DNA Ligase and Application to DNA Assembly"
+  ],
+  "https://doi.org/10.1038/340245a0": [
+    200,
+    "A novel genetic system to detect protein–protein interactions"
+  ],
+  "https://doi.org/10.1038/35888": [
+    200,
+    "Potent and specific genetic interference by double-stranded RNA in Caenorhabditis elegans"
+  ],
+  "https://doi.org/10.1038/nbt.2647": [
+    200,
+    "DNA targeting specificity of RNA-guided Cas9 nucleases"
+  ],
+  "https://doi.org/10.1038/nbt.2673": [
+    200,
+    "High-throughput profiling of off-target DNA cleavage reveals RNA-programmed Cas9 nuclease specificity"
+  ],
+  "https://doi.org/10.1038/nbt0697-553": [
+    200,
+    "Yeast surface display for screening combinatorial polypeptide libraries"
+  ],
+  "https://doi.org/10.1038/nbt1026": [
+    200,
+    "Production of recombinant protein therapeutics in cultivated mammalian cells"
+  ],
+  "https://doi.org/10.1038/nbt1028": [
+    200,
+    "Advances in the production of human therapeutic proteins in yeasts and filamentous fungi"
+  ],
+  "https://doi.org/10.1038/nbt1191-1073": [
+    200,
+    "Enzyme Engineering for Nonaqueous Solvents: Random Mutagenesis to Enhance Activity of Subtilisin E in Polar Organic Media"
+  ],
+  "https://doi.org/10.1038/nmeth.1318": [
+    200,
+    "Enzymatic assembly of DNA molecules up to several hundred kilobases"
+  ],
+  "https://doi.org/10.1038/nmeth1010": [
+    200,
+    "Harnessing homologous recombination in vitro to generate recombinant DNA via SLIC"
+  ],
+  "https://doi.org/10.1042/bst0160111": [
+    200,
+    "Protein engineering to optimize recombinant protein purification"
+  ],
+  "https://doi.org/10.1073/pnas.74.12.5463": [
+    200,
+    "DNA sequencing with chain-terminating inhibitors"
+  ],
+  "https://doi.org/10.1089/apb.2024.0009": [
+    200,
+    "Rate of Errors During Routine Biological Manipulations"
+  ],
+  "https://doi.org/10.1089/bio.2011.0016": [
+    200,
+    "Characterization of Effect of Repeated Freeze and Thaw Cycles on Stability of Genomic DNA Using Pulsed Field Gel Electrophoresis"
+  ],
+  "https://doi.org/10.1089/hs.2021.0083": [
+    200,
+    "<scp>Results of a</scp>\n                    2020\n                    <scp>Survey on Reporting Requirements and Practices for Biocontainment Laboratory Accidents</scp>"
+  ],
+  "https://doi.org/10.1093/bioinformatics/btm091": [
+    200,
+    "Enhancements and modifications of primer design program Primer3"
+  ],
+  "https://doi.org/10.1093/jalm/jfag006": [
+    200,
+    "Pipetting Performance across Laboratory Personnel: A Comparative Study"
+  ],
+  "https://doi.org/10.1093/nar/16.13.6127": [
+    200,
+    "High efficiency transformation of E.coli by high voltage electroporation"
+  ],
+  "https://doi.org/10.1093/nar/18.20.6069": [
+    200,
+    "Ligation-independent cloning of PCR products (LIC-PCR)"
+  ],
+  "https://doi.org/10.1093/nar/19.5.1154": [
+    200,
+    "Construction of T-vectors, a rapid and general system for direct cloning of unmodified PCR products"
+  ],
+  "https://doi.org/10.1093/nar/7.6.1513": [
+    200,
+    "A rapid alkaline extraction procedure for screening recombinant plasmid DNA"
+  ],
+  "https://doi.org/10.1093/nar/gkl635": [
+    200,
+    "Advancing uracil-excision based cloning towards an ideal technique for cloning PCR fragments"
+  ],
+  "https://doi.org/10.1093/nar/gkm047": [
+    200,
+    "A versatile ligation-independent cloning method suitable for high-throughput expression screening applications"
+  ],
+  "https://doi.org/10.1093/nar/gkm106": [
+    200,
+    "USER fusion: a rapid and efficient method for simultaneous fusion and cloning of multiple PCR products"
+  ],
+  "https://doi.org/10.1093/nar/gks596": [
+    200,
+    "Primer3—new capabilities and interfaces"
+  ],
+  "https://doi.org/10.1101/gr.143000": [
+    200,
+    "DNA Cloning Using In Vitro Site-Specific Recombination"
+  ],
+  "https://doi.org/10.1101/gr.2512204": [
+    200,
+    "Concerted Assembly and Cloning of Multiple DNA Segments Using In Vitro Site-Specific Recombination: Functional Analysis of Multi-Segment Expression Clones"
+  ],
+  "https://doi.org/10.1101/gr.8.3.175": [
+    200,
+    "Base-Calling of Automated Sequencer Traces Using\n                    <i>Phred.</i>\n                     I. Accuracy Assessment"
+  ],
+  "https://doi.org/10.1104/pp.113.217661": [
+    200,
+    "GoldenBraid 2.0: A Comprehensive DNA Assembly Framework for Plant Synthetic Biology"
+  ],
+  "https://doi.org/10.1126/science.1225829": [
+    200,
+    "A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity"
+  ],
+  "https://doi.org/10.1126/science.3461561": [
+    200,
+    "Direct Cloning and Sequence Analysis of Enzymatically Amplified Genomic Sequences"
+  ],
+  "https://doi.org/10.1126/science.8303295": [
+    200,
+    "Green Fluorescent Protein as a Marker for Gene Expression"
+  ],
+  "https://doi.org/10.1128/jb.177.14.4121-4130.1995": [
+    200,
+    "Tight regulation, modulation, and high-level expression by vectors containing the arabinose PBAD promoter"
+  ],
+  "https://doi.org/10.1128/mr.51.4.381-395.1987": [
+    200,
+    "Plasmid incompatibility"
+  ],
+  "https://doi.org/10.1177/0004563216674030": [
+    200,
+    "Evaluation of a reduced centrifugation time and higher centrifugal force on various general chemistry and immunochemistry analytes in plasma and serum"
+  ],
+  "https://doi.org/10.1186/1471-2105-13-134": [
+    200,
+    "Primer-BLAST: A tool to design target-specific primers for polymerase chain reaction"
+  ],
+  "https://doi.org/10.1371/journal.pcbi.1004384": [
+    200,
+    "Ten Simple Rules for Experiments’ Provenance"
+  ],
+  "https://doi.org/10.1371/journal.pcbi.1011652": [
+    200,
+    "Ten simple rules for managing laboratory information"
+  ],
+  "https://doi.org/10.1371/journal.pcbi.1012170": [
+    200,
+    "Ten simple rules for implementing electronic lab notebooks (ELNs)"
+  ],
+  "https://doi.org/10.1371/journal.pone.0003647": [
+    200,
+    "A One Pot, One Step, Precision Cloning Method with High Throughput Capability"
+  ],
+  "https://doi.org/10.1371/journal.pone.0006441": [
+    200,
+    "Circular Polymerase Extension Cloning of Complex Gene Libraries and Pathways"
+  ],
+  "https://doi.org/10.1371/journal.pone.0016765": [
+    200,
+    "A Modular Cloning System for Standardized Assembly of Multigene Constructs"
+  ],
+  "https://doi.org/10.1371/journal.pone.0021622": [
+    200,
+    "GoldenBraid: An Iterative Cloning System for Standardized Assembly of Reusable Genetic Modules"
+  ],
+  "https://doi.org/10.2144/000112536": [
+    200,
+    "In-Fusion™ Assembly: Seamless Engineering of Multidomain Fusion Proteins, Modular Vectors, and Mutations"
+  ],
+  "https://doi.org/10.3389/fmed.2023.1190016": [
+    200,
+    "Potency testing of cell and gene therapy products"
+  ],
+  "https://doi.org/10.3389/fmicb.2014.00172": [
+    200,
+    "Recombinant protein expression in Escherichia coli: advances and challenges"
+  ],
+  "https://hannainst.com/hi77400p.html": [
+    403,
+    ""
+  ],
+  "https://help.addgene.org/hc/en-us/articles/115005662726-How-does-Addgene-create-plasmid-maps": [
+    200,
+    ""
+  ],
+  "https://innovativegenomics.org/multimedia-library/weissman-on-turning-genes-on-and-off-with-crispra-and-crispri-at-wme16/": [
+    200,
+    ""
+  ],
+  "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/resources/genomic-and-cdna-libraries-1/": [
+    "URLError",
+    ""
+  ],
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC327416/": [
+    200,
+    ""
+  ],
+  "https://primer3.org/": [
+    200,
+    ""
+  ],
+  "https://primer3.org/manual.html": [
+    200,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/1528894/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/17722137/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/18428401/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/18432694/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/18600995/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/21601685/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/21700836/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/22368248/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/23618815/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/2659436/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/27096365/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/29326244/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/2985470/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/3033825/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/31343976/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/31634902/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/33913466/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/34273262/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/37395112/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/4001944/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/5339877/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/6198242/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/6345791/": [
+    203,
+    ""
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/7798275/": [
+    203,
+    ""
+  ],
+  "https://stacks.cdc.gov/view/cdc/97733": [
+    "URLError",
+    ""
+  ],
+  "https://tmcalculator.neb.com/": [
+    403,
+    ""
+  ],
+  "https://tools.thermofisher.com/content/sfs/manuals/topota_man.pdf#page=9": [
+    403,
+    ""
+  ],
+  "https://ugene.net/docs/sequence-view-extensions/chromatogram-viewer/": [
+    200,
+    ""
+  ],
+  "https://ugene.net/docs/sequence-view/": [
+    200,
+    ""
+  ],
+  "https://vimeo.com/157663934": [
+    "URLError",
+    ""
+  ],
+  "https://vimeo.com/341761254": [
+    "URLError",
+    ""
+  ],
+  "https://vimeo.com/501312767": [
+    "URLError",
+    ""
+  ],
+  "https://www.addgene.org/130972/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/135584/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/45174/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/50005/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/50005/sequences/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/collections/empty-backbones/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/guides/crispr/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/mol-bio-reference/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/mol-bio-reference/cloning/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/protocols/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/protocols/bacterial-transformation/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/protocols/diagnostic-digest/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/protocols/gibson-assembly/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/protocols/videos/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/tools/reference/sequencing-primers/": [
+    200,
+    ""
+  ],
+  "https://www.addgene.org/viral-vectors/": [
+    200,
+    ""
+  ],
+  "https://www.atcc.org/resources/culture-guides/animal-cell-culture-guide": [
+    200,
+    ""
+  ],
+  "https://www.broadinstitute.org/videos/base-editing-and-prime-editing-precise-chemistry-genome-without-double-strand-dna-breaks": [
+    "URLError",
+    ""
+  ],
+  "https://www.cambridge.org/highereducation/books/an-introduction-to-genetic-engineering/2A7AAFE7AFAFD680E7CE19F1697CB29D/genome-editing/7F955056F14B9D8534BEB2A6E87CCB57": [
+    200,
+    ""
+  ],
+  "https://www.cdc.gov/labs/bmbl/index.html": [
+    403,
+    ""
+  ],
+  "https://www.cdc.gov/safe-labs/php/biological-risk-assessment/process.html": [
+    403,
+    ""
+  ],
+  "https://www.cshlpress.com/default.tpl?action=full&--eqskudata=1035": [
+    200,
+    ""
+  ],
+  "https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ": [
+    200,
+    ""
+  ],
+  "https://www.cshlpress.com/pdf/sample/2013/MC4/MC4FM.pdf?tosbq7=cKntadQ#page=25": [
+    200,
+    ""
+  ],
+  "https://www.cshlpress.org/pdf/MC4fulltoc.pdf#page=4": [
+    403,
+    ""
+  ],
+  "https://www.documentation.hannainst.com/manuals/download/1391#page=1": [
+    200,
+    ""
+  ],
+  "https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-quality-non-clinical-and-clinical-aspects-gene-therapy-medicinal-products_en.pdf#page=15": [
+    200,
+    ""
+  ],
+  "https://www.eppendorf.com/de-en/lab-academy/life-science/cell-biology/basics-in-centrifugation/": [
+    "URLError",
+    ""
+  ],
+  "https://www.eppendorf.com/product-media/doc/en/4964344/Centrifugation_Operating-manual_Centrifuge-5418R-compliant-2017-746-EC.pdf#page=50": [
+    "URLError",
+    ""
+  ],
+  "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/what-gene-therapy": [
+    "URLError",
+    ""
+  ],
+  "https://www.genome.gov/genetics-glossary/Bacterial-Artificial-Chromosome-BAC": [
+    200,
+    ""
+  ],
+  "https://www.ibiology.org/genetics-and-gene-regulation/crispr-cas9/": [
+    "URLError",
+    ""
+  ],
+  "https://www.ibiology.org/genetics-and-gene-regulation/doudna-charpentier-nobel-prize-crispr/": [
+    "URLError",
+    ""
+  ],
+  "https://www.jove.com/science-education/v/5042/preserving-samples-using-cold-cooling-agents-instruments": [
+    202,
+    ""
+  ],
+  "https://www.jove.com/t/30519/yeast-two-hybrid-assay-to-determine-protein-self-association-yeast": [
+    202,
+    ""
+  ],
+  "https://www.jove.com/v/247/purifying-plasmid-dna-from-bacterial-colonies-using-qiagen-miniprep": [
+    202,
+    ""
+  ],
+  "https://www.jove.com/v/30519/yeast-two-hybrid-assay-to-determine-protein-self-association-yeast": [
+    202,
+    ""
+  ],
+  "https://www.jove.com/v/5026/learning-concentration-measuring-volumes-and-serial-dilutions": [
+    202,
+    ""
+  ],
+  "https://www.jove.com/v/5037/measuring-mass-in-the-laboratory-using-analytical-balance": [
+    202,
+    ""
+  ],
+  "https://www.jove.com/v/5062/plasmid-purification-isolation-and-purification-of-plasmid-dna": [
+    202,
+    ""
+  ],
+  "https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/regulation-of-gene-expression-and-cell-specialization/v/operons-and-gene-regulation-in-bacteria": [
+    200,
+    ""
+  ],
+  "https://www.khanacademy.org/science/ka-biology-grade-12/x406cf103e0507862%3Ain-in-biotechnology-principles-and-processes/x406cf103e0507862%3Arestriction-digests-cloning-and-transformation/v/insertional-inactivation-using-lac-z-gene-blue-white-screening": [
+    200,
+    ""
+  ],
+  "https://www.ncbi.nlm.nih.gov/tools/primer-blast/": [
+    200,
+    ""
+  ],
+  "https://www.ndl.iitkgp.ac.in/he_document/swayamprabha/swayam_prabha/qp4p3mnvy2a": [
+    401,
+    ""
+  ],
+  "https://www.neb.com/en-au/tools-and-resources/video-library/golden-gate-assembly-domestication-tutorial": [
+    403,
+    ""
+  ],
+  "https://www.neb.com/en-gb/tools-and-resources/video-library/golden-gate-assembly-tool-tutorial": [
+    403,
+    ""
+  ],
+  "https://www.neb.com/en-gb/tools-and-resources/video-library/nebuilder-hifi-the-next-generation-of-dna-assembly": [
+    403,
+    ""
+  ],
+  "https://www.neb.com/en-us/tools-and-resources/feature-articles/dna-assembly-and-cloning": [
+    403,
+    ""
+  ],
+  "https://www.neb.com/en-us/tools-and-resources/feature-articles/restriction-enzyme-cloning": [
+    403,
+    ""
+  ],
+  "https://www.neb.com/en-us/tools-and-resources/video-library/fidelity-testing-workflow": [
+    403,
+    ""
+  ],
+  "https://www.neb.com/en-us/tools-and-resources/video-library/introduction-to-nebuilder-hifi-dna-assembly?autoplay=1": [
+    403,
+    ""
+  ],
+  "https://www.neb.com/en-us/tools-and-resources/video-library/primer-design-and-fragment-assembly-using-gibson-assembly?autoplay=1": [
+    403,
+    ""
+  ],
+  "https://www.neb.com/en-us/tools-and-resources/video-library/the-mechanism-of-transformation-with-competent-cells": [
+    403,
+    ""
+  ],
+  "https://www.neb.com/en/tools-and-resources/video-library/cloning-with-restriction-enzymes": [
+    403,
+    ""
+  ],
+  "https://www.neb.com/products/m5505-user-enzyme": [
+    403,
+    ""
+  ],
+  "https://www.neb.com/tools-and-resources/usage-guidelines/cloning-guide": [
+    403,
+    ""
+  ],
+  "https://www.nist.gov/video/use-analytical-balances": [
+    200,
+    ""
+  ],
+  "https://www.selectscience.net/video/nanodrop-one-spectrophotometer-finds-and-fixes-dna-rna-contamination-5139": [
+    200,
+    ""
+  ],
+  "https://www.snapgene.com/series/annotate": [
+    451,
+    ""
+  ],
+  "https://www.umassmed.edu/rti/biology/rna/how-rnai-works/": [
+    403,
+    ""
+  ],
+  "https://www.who.int/publications/i/item/9789240011311": [
+    200,
+    ""
+  ],
+  "https://www.who.int/publications/i/item/9789290211051": [
+    200,
+    ""
+  ],
+  "https://www.wiley.com/en-us/shop/general-introductory-life-sciences/gene-cloning-and-dna-analysis-an-introduction-8th-edition-p-9781119640677": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=-aIJ6Zym9H4": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=0Uyzje2EMtY": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=1PqWnu2uBrY": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=211ADoCk1yc": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=2LZjg_tIpqw": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=3esTzddSgX8": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=3itXV7YPvRY": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=4JebBqHdYno": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=6PUpQolbB74": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=6hOZ5e0g9Uo": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=7ZtpcKGZxfA": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=ANehpGhbuF4": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=AcDcvDeT_Rg": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=AhzhOzgYoqw": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=BWKM2apcMSE": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=BaxhYj1k7Zs": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=BxEoX6TkitY": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=C8Z9L6h_U2E": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=EpHeu44hitI": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=F65FmnGtBZo": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=G_HIHhFpnd8": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=HKQ-MEDrumw": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=JkoR87Nx4jU": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=LuOaEe89_HE": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=ONs9FCY74p0": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=P3uzMY0fm_o": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=PMH97ZhIFQw": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=PjqCjvID6ak": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=Q6qk6Wh6cXU": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=RfznqckzYCs": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=S6cvTIVsgOw": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=T4wLbpisyUA": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=TIZRGt3YAug": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=VuZ4aXUINl4": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=Vv_yu_Z4mSI": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=Zfow99vtV0Y": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=bRlQcIAtThk": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=cL-IZnpY6Qg": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=cgkR00kcx7Q": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=eBvZ7UlmyLU": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=inENGRfmBpY": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=kV8BXi3aRsI": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=ksMuuz6qNtI": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=nX-3QgOoT-8": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=nySexFmcO54": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=ohQKaTeAhzQ": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=pN4Hx11QVS4": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=qK9aYnkIr3w": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=u38LjCOvDZU": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=xcoAQSjo8vo": [
+    "URLError",
+    ""
+  ],
+  "https://www.youtube.com/watch?v=z6MB_IHTGoE": [
+    "URLError",
+    ""
+  ],
+  "https://youtu.be/16g6fEup2pQ": [
+    "URLError",
+    ""
+  ],
+  "https://youtu.be/5XbLrXtWNOk": [
+    "URLError",
+    ""
+  ],
+  "https://youtu.be/S6cvTIVsgOw": [
+    "URLError",
+    ""
+  ],
+  "https://youtu.be/x7HVw1Va4qs": [
+    "URLError",
+    ""
+  ]
+}

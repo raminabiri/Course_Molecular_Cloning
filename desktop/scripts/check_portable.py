@@ -18,6 +18,8 @@ def check_reader():
         assert phases.count() == 15
         for index in range(phases.count()):
             phases.nth(index).click()
+            if index == 0:
+                page.locator(".lesson .reading img").first.evaluate("img => img.decode()")
             headings = page.locator(".lesson .reading h2")
             assert headings.count() == page.locator(".reader-bar option").count() - 1
         page.locator(".reader-bar select").select_option("1")

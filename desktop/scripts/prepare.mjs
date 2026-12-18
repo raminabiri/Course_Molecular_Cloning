@@ -91,7 +91,7 @@ for (const path of allContentFiles) {
   if (relativePath.endsWith('.md')) pages[relativePath] = await readFile(path, 'utf8');
   else if (/\.(csv|fasta|gb|tsv|txt|py)$/.test(relativePath)) {
     assets[relativePath] = await readFile(path, 'utf8');
-  } else if (/\.(ab1|png)$/.test(relativePath)) {
+  } else if (/\.(ab1|png|svg)$/.test(relativePath)) {
     assets[relativePath] = await readFile(path, 'base64');
   }
 }

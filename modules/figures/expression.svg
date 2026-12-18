@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="title">
+<title id="title">مسیر بیان یک ژن کدکنندهٔ پروتئین از DNA به RNA و پروتئین</title>
+<rect width="900" height="330" rx="20" fill="#f3f6f1"/>
+<g font-family="Tahoma, sans-serif" fill="#153d41" text-anchor="middle" font-size="24">
+<text x="450" y="46" font-weight="bold">بیان یک ژن کدکنندهٔ پروتئین</text>
+<text x="133" y="240">DNA</text><text x="450" y="240">RNA</text><text x="766" y="240">پروتئین</text>
+<text x="291" y="130">رونویسی</text><text x="606" y="130">ترجمه</text>
+<text x="450" y="297" font-size="20">وجود ژن به‌تنهایی نشان نمی‌دهد چه مقدار پروتئین در سلول وجود دارد.</text>
+</g>
+<g fill="none" stroke="#28665d" stroke-linecap="round" stroke-width="7">
+<path d="M43 120Q88 211 133 150T223 150M43 180Q88 89 133 150T223 150" transform="translate(0 6)"/>
+<path stroke="#b65631" d="M370 155q20 -48 40 0t40 0t40 0t40 0"/>
+<path d="M241 156h100l-14 -12m14 12l-14 12M554 156h100l-14 -12m14 12l-14 12" stroke-width="4"/>
+<path stroke="#69558b" stroke-width="15" d="M694 174C666 89 793 96 773 158S699 149 750 137S856 205 826 116"/>
+</g></svg>

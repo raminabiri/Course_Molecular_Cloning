@@ -9,3 +9,5 @@ desktop/src-tauri/icons/StoreLogo.png
 desktop/src-tauri/icons/64x64.png
 desktop/src-tauri/gen/
 desktop/portable/
+
+audit/__pycache__/
