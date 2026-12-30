@@ -1,0 +1,5 @@
+id	length	A	C	G	T	ambiguous	gc_all_pct	gc_known_pct	gc_min_pct	gc_max_pct
+toy_A	12	2	2	3	3	2	41.67	50.00	41.67	58.33
+toy_B	8	2	2	2	2	0	50.00	50.00	50.00	50.00
+toy_C	8	0	0	0	0	8	0.00	NA	25.00	75.00
+toy_D	4	0	0	0	0	4	0.00	NA	0.00	100.00
