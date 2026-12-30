@@ -1,0 +1,7 @@
+label	start1	end1	strand	length
+origin_placeholder	1	14	+	14
+marker_placeholder	16	28	-	13
+promoter_placeholder	31	43	+	13
+teaching_insert	46	245	+	200
+tag_placeholder	246	257	+	12
+terminator_placeholder	265	284	+	20
