@@ -1,0 +1,6 @@
+id,role,conformation,distance_mm,signal_AU
+C1,reference,OC,20,20
+C2,reference,linear,45,30
+C3,reference,SC,65,50
+U1,unknown,unknown,63,45
+U2,unknown,unknown,21,15
