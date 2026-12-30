@@ -1,0 +1,11 @@
+version,length,topology,feature,start,end,direction
+X1,100,linear,A,1,20,+
+X1,100,linear,B,21,50,+
+X1,100,linear,C,40,70,+
+X1,100,linear,D,81,100,-
+X2,100,linear,B-renamed,21,50,+
+X3,100,linear,B,21,51,+
+X4,100,linear,C,40,70,-
+X5,100,linear,A,0,20,+
+Z,100,circular,P,90,10,+
+Z1,100,circular,Q,5,25,+
