@@ -1,0 +1,7 @@
+label,start_1,end_1,strand
+origin_placeholder,1,14,+
+marker_placeholder,16,28,-
+promoter_placeholder,31,43,+
+teaching_insert,46,245,+
+tag_placeholder,246,257,+
+terminator_placeholder,265,284,+
