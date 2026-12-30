@@ -1,0 +1,5 @@
+id,bp,gc_percent,deltaH_kJ_mol,deltaS_kJ_mol_K,T_K,expected_deltaG_kJ_mol
+A,50,50,-45,-0.12,300,-9
+B,50,50,-40,-0.12,300,-4
+C,80,75,-60,-0.15,300,-15
+D,50,50,-24,-0.08,310,0.8

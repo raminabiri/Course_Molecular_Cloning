@@ -1,0 +1,5 @@
+id,abs_raw,blank,path_cm,epsilon_L_mol_cm,expected_uM
+A,0.36,0.06,1,15000,20
+B,0.25,0.05,,,
+C,0.21,0.06,0.5,15000,20
+D,0.06,0.07,1,15000,

@@ -1,0 +1,5 @@
+id,sequence,expected_rc,status
+A,AGTC,GACT,valid
+B,ATGCAT,ATGCAT,valid
+C,ACGN,,invalid
+D,TTA,TAA,valid
