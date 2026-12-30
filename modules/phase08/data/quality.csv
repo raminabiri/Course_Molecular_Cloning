@@ -1,0 +1,9 @@
+sample,UV_ng_ul,F_ng_ul,volume_ul,A260_A280,A260_A230,reading,integrity,function
+Q1,24,20,20,1.8,2.1,valid,intact,pass
+Q2,15,12,20,1.8,2.0,valid,intact,pass
+Q3,35,30,20,1.8,2.0,invalid,intact,pass
+Q4,30,25,20,1.8,2.0,valid,fragmented,pass
+Q5,30,25,20,1.8,2.0,valid,intact,NA
+Q6,45,25,16,1.4,1.0,valid,intact,pass
+Q7,35,30,20,1.8,2.0,valid,intact,fail
+Q8,45,40,NA,1.8,2.0,valid,intact,pass

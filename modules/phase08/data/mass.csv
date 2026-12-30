@@ -1,0 +1,5 @@
+sample,input_ng,concentration_ng_ul,usable_volume_ul,other_fraction_ng
+A,1600,40,25,400
+B,1600,30,40,300
+C,1000,55,20,50
+D,NA,20,30,NA
