@@ -1,0 +1,7 @@
+id,table_ref,image_ref
+A,R.1,R.1
+B,R.1,R.1
+C,R.2,R.1
+D,R.2,R.2
+E,,R.2
+F,R.2,R.2
