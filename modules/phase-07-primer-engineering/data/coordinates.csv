@@ -1,0 +1,7 @@
+id,topology,N,start,end,expected_length
+base,linear,300,46,245,200
+shifted,linear,300,47,246,200
+single,linear,300,1,1,1
+out_of_bounds,linear,120,118,125,INVALID
+wrapped,circular,300,281,20,40
+reversed_linear,linear,300,281,20,INVALID
