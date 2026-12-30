@@ -1,0 +1,7 @@
+id,P,S,critical,expected
+R1,1,2,0,low
+R2,2,3,0,review
+R3,1,1,1,HOLD
+R4,1,2,1,HOLD
+R5,NA,3,1,HOLD
+R6,3,3,0,HOLD

@@ -1,0 +1,7 @@
+id,description,mass_g,expected
+W1,clean paper,250,general
+W2,sharp picture,50,sharps
+W3,chemical label,200,chemical
+W4,biological label,200,biological
+W5,unknown identity,100,HOLD
+W6,mixed hazards,200,HOLD
