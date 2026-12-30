@@ -1,0 +1,5 @@
+id,version,role,length_bp,covered_bp,function_signal
+R01,1,cloning_model,500,250,
+R02,1,reporter_model,1000,100,
+R03,2,cloning_model,1200,900,14
+R04,1,background_control,1000,100,10
